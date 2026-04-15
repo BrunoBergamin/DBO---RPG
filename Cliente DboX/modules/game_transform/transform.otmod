@@ -1,0 +1,8 @@
+Module
+  name: game_transform
+  description: DBO transformation controls
+  author: GitHub Copilot
+  sandboxed: true
+  autoload: true
+  scripts: [ transform ]
+  dependencies: [ game_aura ]

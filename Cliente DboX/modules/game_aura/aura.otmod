@@ -1,0 +1,10 @@
+Module
+  name: game_aura
+  description: DBO state sync and aura visuals
+  author: GitHub Copilot
+  sandboxed: true
+  autoload: true
+  scripts: [ aura ]
+  dependencies: [ gamelib, game_interface, game_shaders ]
+  @onLoad: init()
+  @onUnload: terminate()
