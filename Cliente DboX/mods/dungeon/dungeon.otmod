@@ -1,0 +1,14 @@
+Module
+  name: dbo_events
+  description: DBO Events Panel
+  author: GitHub Copilot
+  website: -
+  version: 1
+
+  autoload: true
+  autoload-priority: 1000
+  sandboxed: true
+  dependencies: [ client_topmenu, game_aura ]
+  scripts: [ dungeon ]
+  @onLoad: init()
+  @onUnload: terminate()

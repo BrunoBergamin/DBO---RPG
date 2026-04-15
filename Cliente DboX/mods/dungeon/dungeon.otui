@@ -1,0 +1,437 @@
+MainWindow
+  id: dboEventsWindow
+  !text: tr('Eventos DBO')
+  size: 860 520
+  icon: /images/topbuttons/dungeon
+  @onEscape: modules.dbo_events.toggle()
+
+  Button
+    id: closeButton
+    !text: tr('Close')
+    width: 60
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-right: 12
+    margin-bottom: 12
+    @onClick: modules.dbo_events.toggle()
+
+  Panel
+    id: sidebar
+    width: 190
+    anchors.left: parent.left
+    anchors.top: parent.top
+    anchors.bottom: closeButton.top
+    margin-left: 12
+    margin-top: 12
+    margin-bottom: 12
+
+  Button
+    id: showListButton1
+    !text: tr('Budokai')
+    width: 170
+    height: 40
+    anchors.left: sidebar.left
+    anchors.top: sidebar.top
+    margin-left: 10
+    @onClick: modules.dbo_events.showListButton1Clicked()
+
+  Button
+    id: showListButton2
+    !text: tr('Dungeons Atuais')
+    width: 170
+    height: 40
+    anchors.left: sidebar.left
+    anchors.top: showListButton1.bottom
+    margin-left: 10
+    margin-top: 10
+    @onClick: modules.dbo_events.showListButton2Clicked()
+
+  Button
+    id: showListButton3
+    !text: tr('Mapas Pesquisados')
+    width: 170
+    height: 40
+    anchors.left: sidebar.left
+    anchors.top: showListButton2.bottom
+    margin-left: 10
+    margin-top: 10
+    @onClick: modules.dbo_events.showListButton3Clicked()
+
+  Button
+    id: showListButton4
+    !text: tr('Raids Pesquisadas')
+    width: 170
+    height: 40
+    anchors.left: sidebar.left
+    anchors.top: showListButton3.bottom
+    margin-left: 10
+    margin-top: 10
+    @onClick: modules.dbo_events.showListButton4Clicked()
+
+  UIScrollArea
+    id: listFrame1
+    anchors.left: sidebar.right
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    background-color: #414141
+    margin-top: 12
+    margin-left: 18
+    margin-right: 18
+    margin-bottom: 12
+    vertical-scrollbar: ScrollBar1
+    visible: true
+    padding-top: 12
+    padding-left: 12
+    padding-right: 12
+    padding-bottom: 12
+    border-width: 2
+    border-color: #ffffff
+
+    Label
+      id: budokaiHeaderLabel
+      !text: tr('Budokai Diario')
+      font: verdana-11px-rounded
+      anchors.left: parent.left
+      anchors.top: parent.top
+
+    Label
+      id: budokaiDescriptionLabel
+      width: 590
+      height: 36
+      anchors.left: parent.left
+      anchors.top: budokaiHeaderLabel.bottom
+      margin-top: 8
+      text-wrap: true
+      text-auto-resize: true
+
+    Label
+      id: budokaiPhaseLabel
+      width: 590
+      height: 18
+      anchors.left: parent.left
+      anchors.top: budokaiDescriptionLabel.bottom
+      margin-top: 12
+
+    Label
+      id: budokaiTimerLabel
+      width: 590
+      height: 18
+      anchors.left: parent.left
+      anchors.top: budokaiPhaseLabel.bottom
+      margin-top: 6
+
+    Label
+      id: budokaiParticipantsLabel
+      width: 590
+      height: 18
+      anchors.left: parent.left
+      anchors.top: budokaiTimerLabel.bottom
+      margin-top: 6
+
+    Label
+      id: budokaiChampionLabel
+      width: 590
+      height: 18
+      anchors.left: parent.left
+      anchors.top: budokaiParticipantsLabel.bottom
+      margin-top: 6
+
+    Label
+      id: budokaiMatchLabel
+      width: 590
+      height: 18
+      anchors.left: parent.left
+      anchors.top: budokaiChampionLabel.bottom
+      margin-top: 6
+
+    Label
+      id: budokaiBracketLabel
+      width: 590
+      height: 54
+      anchors.left: parent.left
+      anchors.top: budokaiMatchLabel.bottom
+      margin-top: 8
+      text-wrap: true
+      text-auto-resize: true
+
+    Label
+      id: budokaiRecordLabel
+      width: 590
+      height: 18
+      anchors.left: parent.left
+      anchors.top: budokaiBracketLabel.bottom
+      margin-top: 6
+
+    Button
+      id: budokaiActionButton
+      !text: tr('Inscricoes fechadas')
+      width: 170
+      height: 32
+      anchors.left: parent.left
+      anchors.top: budokaiRecordLabel.bottom
+      margin-top: 12
+      @onClick: modules.dbo_events.toggleBudokai()
+
+    Button
+      id: budokaiSyncButton
+      !text: tr('Atualizar status')
+      width: 150
+      height: 32
+      anchors.left: budokaiActionButton.right
+      anchors.top: budokaiRecordLabel.bottom
+      margin-left: 8
+      margin-top: 12
+      @onClick: modules.dbo_events.requestBudokaiSync()
+
+    Label
+      id: budokaiHintLabel
+      !text: tr('Pendencia de beta: fechar arena real, sala de espera e ring-out para casar logica e mapa.')
+      width: 590
+      height: 38
+      anchors.left: parent.left
+      anchors.top: budokaiActionButton.bottom
+      margin-top: 12
+      text-wrap: true
+      text-auto-resize: true
+
+  VerticalScrollBar
+    id: ScrollBar1
+    anchors.top: listFrame1.top
+    anchors.bottom: listFrame1.bottom
+    anchors.left: listFrame1.right
+    margin-left: 2
+    step: 14
+    visible: true
+    pixels-scroll: true
+
+  UIScrollArea
+    id: listFrame2
+    anchors.left: sidebar.right
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    background-color: #414141
+    margin-top: 12
+    margin-left: 18
+    margin-right: 18
+    margin-bottom: 12
+    vertical-scrollbar: ScrollBar2
+    visible: false
+    padding-top: 12
+    padding-left: 12
+    padding-right: 12
+    padding-bottom: 12
+    border-width: 2
+    border-color: #ffffff
+
+    Label
+      id: dungeonHeaderLabel
+      !text: tr('Dungeons e Trials Ativos')
+      font: verdana-11px-rounded
+      anchors.left: parent.left
+      anchors.top: parent.top
+
+    Label
+      id: dungeonCurrentLabel
+      width: 590
+      height: 54
+      anchors.left: parent.left
+      anchors.top: dungeonHeaderLabel.bottom
+      margin-top: 8
+      text-wrap: true
+      text-auto-resize: true
+
+    Button
+      id: lvl50_button
+      !text: tr('Validar entrada Lv.50')
+      width: 170
+      height: 32
+      anchors.left: parent.left
+      anchors.top: dungeonCurrentLabel.bottom
+      margin-top: 10
+      @onClick: modules.dbo_events.lvl50()
+
+    Label
+      id: dungeonPlannedLabel1
+      width: 590
+      height: 72
+      anchors.left: parent.left
+      anchors.top: lvl50_button.bottom
+      margin-top: 14
+      text-wrap: true
+      text-auto-resize: true
+
+    Label
+      id: dungeonPlannedLabel2
+      width: 590
+      height: 72
+      anchors.left: parent.left
+      anchors.top: dungeonPlannedLabel1.bottom
+      margin-top: 10
+      text-wrap: true
+      text-auto-resize: true
+
+    Label
+      id: dungeonNoteLabel
+      width: 590
+      height: 48
+      anchors.left: parent.left
+      anchors.top: dungeonPlannedLabel2.bottom
+      margin-top: 10
+      text-wrap: true
+      text-auto-resize: true
+
+  VerticalScrollBar
+    id: ScrollBar2
+    anchors.top: listFrame2.top
+    anchors.bottom: listFrame2.bottom
+    anchors.left: listFrame2.right
+    margin-left: 2
+    step: 14
+    visible: false
+    pixels-scroll: true
+
+  UIScrollArea
+    id: listFrame3
+    anchors.left: sidebar.right
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    background-color: #414141
+    margin-top: 12
+    margin-left: 18
+    margin-right: 18
+    margin-bottom: 12
+    vertical-scrollbar: ScrollBar3
+    visible: false
+    padding-top: 12
+    padding-left: 12
+    padding-right: 12
+    padding-bottom: 12
+    border-width: 2
+    border-color: #ffffff
+
+    Label
+      id: researchArcHeaderLabel
+      !text: tr('Mapas Pesquisados para Rotas e Treino')
+      font: verdana-11px-rounded
+      anchors.left: parent.left
+      anchors.top: parent.top
+
+    Label
+      id: researchArc1
+      width: 590
+      height: 80
+      anchors.left: parent.left
+      anchors.top: researchArcHeaderLabel.bottom
+      margin-top: 8
+      text-wrap: true
+      text-auto-resize: true
+
+    Label
+      id: researchArc2
+      width: 590
+      height: 80
+      anchors.left: parent.left
+      anchors.top: researchArc1.bottom
+      margin-top: 10
+      text-wrap: true
+      text-auto-resize: true
+
+    Label
+      id: researchArc3
+      width: 590
+      height: 80
+      anchors.left: parent.left
+      anchors.top: researchArc2.bottom
+      margin-top: 10
+      text-wrap: true
+      text-auto-resize: true
+
+  VerticalScrollBar
+    id: ScrollBar3
+    anchors.top: listFrame3.top
+    anchors.bottom: listFrame3.bottom
+    anchors.left: listFrame3.right
+    margin-left: 2
+    step: 14
+    visible: false
+    pixels-scroll: true
+
+  UIScrollArea
+    id: listFrame4
+    anchors.left: sidebar.right
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    background-color: #414141
+    margin-top: 12
+    margin-left: 18
+    margin-right: 18
+    margin-bottom: 12
+    vertical-scrollbar: ScrollBar4
+    visible: false
+    padding-top: 12
+    padding-left: 12
+    padding-right: 12
+    padding-bottom: 12
+    border-width: 2
+    border-color: #ffffff
+
+    Label
+      id: researchRaidHeaderLabel
+      !text: tr('Mapas Pesquisados para Raids e Torres')
+      font: verdana-11px-rounded
+      anchors.left: parent.left
+      anchors.top: parent.top
+
+    Label
+      id: researchRaid1
+      width: 590
+      height: 88
+      anchors.left: parent.left
+      anchors.top: researchRaidHeaderLabel.bottom
+      margin-top: 8
+      text-wrap: true
+      text-auto-resize: true
+
+    Label
+      id: researchRaid2
+      width: 590
+      height: 88
+      anchors.left: parent.left
+      anchors.top: researchRaid1.bottom
+      margin-top: 10
+      text-wrap: true
+      text-auto-resize: true
+
+    Label
+      id: researchRaid3
+      width: 590
+      height: 72
+      anchors.left: parent.left
+      anchors.top: researchRaid2.bottom
+      margin-top: 10
+      text-wrap: true
+      text-auto-resize: true
+
+    Label
+      id: researchRuleLabel
+      width: 590
+      height: 54
+      anchors.left: parent.left
+      anchors.top: researchRaid3.bottom
+      margin-top: 10
+      text-wrap: true
+      text-auto-resize: true
+
+  VerticalScrollBar
+    id: ScrollBar4
+    anchors.top: listFrame4.top
+    anchors.bottom: listFrame4.bottom
+    anchors.left: listFrame4.right
+    margin-left: 2
+    step: 14
+    visible: false
+    pixels-scroll: true

@@ -1,0 +1,244 @@
+<quests>
+    <!-- Earth -->
+    <quest name="LEVEL: 1 | Classic Set - Earth" startstorageid="2000" startstoragevalue="1">
+        <mission name="Classic Set Location" storageid="2001" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Proximo ao rio, perto do templo." />
+        </mission>
+        <mission name="Classic Set Completed" storageid="60000" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed Classic Quest: 1 Four star helmet, 1 Classic Armor, 1 Classic Legs, 1 Classic Boots, 10k Exp." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 50 | Jin Sword - Earth" startstorageid="2002" startstoragevalue="1">
+        <mission name="Jin Sword Location" storageid="2003" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Spawn de Terminator." />
+        </mission>
+        <mission name="Jin Sword Completed" storageid="60001" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Jin Sword, 50k Exp." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 50 | Green Gun - Earth" startstorageid="2004" startstoragevalue="1">
+        <mission name="Green Gun Location" storageid="2005" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Spawn de Dinosaur ao lado dos Terminator." />
+        </mission>
+        <mission name="Green Gun Completed" storageid="60003" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Green Gun, 60k Exp." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 50 | Jr Set - Earth" startstorageid="2008" startstoragevalue="1">
+        <mission name="Jr Set Location" storageid="2009" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Ao lado direito do templo, clique em um pilar quebrado." />
+        </mission>
+        <mission name="Jr Set Completed" storageid="60004" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Jr Helmet, 1 Jr Armor, 1 Jr Legs, 1 Jr Boots, 100k Exp." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 50 | White Glove - Earth" startstorageid="2006" startstoragevalue="1">
+        <mission name="White Glove Location" storageid="2007" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Spawn dos Robotron." />
+        </mission>
+        <mission name="White Glove Completed" storageid="60002" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 White Glove, 70k Exp." />
+        </mission>
+    </quest>
+    <!-- Stars -->
+    <quest name="LEVEL: 50 | 1 Star - Earth" startstorageid="2030" startstoragevalue="1">
+        <mission name="1 Star Location" storageid="2031" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Ao lado esquerdo do dp do sul da terra." />
+        </mission>
+        <mission name="1 Star Completed" storageid="65100" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 One Star." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 50 | 2 Star - Earth" startstorageid="2030" startstoragevalue="1">
+        <mission name="2 Star Location" storageid="2031" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Dentro da quest Jr Set." />
+        </mission>
+        <mission name="2 Star Completed" storageid="65101" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Two Star." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 50 | 3 Star - Earth" startstorageid="2030" startstoragevalue="1">
+        <mission name="3 Star Location" storageid="2031" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Dentro do spawn do Boss Janemba." />
+        </mission>
+        <mission name="3 Star Completed" storageid="65102" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Three Star." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 50 | 4 Star - Earth" startstorageid="2030" startstoragevalue="1">
+        <mission name="4 Star Location" storageid="2031" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: A direta superior da terra proximo a quest Fusion Set." />
+        </mission>
+        <mission name="4 Star Completed" storageid="65103" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Four Star." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 50 | 5 Star - Sand City" startstorageid="2030" startstoragevalue="1">
+        <mission name="4 Star Location" storageid="2031" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Proximo ao spawn de Ice elemental." />
+        </mission>
+        <mission name="4 Star Completed" storageid="65104" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Five Star." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 50 | 6 Star - Sand City" startstorageid="2030" startstoragevalue="1">
+        <mission name="6 Star Location" storageid="2031" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Proximo ao spawn de Tank." />
+        </mission>
+        <mission name="6 Star Completed" storageid="65105" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Six Star." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 50 | 7 Star - Sand City" startstorageid="2030" startstoragevalue="1">
+        <mission name="7 Star Location" storageid="2031" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: No spawn de Yamu." />
+        </mission>
+        <mission name="7 Star Completed" storageid="65106" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Seven Star." />
+        </mission>
+    </quest>
+    <!-- Stars Fim -->
+    <quest name="LEVEL: 100 | Goku Set - Earth" startstorageid="2010" startstoragevalue="1">
+        <mission name="Goku Set Location" storageid="2011" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Spawn dos Robotron, na Porta level 100." />
+        </mission>
+        <mission name="Goku Set Completed" storageid="60005" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Goku Armor, 1 Goku Legs, 1 Goku Boots, 200k Exp." />
+        </mission>
+    </quest>
+    <!-- Namek Planet -->
+    <quest name="LEVEL: 150 | Piccolo Set - Namek Planet" startstorageid="2012" startstoragevalue="1">
+        <mission name="Piccolo Set Location" storageid="2013" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: South de Planet Namek." />
+        </mission>
+        <mission name="Piccolo Set Completed" storageid="60006" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Piccolo Helmet, 1 Piccolo Armor, 1 Piccolo Legs, 1 Piccolo Boots, 300k Exp." />
+        </mission>
+    </quest>
+    <!-- Sand City -->
+    <quest name="LEVEL: 150 | Strong Arms - Sand City" startstorageid="2020" startstoragevalue="1">
+        <mission name="Strong Arms Location" storageid="2021" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Esquerda de Sand City." />
+        </mission>
+        <mission name="Strong Arms Completed" storageid="60009" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Strong Sword ou 1 Strong Glove ou 1 Strong Gun, 300k Exp." />
+        </mission>
+    </quest>
+    <!-- Earth -->
+    <quest name="LEVEL: 200 | Fusion Set Part1 - Earth" startstorageid="2014" startstoragevalue="1">
+        <mission name="Fusion Set Part1 Location" storageid="2015" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: North a direita da Terra." />
+        </mission>
+        <mission name="Fusion Set Part1 Completed" storageid="60007" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Fusion Armor, 400k Exp." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 200 | Fusion Set Part2 - Earth" startstorageid="2016" startstoragevalue="1">
+        <mission name="Fusion Set Part2 Location" storageid="2017" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Dentro da quest Fusion ARMOR." />
+        </mission>
+        <mission name="Fusion Set Part2 Completed" storageid="60008" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Fusion legs, 1 Fusion boots, 400k Exp." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 200 | Red Bandana - Earth" startstorageid="2018" startstoragevalue="1">
+        <mission name="Red Bandana Location" storageid="2019" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Dentro do Spawn de Saibaman." />
+        </mission>
+        <mission name="Red Bandana Completed" storageid="9000" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Red Bandana." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 300 | Set Janemba - Yama" startstorageid="2022" startstoragevalue="1">
+        <mission name="Set Janemba Location" storageid="2023" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Caminho da serpente." />
+        </mission>
+        <mission name="Set Janemba Completed" storageid="60013" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Janemba Helmet, 1 Janemba Armor, 1 Janemba Legs, 1 Janemba Boots, 600k de Exp." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 220 | Kaioh Annex - Missao Base" startstorageid="2042" startstoragevalue="1">
+        <mission name="Progresso da rota" storageid="2043" startvalue="1" endvalue="6">
+            <missionstate id="1" description="Fale com o Guia do Kaioh para aceitar a missao base do anexo." />
+            <missionstate id="2" description="Atravesse o portal em Earth, entre no anexo e derrote 6 Snakes no corredor inicial." />
+            <missionstate id="3" description="O primeiro corredor caiu. Agora derrote 4 Janembas no setor central." />
+            <missionstate id="4" description="O santuario final foi aberto. Va ate a antecamara, puxe a alavanca e invoque o Big Janemba." />
+            <missionstate id="5" description="Big Janemba foi derrotado. O terceiro portao foi liberado. Entre na sala do premio e abra o bau sagrado." />
+            <missionstate id="6" description="O bau sagrado foi aberto. A base do Kaioh Annex foi concluida com sucesso." />
+        </mission>
+        <mission name="Conclusao" storageid="60031" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 850k de Exp, 8 Senzu Beans e a base do Kaioh Annex liberada para futuras quests." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 240 | Snake Way - Jornada do Outro Mundo" startstorageid="2044" startstoragevalue="1">
+        <mission name="Progresso da rota" storageid="2045" startvalue="1" endvalue="8">
+            <missionstate id="1" description="Conclua a base do Kaioh Annex e fale serpente com o Guia do Kaioh." />
+            <missionstate id="2" description="Entre no Snake Way e derrote 8 Snakes no trecho inicial da ponte." />
+            <missionstate id="3" description="A primeira ponte caiu. Avance para o setor central e derrote 4 Hell Fights." />
+            <missionstate id="4" description="Voce entrou no Palacio da Princess Snake. Ative os 3 selos para romper a barreira da camara corrompida." />
+            <missionstate id="5" description="O portao do palacio caiu. Agora derrote 3 Quest Hell Janembas na camara corrompida." />
+            <missionstate id="6" description="A elite corrompida caiu. Puxe a alavanca e invoque o guardiao infernal do Snake Way." />
+            <missionstate id="7" description="O guardiao caiu. O ultimo portao foi liberado. Entre na sala final e abra o bau da prova." />
+            <missionstate id="8" description="O bau do Snake Way foi aberto. A aura de quest foi liberada com sucesso." />
+        </mission>
+        <mission name="Conclusao" storageid="60040" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1.6kk de Exp, 16 Senzu Beans e unlock da aura de quest Alma do Dragao." />
+        </mission>
+    </quest>
+    <quest name="LEVEL: 260 | Planeta do Sr. Kaioh - Treino de Gravidade" startstorageid="2046" startstoragevalue="1">
+        <mission name="Progresso da rota" storageid="2047" startvalue="1" endvalue="7">
+            <missionstate id="1" description="Conclua a rota longa do Snake Way e fale planeta com o Guia do Kaioh." />
+            <missionstate id="2" description="Entre no planeta do Sr. Kaioh e derrote 6 Janembas na pista orbital." />
+            <missionstate id="3" description="A pista orbital foi limpa. Agora ative os 3 reguladores do setor 10x de gravidade." />
+            <missionstate id="4" description="Os reguladores responderam. Avance para o nucleo central e derrote 4 elites corrompidas." />
+            <missionstate id="5" description="O nucleo foi estabilizado. Puxe a alavanca do santuario e derrote o Furious Janemba." />
+            <missionstate id="6" description="O Furious Janemba caiu. O ultimo portao foi liberado. Entre na sala final e abra o bau do treino." />
+            <missionstate id="7" description="O bau do planeta do Sr. Kaioh foi aberto. O treino de gravidade foi concluido com sucesso." />
+        </mission>
+        <mission name="Conclusao" storageid="60050" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 2.25kk de Exp, 20 Senzu Beans e a rota do planeta do Sr. Kaioh concluida." />
+        </mission>
+    </quest>
+    <!-- Ruudo City -->
+    <quest name="LEVEL: 300 | Super Weapons - Ruudo" startstorageid="2024" startstoragevalue="1">
+        <mission name="Super Weapons Location" storageid="2025" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Spawn de sun shenron." />
+        </mission>
+        <mission name="Super Weapons Completed" storageid="60015" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Super Sword, 600k de Exp." />
+        </mission>
+        <mission name="Super Weapons Completed" storageid="60016" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Super Glove, 600k de Exp." />
+        </mission>
+        <mission name="Super Weapons Completed" storageid="60017" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Red Ki, 600k de Exp." />
+        </mission>
+    </quest>
+    <!-- Ice Planet -->
+    <quest name="LEVEL: 400 | Set Honor - Ice Planet" startstorageid="2026" startstoragevalue="1">
+        <mission name="Set Honor Location" storageid="2027" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: direita de Ice Planet em um Buero." />
+        </mission>
+        <mission name="Set Honor Completed" storageid="60018" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Honor Helmet, 1 Honor Armor, 1 Honor Legs, 1 Honor Boots, 800k de Exp." />
+        </mission>
+    </quest>
+    <!-- Zelta -->
+    <quest name="LEVEL: 500 | Supreme Weapons - Sand City" startstorageid="2032" startstoragevalue="1">
+        <mission name="Supreme Weapons Location" storageid="2033" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Fica em Sand City no spawn de TANK." />
+        </mission>
+        <mission name="Glove Supreme Completed" storageid="60020" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Supreme Weapon, 1kk de Exp." />
+        </mission>
+    </quest>
+    <!-- Zelta -->
+    <quest name="LEVEL: 500 | Set Legendary - City 17 and Zelta" startstorageid="2028" startstoragevalue="1">
+        <mission name="Set Legendary Location" storageid="2029" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Location: Para iniciar a quest, derrote o BOSS Goku Jr. em City 17, obtenha o item para acessar a quest que fica à direita de Zelta." />
+        </mission>
+        <mission name="Set Legendary Completed" storageid="60018" startvalue="1" endvalue="1">
+            <missionstate id="1" description="Completed: 1 Legendary Helmet, 1 Legendary Armor, 1 Legendary Legs, 1 Legendary Boots, 1kk de Exp." />
+        </mission>
+    </quest>
+</quests>
