@@ -1,0 +1,130 @@
+DboHudTag < FlatPanel
+  height: 24
+  padding-left: 6
+  padding-right: 6
+  layout:
+    type: horizontalBox
+    fit-children: true
+    spacing: 4
+
+  Label
+    id: title
+    font: verdana-11px-rounded
+    color: #7bb7ff
+    text-auto-resize: true
+
+  Label
+    id: value
+    font: verdana-11px-antialised
+    color: #fff6eb
+    text-auto-resize: true
+
+FlatPanel
+  id: dboHud
+  margin-top: 4
+  padding: 6
+  layout:
+    type: horizontalBox
+    fit-children: true
+    spacing: 6
+
+  DboHudTag
+    id: levelTag
+
+    Label
+      id: title
+      text: Lv
+
+    Label
+      id: value
+      text: 0
+
+  DboHudTag
+    id: profileTag
+
+    Label
+      id: title
+      text: Core
+
+    Label
+      id: value
+      text: Offline
+
+  DboHudTag
+    id: formTag
+
+    Label
+      id: title
+      text: Form
+
+    Label
+      id: value
+      text: Offline
+
+  DboHudTag
+    id: auraTag
+
+    Label
+      id: title
+      text: Aura
+
+    Label
+      id: value
+      text: Inactive
+
+  DboHudTag
+    id: modeTag
+
+    Label
+      id: title
+      text: Mode
+
+    Label
+      id: value
+      text: Base
+
+  DboHudTag
+    id: budokaiTag
+
+    Label
+      id: title
+      text: Budokai
+
+    Label
+      id: value
+      text: Fechado
+
+  Button
+    id: transformButton
+    text: Transform
+    width: 92
+    height: 24
+    @onClick: modules.game_transform.requestTransform()
+
+  Button
+    id: revertButton
+    text: Revert
+    width: 82
+    height: 24
+    @onClick: modules.game_transform.requestRevert()
+
+  Button
+    id: dashButton
+    text: Dash x2
+    width: 82
+    height: 24
+    @onClick: modules.game_combat.requestDash()
+
+  Button
+    id: auraButton
+    text: Aura
+    width: 92
+    height: 24
+    @onClick: modules.game_hud.cycleAura()
+
+  Button
+    id: budokaiButton
+    text: Budokai
+    width: 110
+    height: 24
+    @onClick: modules.game_hud.toggleBudokai()
