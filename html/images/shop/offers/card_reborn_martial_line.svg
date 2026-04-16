@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="58" y1="36" x2="960" y2="736" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16130d"/>
+      <stop offset="1" stop-color="#80562b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="768" rx="28" fill="url(#bg)"/>
+  <circle cx="200" cy="172" r="142" fill="#ffd77c" fill-opacity="0.18"/>
+  <path d="M470 148H554L584 226L512 266L440 226L470 148Z" fill="#ffe0a0"/>
+  <path d="M342 328C390 280 448 258 512 258C576 258 634 280 682 328L732 478H292L342 328Z" fill="#2b2116" stroke="#ffd57c" stroke-width="10"/>
+  <path d="M430 328H594V478H430V328Z" fill="#d07c38"/>
+  <text x="106" y="586" fill="#fff0d2" font-family="Verdana, sans-serif" font-size="58" font-weight="700">Reborn Martial Line</text>
+  <text x="106" y="648" fill="#ffdca4" font-family="Verdana, sans-serif" font-size="26">Uub, Kuririn, Pan and Kame as grounded earth fighters.</text>
+</svg>

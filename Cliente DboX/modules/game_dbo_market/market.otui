@@ -1,0 +1,333 @@
+DboMarketTabButton < Button
+  width: 92
+  height: 24
+  margin-right: 6
+  color: #6d6d6d
+
+  $on:
+    color: #f0d36f
+
+DboMarketCurrencyButton < Button
+  width: 72
+  height: 24
+  margin-right: 6
+  color: #6d6d6d
+
+  $on:
+    color: #8fd887
+
+DboMarketInventoryEntry < Panel
+  height: 34
+  focusable: true
+  background-color: #1d1d1d99
+
+  $focus:
+    background-color: #5a461899
+
+  UIItem
+    id: icon
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 4
+    virtual: true
+    size: 28 28
+
+  Label
+    id: name
+    anchors.left: icon.right
+    anchors.right: count.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 8
+    color: #f0f0f0
+    text-auto-resize: true
+
+  Label
+    id: count
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 8
+    width: 52
+    color: #d5c28a
+    text-align: right
+
+DboMarketOfferEntry < Panel
+  height: 60
+  background-color: #1d1d1d99
+
+  UIItem
+    id: icon
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 4
+    virtual: true
+    size: 32 32
+
+  Label
+    id: title
+    anchors.top: parent.top
+    anchors.left: icon.right
+    anchors.right: actionButton.left
+    margin-top: 6
+    margin-left: 8
+    color: #f0f0f0
+    text-auto-resize: true
+
+  Label
+    id: meta
+    anchors.top: title.bottom
+    anchors.left: icon.right
+    anchors.right: actionButton.left
+    margin-top: 2
+    margin-left: 8
+    color: #c8c8c8
+    text-wrap: true
+    text-auto-resize: true
+
+  Label
+    id: time
+    anchors.bottom: parent.bottom
+    anchors.left: icon.right
+    anchors.right: actionButton.left
+    margin-bottom: 5
+    margin-left: 8
+    color: #9f9f9f
+    text-auto-resize: true
+
+  Button
+    id: actionButton
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 8
+    width: 72
+    height: 24
+    !text: tr('Comprar')
+
+MainWindow
+  id: dboMarketWindow
+  !text: tr('Mercado DBO')
+  size: 860 540
+  @onEscape: toggle()
+
+  Label
+    id: helperLabel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 34
+    text-wrap: true
+    color: #d7d7d7
+    !text: tr('Mercado interno DBO: anuncie itens da mochila por gold ou points.')
+
+  Label
+    id: statusLabel
+    anchors.top: helperLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 4
+    height: 18
+    color: #a9a9a9
+    !text: tr('Sincronizando mercado...')
+
+  Panel
+    id: walletPanel
+    anchors.top: statusLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 8
+    height: 26
+
+    Label
+      id: pointsLabel
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      color: #f0d36f
+      !text: tr('Points: 0')
+
+    Label
+      id: goldLabel
+      anchors.left: pointsLabel.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 18
+      color: #d7d7d7
+      !text: tr('Gold total: 0')
+
+    Label
+      id: bankLabel
+      anchors.left: goldLabel.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 18
+      color: #8fb9d8
+      !text: tr('Banco: 0')
+
+  Label
+    id: inventoryTitle
+    anchors.top: walletPanel.bottom
+    anchors.left: parent.left
+    margin-top: 8
+    !text: tr('Itens da mochila')
+
+  TextEdit
+    id: inventorySearch
+    anchors.top: inventoryTitle.bottom
+    anchors.left: parent.left
+    width: 280
+    height: 24
+    margin-top: 4
+
+  TextList
+    id: inventoryList
+    anchors.top: inventorySearch.bottom
+    anchors.left: parent.left
+    width: 280
+    height: 250
+    margin-top: 6
+    padding: 1
+    focusable: false
+    vertical-scrollbar: inventoryScroll
+
+  VerticalScrollBar
+    id: inventoryScroll
+    anchors.top: inventoryList.top
+    anchors.bottom: inventoryList.bottom
+    anchors.right: inventoryList.right
+    step: 24
+    pixels-scroll: true
+    visible: false
+
+  Label
+    id: selectedItemLabel
+    anchors.top: inventoryList.bottom
+    anchors.left: parent.left
+    anchors.right: inventoryList.right
+    margin-top: 8
+    height: 34
+    text-wrap: true
+    color: #d7d7d7
+    !text: tr('Selecione um item da mochila para anunciar.')
+
+  Label
+    id: amountLabel
+    anchors.top: selectedItemLabel.bottom
+    anchors.left: parent.left
+    margin-top: 6
+    !text: tr('Quantidade')
+
+  TextEdit
+    id: amountInput
+    anchors.top: amountLabel.bottom
+    anchors.left: parent.left
+    width: 90
+    height: 24
+    margin-top: 4
+    !text: '1'
+
+  Label
+    id: priceLabel
+    anchors.top: selectedItemLabel.bottom
+    anchors.left: amountInput.right
+    margin-left: 12
+    margin-top: 6
+    !text: tr('Preco')
+
+  TextEdit
+    id: priceInput
+    anchors.top: priceLabel.bottom
+    anchors.left: amountInput.right
+    width: 110
+    height: 24
+    margin-left: 12
+    margin-top: 4
+    !text: '1'
+
+  DboMarketCurrencyButton
+    id: goldCurrencyButton
+    anchors.top: amountInput.bottom
+    anchors.left: parent.left
+    margin-top: 10
+    !text: tr('Gold')
+
+  DboMarketCurrencyButton
+    id: pointsCurrencyButton
+    anchors.top: amountInput.bottom
+    anchors.left: goldCurrencyButton.right
+    margin-top: 10
+    !text: tr('Points')
+
+  Button
+    id: createOfferButton
+    anchors.top: goldCurrencyButton.bottom
+    anchors.left: parent.left
+    width: 200
+    height: 28
+    margin-top: 10
+    !text: tr('Publicar oferta')
+
+  Button
+    id: refreshButton
+    anchors.top: createOfferButton.bottom
+    anchors.left: parent.left
+    width: 120
+    height: 24
+    margin-top: 8
+    !text: tr('Atualizar')
+
+  DboMarketTabButton
+    id: offersTabButton
+    anchors.top: walletPanel.bottom
+    anchors.left: inventoryList.right
+    margin-left: 18
+    margin-top: 8
+    !text: tr('Mercado')
+
+  DboMarketTabButton
+    id: myOffersTabButton
+    anchors.top: walletPanel.bottom
+    anchors.left: offersTabButton.right
+    margin-top: 8
+    !text: tr('Minhas')
+
+  DboMarketTabButton
+    id: historyTabButton
+    anchors.top: walletPanel.bottom
+    anchors.left: myOffersTabButton.right
+    margin-top: 8
+    !text: tr('Historico')
+
+  TextEdit
+    id: offerSearch
+    anchors.top: offersTabButton.bottom
+    anchors.left: inventoryList.right
+    anchors.right: parent.right
+    margin-left: 18
+    margin-top: 6
+    height: 24
+
+  TextList
+    id: offersList
+    anchors.top: offerSearch.bottom
+    anchors.left: inventoryList.right
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    margin-left: 18
+    margin-top: 6
+    margin-bottom: 8
+    padding: 1
+    focusable: false
+    vertical-scrollbar: offersScroll
+
+  VerticalScrollBar
+    id: offersScroll
+    anchors.top: offersList.top
+    anchors.bottom: offersList.bottom
+    anchors.right: offersList.right
+    step: 30
+    pixels-scroll: true
+    visible: false
+
+  Button
+    id: closeButton
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    width: 70
+    !text: tr('Fechar')
+    @onClick: toggle()

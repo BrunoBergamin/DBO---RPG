@@ -1,0 +1,43 @@
+BossTrackerBar < FlatPanel
+  size: 430 58
+  padding: 6
+  focusable: false
+  phantom: true
+  image-color: #0f2036
+
+  UICreature
+    id: creature
+    size: 42 42
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 6
+
+  Label
+    id: name
+    anchors.left: creature.right
+    anchors.top: parent.top
+    margin-left: 10
+    margin-top: 7
+    width: 356
+    font: verdana-11px-rounded
+    color: #ffd38a
+    text: Boss
+
+  HealthBar
+    id: health
+    anchors.left: creature.right
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-left: 10
+    margin-right: 6
+    margin-bottom: 8
+    height: 18
+    background-color: #5fd08c
+    text: 100%
+
+BossTrackerBar
+  id: bossTrackerBar
+  anchors.horizontalCenter: parent.horizontalCenter
+  anchors.top: gameTopBar.bottom
+  margin-top: 6
+  visible: false

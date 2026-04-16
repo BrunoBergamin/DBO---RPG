@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="otavio" script="default.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="64" head="20" body="39" legs="45" feet="7" addons="0" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+		crystal pedestal,9976,3000;
+		flower pot,9982,1000;
+		red cushioned chair kit,3901,1000;
+		green cushioned chair kit,3902,1000;
+		wooden chair kit,3903,1000;
+		rocking chair kit,3904,1000;
+		sofa chair kit,3905,2000;
+		tusk chair kit,3906,2000;
+		ivory chair kit,3907,2000;
+		small table kit,3908,2500;
+		big table kit,3911,5000;
+		stone table kit,3912,5000;
+		tusk table kit,3913,5000;
+		bamboo table kit,3914,5000;
+		drawer kit,3915,5000;
+		dresser kit,3916,5000;
+		locker kit,3917,5000;
+		trough kit,3918,5000;
+		barrel kit,3919,5000;
+		trunk kit,3920,5000;
+		bamboo drawe kit,3921,5000;
+		birdcage kit,3922,5000;
+		globe kit,3923,5000;
+		table lamp kit,3924,5000;
+		telescope kit,3925,5000;
+		rocking horse kit,3926,5000;
+		pendulum clock kit,3927,5000;
+		knight statue kit,3928,5000;
+		minotaur statue kit,3929,5000;
+		goblin statue kit,3930,5000;
+		large amphora kit,3931,5000;
+		coal basin kit,3932,5000;
+		piano kit,3933,5000;
+		harp kit,3934,5000;
+		trunk chair kit,3935,5000;
+		trunk table kit,3936,5000;
+		indoor plant kit,3937,7000;
+		unknown kit,3938,7000;
+		butterfly conservation kit,5089,9000"
+		 />
+	</parameters>
+</npc>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="82" y1="40" x2="950" y2="732" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#160f12"/>
+      <stop offset="0.55" stop-color="#4f1f1f"/>
+      <stop offset="1" stop-color="#8b4427"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="566" y1="96" x2="936" y2="526" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff7f0"/>
+      <stop offset="1" stop-color="#f0d7c6"/>
+    </linearGradient>
+    <linearGradient id="copy" x1="92" y1="184" x2="420" y2="516" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff0e3"/>
+      <stop offset="1" stop-color="#ffc39d"/>
+    </linearGradient>
+    <filter id="shadow" x="536" y="72" width="442" height="474" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#120708" flood-opacity="0.34"/>
+    </filter>
+    <clipPath id="artClip">
+      <rect x="566" y="96" width="370" height="430" rx="34"/>
+    </clipPath>
+  </defs>
+  <rect width="1024" height="768" rx="28" fill="url(#bg)"/>
+  <circle cx="836" cy="132" r="176" fill="#ffb06e" fill-opacity="0.14"/>
+  <circle cx="196" cy="632" r="190" fill="#ff754e" fill-opacity="0.08"/>
+  <path d="M0 632C170 582 300 564 446 586C598 610 732 654 1024 768H0V632Z" fill="#120809" fill-opacity="0.28"/>
+  <rect x="92" y="98" width="146" height="44" rx="22" fill="#fff1e8" fill-opacity="0.14" stroke="#ffc391" stroke-opacity="0.48"/>
+  <text x="122" y="127" fill="#ffd3ab" font-family="Verdana, sans-serif" font-size="22" font-weight="700">STAGE 3</text>
+  <text x="92" y="246" fill="#fff0e3" font-family="Verdana, sans-serif" font-size="56" font-weight="700">Pet Ancient Drake</text>
+  <text x="92" y="296" fill="#ffc3a2" font-family="Verdana, sans-serif" font-size="28" font-weight="700">Draco Ancestral</text>
+  <text x="92" y="378" fill="url(#copy)" font-family="Verdana, sans-serif" font-size="28">Forma final com guard e renewal</text>
+  <text x="92" y="418" fill="url(#copy)" font-family="Verdana, sans-serif" font-size="28">liberados no pet do servidor.</text>
+  <text x="92" y="500" fill="#fff7f0" fill-opacity="0.78" font-family="Verdana, sans-serif" font-size="22">Uso atual: preview card AAC / site</text>
+  <text x="92" y="536" fill="#fff7f0" fill-opacity="0.78" font-family="Verdana, sans-serif" font-size="22">Sprite sheet jogavel ainda pendente.</text>
+  <g filter="url(#shadow)">
+    <rect x="566" y="96" width="370" height="430" rx="34" fill="url(#panel)"/>
+    <rect x="566" y="96" width="370" height="430" rx="34" stroke="#ffe2cd" stroke-opacity="0.76" stroke-width="4"/>
+    <g clip-path="url(#artClip)">
+      <rect x="566" y="96" width="370" height="430" fill="#fff8f2"/>
+      <image href="pet_ancient_drake_render.jpg" x="-129" y="-349" width="1760" height="1320" style="image-rendering: pixelated;"/>
+    </g>
+  </g>
+</svg>

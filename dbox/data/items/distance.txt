@@ -1,0 +1,5 @@
+spear = efeito roxo
+bolt = bomba pequena
+explosion = tiro vermelho
+arrow = bomba media
+poisonarrow = bomba maior

@@ -1,0 +1,23 @@
+﻿SETS:
+
+Set Start -- 1 -- OK
+
+Set Classic -- 10 -- OK
+
+Set Jr -- 50 -- OK
+
+Set Goku -- 100 -- OK
+
+Set Piccolo -- 150 -- OK
+
+Set Fusion -- 200 -- OK
+
+Set Janemba -- 300 -- OK
+
+Set Honor -- 400 -- OK
+
+Set Legendary -- 500 -- OK
+
+Weapons:
+
+Start Weapons - 1 ATK, 2 DEF

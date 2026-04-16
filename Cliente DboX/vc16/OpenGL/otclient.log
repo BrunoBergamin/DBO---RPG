@@ -1,0 +1,5 @@
+﻿     Criando biblioteca P:\Cliente DboX\vc16\../otclient_gl.lib e objeto P:\Cliente DboX\vc16\../otclient_gl.exp
+game.obj : error LNK2001: símbolo externo não resolvido "public: void __thiscall Discord::Update(void)" (?Update@Discord@@QAEXXZ)
+game.obj : error LNK2001: símbolo externo não resolvido "class Discord discord" (?discord@@3VDiscord@@A)
+protocolgameparse.obj : error LNK2001: símbolo externo não resolvido "public: void __thiscall Discord::Update(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (?Update@Discord@@QAEXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z)
+P:\Cliente DboX\vc16\..\otclient_gl.exe : fatal error LNK1120: 3 externo não resolvidos

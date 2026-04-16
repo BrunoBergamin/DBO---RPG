@@ -1,0 +1,10 @@
+Module
+  name: game_pet
+  description: Pet support control window for DBO
+  author: GitHub Copilot
+  sandboxed: true
+  scripts: [ pet ]
+  otuis: [ pet ]
+  dependencies: [ client_topmenu, game_aura ]
+  @onLoad: init()
+  @onUnload: terminate()

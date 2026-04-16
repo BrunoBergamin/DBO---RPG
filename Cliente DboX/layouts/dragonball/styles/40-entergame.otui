@@ -1,0 +1,9 @@
+EnterGameWindow < StaticMainWindow
+  !text: tr('Enter Game')
+  size: 360 410
+  image-source: /images/ui/window
+  image-color: #09111d
+  padding-top: 54
+  padding-left: 24
+  padding-right: 24
+  padding-bottom: 24

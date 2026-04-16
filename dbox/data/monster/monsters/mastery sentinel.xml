@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Mastery Sentinel" nameDescription="a mastery sentinel" race="venom" experience="11000" speed="360" manacost="200">
+  <health now="18400" max="18400" />
+  <look type="45" head="94" body="114" legs="76" feet="94" corpse="12948" />
+  <targetchange interval="2000" chance="0" />
+  <strategy attack="100" defense="0" />
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag staticattack="85" />
+    <flag targetdistance="1" />
+    <flag ignorespawnblock="1" />
+    <flag runonhealth="0" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="700" min="-820" max="-1420" />
+    <attack name="energy" interval="3500" chance="30" length="5" spread="1" min="-900" max="-1550">
+      <attribute key="areaEffect" value="energy" />
+    </attack>
+  </attacks>
+  <defenses armor="0" defense="0" />
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Hold your stance." />
+    <voice sentence="Only mastery survives here." />
+  </voices>
+  <loot>
+    <item id="2148" countmax="45" chance="35000" />
+  </loot>
+</monster>

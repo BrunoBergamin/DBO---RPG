@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="92" y1="44" x2="946" y2="734" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f1715"/>
+      <stop offset="0.55" stop-color="#184236"/>
+      <stop offset="1" stop-color="#3c8a63"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="566" y1="96" x2="936" y2="526" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f5fff8"/>
+      <stop offset="1" stop-color="#d7efd8"/>
+    </linearGradient>
+    <linearGradient id="copy" x1="92" y1="184" x2="420" y2="516" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eefff0"/>
+      <stop offset="1" stop-color="#a9efc2"/>
+    </linearGradient>
+    <filter id="shadow" x="536" y="72" width="442" height="474" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#07100d" flood-opacity="0.34"/>
+    </filter>
+    <clipPath id="artClip">
+      <rect x="566" y="96" width="370" height="430" rx="34"/>
+    </clipPath>
+  </defs>
+  <rect width="1024" height="768" rx="28" fill="url(#bg)"/>
+  <circle cx="844" cy="128" r="176" fill="#93ffbe" fill-opacity="0.14"/>
+  <circle cx="192" cy="628" r="188" fill="#6cf0b6" fill-opacity="0.08"/>
+  <path d="M0 636C174 584 288 566 432 584C566 602 708 648 1024 768H0V636Z" fill="#08110e" fill-opacity="0.26"/>
+  <rect x="92" y="98" width="146" height="44" rx="22" fill="#efffee" fill-opacity="0.14" stroke="#9df1c1" stroke-opacity="0.5"/>
+  <text x="122" y="127" fill="#b8ffd8" font-family="Verdana, sans-serif" font-size="22" font-weight="700">STAGE 2</text>
+  <text x="92" y="246" fill="#effff0" font-family="Verdana, sans-serif" font-size="58" font-weight="700">Pet Alpha Raptor</text>
+  <text x="92" y="296" fill="#b9f6d4" font-family="Verdana, sans-serif" font-size="28" font-weight="700">Raptor Alfa</text>
+  <text x="92" y="378" fill="url(#copy)" font-family="Verdana, sans-serif" font-size="28">Forma intermediaria que libera o</text>
+  <text x="92" y="418" fill="url(#copy)" font-family="Verdana, sans-serif" font-size="28">guard do pet no level 10 da linha.</text>
+  <text x="92" y="500" fill="#f5fff8" fill-opacity="0.78" font-family="Verdana, sans-serif" font-size="22">Uso atual: preview card AAC / site</text>
+  <text x="92" y="536" fill="#f5fff8" fill-opacity="0.78" font-family="Verdana, sans-serif" font-size="22">Sprite sheet jogavel ainda pendente.</text>
+  <g filter="url(#shadow)">
+    <rect x="566" y="96" width="370" height="430" rx="34" fill="url(#panel)"/>
+    <rect x="566" y="96" width="370" height="430" rx="34" stroke="#d8ffe8" stroke-opacity="0.76" stroke-width="4"/>
+    <g clip-path="url(#artClip)">
+      <rect x="566" y="96" width="370" height="430" fill="#f6fff8"/>
+      <image href="pet_alpha_raptor_render.jpg" x="-174" y="-383" width="1850" height="1388" style="image-rendering: pixelated;"/>
+    </g>
+  </g>
+</svg>

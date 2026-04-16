@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Namek Guardian" nameDescription="a namek guardian" race="venom" experience="6200" speed="335" manacost="200">
+  <health now="9400" max="9400" />
+  <look type="33" head="65" body="86" legs="40" feet="94" corpse="12948" />
+  <targetchange interval="2000" chance="0" />
+  <strategy attack="100" defense="0" />
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag staticattack="70" />
+    <flag targetdistance="1" />
+    <flag ignorespawnblock="1" />
+    <flag runonhealth="0" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="700" min="-320" max="-580" />
+    <attack name="energy" interval="4000" chance="20" range="5" min="-380" max="-700">
+      <attribute key="areaEffect" value="energy" />
+    </attack>
+  </attacks>
+  <defenses armor="0" defense="0" />
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Namek will not fall!" />
+    <voice sentence="Protect the sacred village!" />
+  </voices>
+  <loot>
+    <item id="6549" chance="45000" />
+    <item id="2148" countmax="25" chance="35000" />
+  </loot>
+</monster>

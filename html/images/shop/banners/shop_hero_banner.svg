@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="540" viewBox="0 0 1600 540" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#04111c"/>
+      <stop offset="0.55" stop-color="#0b2f45"/>
+      <stop offset="1" stop-color="#17658e"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1240 90) rotate(90) scale(190 360)">
+      <stop stop-color="#ffd86a" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffd86a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 430) rotate(90) scale(180 300)">
+      <stop stop-color="#51d8ff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#51d8ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="540" rx="32" fill="url(#bg)"/>
+  <rect x="72" y="72" width="1456" height="396" rx="28" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+  <ellipse cx="1240" cy="90" rx="360" ry="190" fill="url(#glowA)"/>
+  <ellipse cx="320" cy="430" rx="300" ry="180" fill="url(#glowB)"/>
+  <circle cx="342" cy="244" r="124" fill="#0d2230" stroke="#ffd166" stroke-width="10"/>
+  <circle cx="342" cy="244" r="72" fill="#1ca4d7"/>
+  <circle cx="342" cy="244" r="48" fill="#f5e5a7"/>
+  <path d="M552 336C700 198 844 152 958 152C1096 152 1200 214 1296 342" stroke="#f7c95c" stroke-width="18" stroke-linecap="round" stroke-opacity="0.9"/>
+  <path d="M592 382C720 262 840 222 950 222C1076 222 1168 274 1248 382" stroke="#52d2ff" stroke-width="10" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M640 124L700 156L664 224L604 192Z" fill="#f6c65a" fill-opacity="0.95"/>
+  <path d="M1184 310L1244 340L1210 404L1150 374Z" fill="#58d7ff" fill-opacity="0.9"/>
+  <path d="M836 82L902 122L862 192L796 152Z" fill="#ffffff" fill-opacity="0.2"/>
+  <path d="M1012 340L1096 390L1044 474L960 424Z" fill="#ffffff" fill-opacity="0.12"/>
+</svg>

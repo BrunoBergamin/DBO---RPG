@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Ninja Murasaki" nameDescription="a ninja murasaki" race="blood" experience="6500" speed="360" manacost="200">
+  <health now="7200" max="7200" />
+  <look type="40" head="94" body="0" legs="94" feet="94" corpse="12948" />
+  <targetchange interval="2000" chance="0" />
+  <strategy attack="100" defense="0" />
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag staticattack="80" />
+    <flag targetdistance="1" />
+    <flag ignorespawnblock="1" />
+    <flag runonhealth="0" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="700" min="-300" max="-540" />
+    <attack name="bomb" interval="3000" chance="30" range="6" min="-360" max="-640" />
+  </attacks>
+  <defenses armor="0" defense="0" />
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="You cannot follow my shadow!" />
+    <voice sentence="Murasaki style!" />
+  </voices>
+  <loot>
+    <item id="2148" countmax="35" chance="35000" />
+    <item id="11215" chance="25000" />
+  </loot>
+</monster>

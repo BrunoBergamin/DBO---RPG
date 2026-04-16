@@ -1,0 +1,55 @@
+DialogWindow < UIWindow
+  anchors.centerIn: parent
+  text-align: topleft
+  text-offset: 12 12
+  padding: 12
+  background-color: #000000DD
+  padding-top: 6
+  padding-bottom: 6
+  border-width: 4
+  border-color: #000000
+
+DialogWindow
+  anchors.centerIn: parent
+  size: 560 170
+  visible: false
+  focusable: false
+  @onEscape: g_game.talkChannel(MessageModes.NpcTo, 0, 'bye') self:hide()
+
+  Button
+    size: 20 20
+    anchors.top: parent.top
+    anchors.right: parent.right
+    tooltip: Fechar Dialogo
+    !icon: 'close.png'
+    @onClick: g_game.talkChannel(MessageModes.NpcTo, 0, 'bye') self:getParent():hide()
+
+  UICreature
+    id: npcOutfit
+    size: 160 160
+    anchors.top: parent.top
+    anchors.left: parent.left
+    margin-left: -50
+    margin-top: -30
+
+  Label
+    id: messageLabel
+    anchors.top: prev.top
+    anchors.left: prev.right
+    anchors.right: parent.right
+    anchors.bottom: next.top
+    margin: 45 20
+    text-wrap: true
+    text-align: center
+    font: npc-console-font-16px
+
+  ScrollablePanel
+    id: optionsPanel
+    height: 22
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    layout:
+      type: grid
+      cell-size: 99 22
+      flow: true

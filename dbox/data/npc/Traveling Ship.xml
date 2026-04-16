@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Traveling Ship" script="nave.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="4" head="78" body="115" legs="85" feet="114" addons="2" />
+	<parameters>
+		<parameter key="message_greet" value="I can take you to these planets: {Earth}, {Namek Planet}, {Sand City}, {Ruudo}, {City 17}, {Old Planet}, {Ice Planet}, {Zelta}, {Premia}." />
+	</parameters>
+</npc>

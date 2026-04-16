@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Ancient Piccolo" nameDescription="an ancient piccolo" race="blood" experience="0" speed="400" manacost="200">
+  <health now="5200000" max="5200000" />
+  <look type="54" head="76" body="69" legs="45" feet="95" corpse="12948" />
+  <targetchange interval="2000" chance="0" />
+  <strategy attack="100" defense="0" />
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag staticattack="50" />
+    <flag lightlevel="0" />
+    <flag lightcolor="0" />
+    <flag targetdistance="1" />
+    <flag runonhealth="0" />
+    <flag ignorespawnblock="1" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="700" min="-10200" max="-12200" />
+    <attack name="bomb" interval="2600" chance="48" min="-13200" max="-15800" range="7" />
+    <attack name="Boss Attack" interval="5300" chance="28" />
+  </attacks>
+  <defenses armor="0" defense="0" />
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Namek lembra de todos os sacrificios." />
+    <voice sentence="Meditacao e guerra no mesmo corpo." />
+    <voice sentence="Seu ki nao supera o legado ancestral." />
+  </voices>
+  <loot />
+</monster>

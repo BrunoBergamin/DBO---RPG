@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<creaturescripts>
+	<!-- Players -->
+	<event type="login" name="PlayerLogin" script="player/login.lua" />
+	<event type="login" name="FirstItems" script="player/firstitems.lua" />
+	<event type="login" name="RegenerateStamina" script="player/regeneratestamina.lua" />
+	<event type="login" name="OutfitPlayer" script="player/outfit_vocation.lua" />
+	<event type="login" name="QuestLog" script="player/questlog.lua" />
+	
+	<event type="logout" name="PlayerLogout" script="player/logout.lua" />
+	
+	<event type="death" name="PlayerDeath" script="player/playerdeath.lua" />
+	<event type="death" name="DropLoot" script="player/droploot.lua" />
+
+	<event type="advance" name="RecompensaLevelUp" script="player/leveluprecompensa.lua" />
+
+	<!-- Especiais -->
+	<event type="healthchange" name="SheronSpecial" script="player/especiais/shenron.lua" />
+	<event type="healthchange" name="BrolySpecial" script="player/especiais/broly.lua" />
+	<event type="healthchange" name="DboPetShield" script="player/dbo_pet_shield.lua" />
+
+	
+	<!-- Client -->
+	<event type="extendedopcode" name="ExtendedOpcode" script="client/extendedopcode.lua" />
+	<event type="extendedopcode" name="Shop" script="client/shop.lua" />
+	<!-- Dungeon -->
+	<event type="extendedopcode" name="Dungeonlvl50" script="client/dungeon/dungeonlvl50.lua" />
+
+	<!-- Monsters -->
+	<event type="kill" name="TpMonster" script="monsters/tpmonster.lua" />
+	<event type="think" name="SummonThink" script="monsters/summonthink.lua" />
+
+</creaturescripts>

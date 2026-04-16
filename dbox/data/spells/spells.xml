@@ -1,0 +1,1895 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spells>
+	<!-- House Spells -->
+	<instant name="House Door List" words="aleta grav" casterTargetOrDirection="1" aggressive="0" script="house/edit_door.lua" />
+	<instant name="House Guest List" words="aleta sio" aggressive="0" script="house/invite_guests.lua" />
+	<instant name="House Kick" words="alana sio" aggressive="0" playernameparam="1" params="1" script="house/kick_guest.lua" />
+	<instant name="House Subowner List" words="aleta som" aggressive="0" script="house/invite_subowners.lua" />
+	
+	<!-- Monster Spells -->
+	<instant name="Bomb" words="###1" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/bomb.lua" />
+	<instant name="Namek Attack" words="###2" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/namek attack.lua" />
+	<instant name="Protect Freeza" words="###3" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/protect freeza.lua" />
+	<instant name="Strong Attack" words="###4" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/strong attack.lua" />
+	<instant name="Acqua Attack" words="###5" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/acqua attack.lua" />
+	<instant name="Shenron Attack" words="###6" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/shenron attack.lua" />
+	<instant name="Vegetto Attack" words="###7" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/vegetto attack.lua" />
+	<instant name="Saiyajin Attack" words="###8" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/saiyajin attack.lua" />
+	<instant name="Area Attack" words="###9" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/area attack.lua" />
+	<instant name="Cell Attack" words="##10" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/cell attack.lua" />
+	<instant name="Shenlong Attack" words="##11" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/shenlong attack.lua" />
+	<instant name="Janemba Attack" words="##12" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/janemba attack.lua" />
+	<instant name="Paralyze" words="##13" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/paralyze.lua" />
+	<instant name="Boss Attack" words="##14" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/boss attack.lua" />
+	<instant name="Hell Attack" words="##15" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/hell attack.lua" />
+	<instant name="Kienzan Attack" words="##16" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/kienzan attack.lua" />
+	<instant name="Kienzan Summon Attack" words="##17" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/kienzan summon attack.lua" />
+	<instant name="Dragon Attack" words="##18" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/dragon attack.lua" />
+
+	<!-- Geral Spells -->
+	<instant name="Sense" words="Sense" level="1" mana="20" aggressive="0" playernameparam="1" params="1" script="geral/sense.lua"/>
+	<instant name="Aura" words="Aura" level="3" mana="75" premium="0" cooldown="1500" needlearn="0" script="geral/aura.lua"/>
+	<instant name="Regeneration" words="Regeneration" level="3" mana="1000" premium="0" cooldown="0" needlearn="0" script="geral/regeneration.lua"/>
+	<instant name="Renzoku Energy Dan" words="Renzoku Energy Dan" level="3" mana="45" premium="0" range="6" casterTargetOrDirection="1" blockwalls="1" cooldown="1500" needlearn="0" script="geral/renzoku energy dan.lua"/>
+	<instant name="Super Renzoku Energy Dan" words="Super Renzoku Energy Dan" level="15" mana="225" premium="0" range="6" casterTargetOrDirection="1" blockwalls="1" cooldown="1500" needlearn="0" script="geral/super renzoku energy dan.lua"/>
+	<instant name="Speed Up" words="Speed Up" level="10" mana="150" premium="0" cooldown="0" needlearn="0" script="geral/speedup.lua"/>
+	<instant name="Powerdown" words="Powerdown" level="1" mana="1" premium="0" cooldown="1500" aggressive="0" script="geral/powerdown.lua"/>
+	<instant name="Explosion" words="Explosion" level="30" mana="450" premium="0" cooldown="1500" needlearn="0" script="geral/explosion.lua"/>
+	<instant name="Double Ball" words="Double Ball" level="70" mana="1050" premium="0" range="6" casterTargetOrDirection="1" blockwalls="1" cooldown="1500" needlearn="0" script="geral/double ball.lua"/>
+	<instant name="Mystic Defense" words="Mystic Defense" level="80" mana="1100" premium="0" cooldown="0" needlearn="0" script="geral/mystic defense.lua"/>
+	<instant name="Mystic Kai" words="Mystic Kai" level="80" mana="1100" premium="0" cooldown="0" needlearn="0" script="geral/mystic kai.lua"/>
+	<instant name="Super Speed" words="Super Speed" level="100" mana="1500" premium="0" cooldown="0" needlearn="0" script="geral/superspeed.lua"/>
+	<instant name="Teleport" words="Teleport" level="200" needtarget="1" mana="5250" range="7" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="geral/teleport.lua"/>
+	<instant name="Big Regeneration" words="Big Regeneration" level="125" mana="3000" premium="0" cooldown="0" needlearn="0" script="geral/big regeneration.lua"/>
+	<instant name="Combo Impact" words="Combo Impact" level="550" mana="8250" premium="0" range="7" needtarget="1" blockwalls="1" cooldown="0" needlearn="0" script="geral/combo impact.lua"/>
+	
+	<!-- Goku -->
+	<instant name="Small Genki Dama" words="Small Genki Dama" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/goku/small genki dama.lua">
+	<vocation id="1"/>
+	<vocation id="2"/>
+	<vocation id="3"/>
+	<vocation id="4"/>
+	<vocation id="5"/>
+	<vocation id="10"/>
+	<vocation id="11"/>
+	<vocation id="12"/>
+	<vocation id="13"/>
+	<vocation id="14"/>
+	<vocation id="15"/>
+	<vocation id="16"/>
+	</instant>
+	<instant name="Genki Renzoku" words="Genki Renzoku" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="500" blockwalls="1" needlearn="0" script="vocation/goku/genki renzoku.lua">
+	<vocation id="1"/>
+	<vocation id="2"/>
+	<vocation id="3"/>
+	<vocation id="4"/>
+	<vocation id="5"/>
+	<vocation id="10"/>
+	<vocation id="11"/>
+	<vocation id="12"/>
+	<vocation id="13"/>
+	<vocation id="14"/>
+	<vocation id="15"/>
+	<vocation id="16"/>
+	</instant>
+	<instant name="Super Explosion Wave" words="Super Explosion Wave" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/goku/super explosion wave.lua">
+	<vocation id="1"/>
+	<vocation id="2"/>
+	<vocation id="3"/>
+	<vocation id="4"/>
+	<vocation id="5"/>
+	<vocation id="10"/>
+	<vocation id="11"/>
+	<vocation id="12"/>
+	<vocation id="13"/>
+	<vocation id="14"/>
+	<vocation id="15"/>
+	<vocation id="16"/>
+
+	<!-- bardock -->
+	<vocation id="320"/>
+	<vocation id="321"/>
+	<vocation id="322"/>
+	<vocation id="323"/>
+	<vocation id="324"/>
+	<vocation id="330"/>
+	<vocation id="331"/>
+	<vocation id="332"/>
+	<vocation id="333"/>
+	<vocation id="334"/>
+	<vocation id="335"/>
+	<vocation id="336"/>
+
+	<!-- pan -->
+	<vocation id="360"/>
+	<vocation id="361"/>
+	<vocation id="362"/>
+	<vocation id="363"/>
+	<vocation id="364"/>
+	<vocation id="370"/>
+	<vocation id="371"/>
+	<vocation id="372"/>
+	<vocation id="373"/>
+	<vocation id="374"/>
+	<vocation id="375"/>
+	<vocation id="376"/>
+
+	<!-- vegetto -->
+	<vocation id="420"/>
+	<vocation id="421"/>
+	<vocation id="422"/>
+	<vocation id="423"/>
+	<vocation id="424"/>
+	<vocation id="430"/>
+	<vocation id="431"/>
+	<vocation id="432"/>
+	<vocation id="433"/>
+	<vocation id="434"/>
+	<vocation id="435"/>
+	<vocation id="436"/>
+	</instant>
+	<instant name="Kamehameha" words="Kamehameha" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/goku/kamehameha.lua">
+	<vocation id="1"/>
+	<vocation id="2"/>
+	<vocation id="3"/>
+	<vocation id="4"/>
+	<vocation id="5"/>
+	<vocation id="10"/>
+	<vocation id="11"/>
+	<vocation id="12"/>
+	<vocation id="13"/>
+	<vocation id="14"/>
+	<vocation id="15"/>
+	<vocation id="16"/>
+
+	<!-- Kuririn -->
+	<vocation id="340"/>
+	<vocation id="341"/>
+	<vocation id="342"/>
+	<vocation id="343"/>
+	<vocation id="344"/>
+	<vocation id="350"/>
+	<vocation id="351"/>
+	<vocation id="352"/>
+	<vocation id="353"/>
+	<vocation id="354"/>
+	<vocation id="355"/>
+	<vocation id="356"/>
+
+	<!-- Uub -->
+	<vocation id="280"/>
+	<vocation id="281"/>
+	<vocation id="282"/>
+	<vocation id="283"/>
+	<vocation id="284"/>
+	<vocation id="290"/>
+	<vocation id="291"/>
+	<vocation id="292"/>
+	<vocation id="293"/>
+	<vocation id="294"/>
+	<vocation id="295"/>
+	<vocation id="296"/>
+
+	<!-- pan -->
+	<vocation id="360"/>
+	<vocation id="361"/>
+	<vocation id="362"/>
+	<vocation id="363"/>
+	<vocation id="364"/>
+	<vocation id="370"/>
+	<vocation id="371"/>
+	<vocation id="372"/>
+	<vocation id="373"/>
+	<vocation id="374"/>
+	<vocation id="375"/>
+	<vocation id="376"/>
+	</instant>
+	<instant name="Dragon Fist" words="Dragon Fist" level="350" needtarget="1" mana="5250" range="7" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/goku/dragon fist.lua">
+	<vocation id="1"/>
+	<vocation id="2"/>
+	<vocation id="3"/>
+	<vocation id="4"/>
+	<vocation id="5"/>
+	<vocation id="10"/>
+	<vocation id="11"/>
+	<vocation id="12"/>
+	<vocation id="13"/>
+	<vocation id="14"/>
+	<vocation id="15"/>
+	<vocation id="16"/>
+	</instant>
+
+
+	<!-- Vegeta -->
+	<instant name="Final Impact" words="Final Impact" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/vegeta/final impact.lua">
+	<vocation id="20"/>
+	<vocation id="21"/>
+	<vocation id="22"/>
+	<vocation id="23"/>
+	<vocation id="24"/>
+	<vocation id="30"/>
+	<vocation id="31"/>
+	<vocation id="32"/>
+	<vocation id="33"/>
+	<vocation id="34"/>
+	<vocation id="35"/>
+	<vocation id="36"/>
+	</instant>
+	<instant name="Big Bang Attack" words="Big Bang Attack" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/vegeta/big bang attack.lua">
+	<vocation id="20"/>
+	<vocation id="21"/>
+	<vocation id="22"/>
+	<vocation id="23"/>
+	<vocation id="24"/>
+	<vocation id="30"/>
+	<vocation id="31"/>
+	<vocation id="32"/>
+	<vocation id="33"/>
+	<vocation id="34"/>
+	<vocation id="35"/>
+	<vocation id="36"/>
+	</instant>
+	<instant name="Final Explosion" words="Final Explosion" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/vegeta/final explosion.lua">
+	<vocation id="20"/>
+	<vocation id="21"/>
+	<vocation id="22"/>
+	<vocation id="23"/>
+	<vocation id="24"/>
+	<vocation id="30"/>
+	<vocation id="31"/>
+	<vocation id="32"/>
+	<vocation id="33"/>
+	<vocation id="34"/>
+	<vocation id="35"/>
+	<vocation id="36"/>
+
+	<!-- king -->
+	<vocation id="440"/>
+	<vocation id="441"/>
+	<vocation id="442"/>
+	<vocation id="443"/>
+	<vocation id="444"/>
+	<vocation id="450"/>
+	<vocation id="451"/>
+	<vocation id="452"/>
+	<vocation id="453"/>
+	<vocation id="454"/>
+	<vocation id="455"/>
+	<vocation id="456"/>
+	</instant>
+	<instant name="Galick Ho" words="Galick Ho" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/vegeta/galick ho.lua">
+	<vocation id="20"/>
+	<vocation id="21"/>
+	<vocation id="22"/>
+	<vocation id="23"/>
+	<vocation id="24"/>
+	<vocation id="30"/>
+	<vocation id="31"/>
+	<vocation id="32"/>
+	<vocation id="33"/>
+	<vocation id="34"/>
+	<vocation id="35"/>
+	<vocation id="36"/>
+	</instant>
+	<instant name="Fury Attack" words="Fury Attack" level="350" needtarget="1" mana="5250" range="7" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/vegeta/fury attack.lua">
+	<vocation id="20"/>
+	<vocation id="21"/>
+	<vocation id="22"/>
+	<vocation id="23"/>
+	<vocation id="24"/>
+	<vocation id="30"/>
+	<vocation id="31"/>
+	<vocation id="32"/>
+	<vocation id="33"/>
+	<vocation id="34"/>
+	<vocation id="35"/>
+	<vocation id="36"/>
+	</instant>
+
+
+
+	<!-- Piccolo -->
+	<instant name="Buku Explosion Attack" words="Buku Explosion Attack" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/piccolo/buku explosion attack.lua">
+	<vocation id="40"/>
+	<vocation id="41"/>
+	<vocation id="42"/>
+	<vocation id="43"/>
+	<vocation id="44"/>
+	<vocation id="50"/>
+	<vocation id="51"/>
+	<vocation id="52"/>
+	<vocation id="53"/>
+	<vocation id="54"/>
+	<vocation id="55"/>
+	<vocation id="56"/>
+	</instant>
+	<instant name="Hellzone Granade" words="Hellzone Granade" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/piccolo/hellzone granade.lua">
+	<vocation id="40"/>
+	<vocation id="41"/>
+	<vocation id="42"/>
+	<vocation id="43"/>
+	<vocation id="44"/>
+	<vocation id="50"/>
+	<vocation id="51"/>
+	<vocation id="52"/>
+	<vocation id="53"/>
+	<vocation id="54"/>
+	<vocation id="55"/>
+	<vocation id="56"/>
+
+	<!-- dende -->
+	<vocation id="240"/>
+	<vocation id="241"/>
+	<vocation id="242"/>
+	<vocation id="243"/>
+	<vocation id="244"/>
+	<vocation id="250"/>
+	<vocation id="251"/>
+	<vocation id="252"/>
+	<vocation id="253"/>
+	<vocation id="254"/>
+	<vocation id="255"/>
+	<vocation id="256"/>
+	</instant>
+	<instant name="Namekjin Wave" words="Namekjin Wave" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/piccolo/namekjin wave.lua">
+	<vocation id="40"/>
+	<vocation id="41"/>
+	<vocation id="42"/>
+	<vocation id="43"/>
+	<vocation id="44"/>
+	<vocation id="50"/>
+	<vocation id="51"/>
+	<vocation id="52"/>
+	<vocation id="53"/>
+	<vocation id="54"/>
+	<vocation id="55"/>
+	<vocation id="56"/>
+
+	<!-- dende -->
+	<vocation id="240"/>
+	<vocation id="241"/>
+	<vocation id="242"/>
+	<vocation id="243"/>
+	<vocation id="244"/>
+	<vocation id="250"/>
+	<vocation id="251"/>
+	<vocation id="252"/>
+	<vocation id="253"/>
+	<vocation id="254"/>
+	<vocation id="255"/>
+	<vocation id="256"/>
+	</instant>
+	<instant name="Makankosappo" words="Makankosappo" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/piccolo/makankosappo.lua">
+	<vocation id="40"/>
+	<vocation id="41"/>
+	<vocation id="42"/>
+	<vocation id="43"/>
+	<vocation id="44"/>
+	<vocation id="50"/>
+	<vocation id="51"/>
+	<vocation id="52"/>
+	<vocation id="53"/>
+	<vocation id="54"/>
+	<vocation id="55"/>
+	<vocation id="56"/>
+	</instant>
+	<instant name="Strong Regeneration" words="Strong Regeneration" level="350" mana="3750" premium="0" cooldown="0" needlearn="0" script="vocation/piccolo/strong regeneration.lua">
+	<vocation id="40"/>
+	<vocation id="41"/>
+	<vocation id="42"/>
+	<vocation id="43"/>
+	<vocation id="44"/>
+	<vocation id="50"/>
+	<vocation id="51"/>
+	<vocation id="52"/>
+	<vocation id="53"/>
+	<vocation id="54"/>
+	<vocation id="55"/>
+	<vocation id="56"/>
+	</instant>
+
+
+
+	<!-- Androids -->
+	<instant name="Sudo Burittsu" words="Sudo Burittsu" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/androids/sudo burittsu.lua">
+	<!-- c17 -->
+	<vocation id="60"/>
+	<vocation id="61"/>
+	<vocation id="62"/>
+	<vocation id="63"/>
+	<vocation id="64"/>
+	<vocation id="70"/>
+	<vocation id="71"/>
+	<vocation id="72"/>
+	<vocation id="73"/>
+	<vocation id="74"/>
+	<vocation id="75"/>
+	<vocation id="76"/>
+	</instant>
+	<instant name="Sudo Burittsu Bash" words="sudo burittsu bash" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/androids/sudo burittsu bash.lua">
+	<!-- c18 -->
+	<vocation id="80"/>
+	<vocation id="81"/>
+	<vocation id="82"/>
+	<vocation id="83"/>
+	<vocation id="84"/>
+	<vocation id="90"/>
+	<vocation id="91"/>
+	<vocation id="92"/>
+	<vocation id="93"/>
+	<vocation id="94"/>
+	<vocation id="95"/>
+	<vocation id="96"/>
+	</instant>
+	<instant name="Deadly Bomb" words="Deadly Bomb" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/androids/deadly bomb.lua">
+	<!-- c17 -->
+	<vocation id="60"/>
+	<vocation id="61"/>
+	<vocation id="62"/>
+	<vocation id="63"/>
+	<vocation id="64"/>
+	<vocation id="70"/>
+	<vocation id="71"/>
+	<vocation id="72"/>
+	<vocation id="73"/>
+	<vocation id="74"/>
+	<vocation id="75"/>
+	<vocation id="76"/>
+
+	<!-- c18 -->
+	<vocation id="80"/>
+	<vocation id="81"/>
+	<vocation id="82"/>
+	<vocation id="83"/>
+	<vocation id="84"/>
+	<vocation id="90"/>
+	<vocation id="91"/>
+	<vocation id="92"/>
+	<vocation id="93"/>
+	<vocation id="94"/>
+	<vocation id="95"/>
+	<vocation id="96"/>
+	</instant>
+	<instant name="Auto Destruction" words="Auto Destruction" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/androids/auto destruction.lua">
+	<!-- c17 -->
+	<vocation id="60"/>
+	<vocation id="61"/>
+	<vocation id="62"/>
+	<vocation id="63"/>
+	<vocation id="64"/>
+	<vocation id="70"/>
+	<vocation id="71"/>
+	<vocation id="72"/>
+	<vocation id="73"/>
+	<vocation id="74"/>
+	<vocation id="75"/>
+	<vocation id="76"/>
+
+	<!-- c18 -->
+	<vocation id="80"/>
+	<vocation id="81"/>
+	<vocation id="82"/>
+	<vocation id="83"/>
+	<vocation id="84"/>
+	<vocation id="90"/>
+	<vocation id="91"/>
+	<vocation id="92"/>
+	<vocation id="93"/>
+	<vocation id="94"/>
+	<vocation id="95"/>
+	<vocation id="96"/>
+	
+	<!-- c8 -->
+	<vocation id="480"/>
+	<vocation id="481"/>
+	<vocation id="482"/>
+	<vocation id="483"/>
+	<vocation id="484"/>
+	<vocation id="490"/>
+	<vocation id="491"/>
+	<vocation id="492"/>
+	<vocation id="493"/>
+	<vocation id="494"/>
+	<vocation id="495"/>
+	<vocation id="496"/>
+	</instant>
+	<instant name="Dead Flash" words="Dead Flash" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/androids/dead flash.lua">
+	<!-- c17 -->
+	<vocation id="60"/>
+	<vocation id="61"/>
+	<vocation id="62"/>
+	<vocation id="63"/>
+	<vocation id="64"/>
+	<vocation id="70"/>
+	<vocation id="71"/>
+	<vocation id="72"/>
+	<vocation id="73"/>
+	<vocation id="74"/>
+	<vocation id="75"/>
+	<vocation id="76"/>
+
+	<!-- c18 -->
+	<vocation id="80"/>
+	<vocation id="81"/>
+	<vocation id="82"/>
+	<vocation id="83"/>
+	<vocation id="84"/>
+	<vocation id="90"/>
+	<vocation id="91"/>
+	<vocation id="92"/>
+	<vocation id="93"/>
+	<vocation id="94"/>
+	<vocation id="95"/>
+	<vocation id="96"/>
+
+	<!-- Janemba -->
+	<vocation id="100"/>
+	<vocation id="101"/>
+	<vocation id="102"/>
+	<vocation id="103"/>
+	<vocation id="104"/>
+	<vocation id="110"/>
+	<vocation id="111"/>
+	<vocation id="112"/>
+	<vocation id="113"/>
+	<vocation id="114"/>
+	<vocation id="115"/>
+	<vocation id="116"/>
+
+	<!-- Cell -->
+	<vocation id="160"/>
+	<vocation id="161"/>
+	<vocation id="162"/>
+	<vocation id="163"/>
+	<vocation id="164"/>
+	<vocation id="170"/>
+	<vocation id="171"/>
+	<vocation id="172"/>
+	<vocation id="173"/>
+	<vocation id="174"/>
+	<vocation id="175"/>
+	<vocation id="176"/>
+	</instant>
+	<instant name="Fire Damage Attack" words="Fire Damage Attack" level="350" needtarget="1" mana="5250" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/androids/fire damage attack.lua">
+	<!-- c17 -->
+	<vocation id="60"/>
+	<vocation id="61"/>
+	<vocation id="62"/>
+	<vocation id="63"/>
+	<vocation id="64"/>
+	<vocation id="70"/>
+	<vocation id="71"/>
+	<vocation id="72"/>
+	<vocation id="73"/>
+	<vocation id="74"/>
+	<vocation id="75"/>
+	<vocation id="76"/>
+	</instant>
+	<instant name="Poison Damage Attack" words="Poison Damage Attack" level="350" needtarget="1" mana="5250" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/androids/poison damage attack.lua">
+	<!-- c18 -->
+	<vocation id="80"/>
+	<vocation id="81"/>
+	<vocation id="82"/>
+	<vocation id="83"/>
+	<vocation id="84"/>
+	<vocation id="90"/>
+	<vocation id="91"/>
+	<vocation id="92"/>
+	<vocation id="93"/>
+	<vocation id="94"/>
+	<vocation id="95"/>
+	<vocation id="96"/>
+	</instant>
+
+
+	<!-- Janemba -->
+	<instant name="Illusion Smash" words="Illusion Smash" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/janemba/illusion smash.lua">
+	<vocation id="100"/>
+	<vocation id="101"/>
+	<vocation id="102"/>
+	<vocation id="103"/>
+	<vocation id="104"/>
+	<vocation id="110"/>
+	<vocation id="111"/>
+	<vocation id="112"/>
+	<vocation id="113"/>
+	<vocation id="114"/>
+	<vocation id="115"/>
+	<vocation id="116"/>
+	</instant>
+	<instant name="Crushing Cut" words="Crushing Cut" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/janemba/crushing cut.lua">
+	<vocation id="100"/>
+	<vocation id="101"/>
+	<vocation id="102"/>
+	<vocation id="103"/>
+	<vocation id="104"/>
+	<vocation id="110"/>
+	<vocation id="111"/>
+	<vocation id="112"/>
+	<vocation id="113"/>
+	<vocation id="114"/>
+	<vocation id="115"/>
+	<vocation id="116"/>
+	</instant>
+	<instant name="Demon Furie" words="Demon Furie" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/janemba/demon furie.lua">
+	<vocation id="100"/>
+	<vocation id="101"/>
+	<vocation id="102"/>
+	<vocation id="103"/>
+	<vocation id="104"/>
+	<vocation id="110"/>
+	<vocation id="111"/>
+	<vocation id="112"/>
+	<vocation id="113"/>
+	<vocation id="114"/>
+	<vocation id="115"/>
+	<vocation id="116"/>
+
+	<!-- Freeza -->
+	<vocation id="120"/>
+	<vocation id="121"/>
+	<vocation id="122"/>
+	<vocation id="123"/>
+	<vocation id="124"/>
+	<vocation id="130"/>
+	<vocation id="131"/>
+	<vocation id="132"/>
+	<vocation id="133"/>
+	<vocation id="134"/>
+	<vocation id="135"/>
+	<vocation id="136"/>
+
+	<!-- Cooler -->
+	<vocation id="140"/>
+	<vocation id="141"/>
+	<vocation id="142"/>
+	<vocation id="143"/>
+	<vocation id="144"/>
+	<vocation id="150"/>
+	<vocation id="151"/>
+	<vocation id="152"/>
+	<vocation id="153"/>
+	<vocation id="154"/>
+	<vocation id="155"/>
+	<vocation id="156"/>
+
+	<!-- Tsuful -->
+	<vocation id="300"/>
+	<vocation id="301"/>
+	<vocation id="302"/>
+	<vocation id="303"/>
+	<vocation id="304"/>
+	<vocation id="310"/>
+	<vocation id="311"/>
+	<vocation id="312"/>
+	<vocation id="313"/>
+	<vocation id="314"/>
+	<vocation id="315"/>
+	<vocation id="316"/>
+	</instant>
+	<!-- Canudo Janemba dead flash -->
+	<instant name="Janemba Summon" words="Janemba Summon" level="350" needtarget="0" mana="5250" premium="0" cooldown="0" needlearn="0" script="vocation/janemba/janemba summon.lua">
+	<vocation id="100"/>
+	<vocation id="101"/>
+	<vocation id="102"/>
+	<vocation id="103"/>
+	<vocation id="104"/>
+	<vocation id="110"/>
+	<vocation id="111"/>
+	<vocation id="112"/>
+	<vocation id="113"/>
+	<vocation id="114"/>
+	<vocation id="115"/>
+	<vocation id="116"/>
+	</instant>
+
+
+	<!-- Freeza -->
+	<instant name="Death Ball" words="Death Ball" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/freeza/death ball.lua">
+	<!-- Freeza -->
+	<vocation id="120"/>
+	<vocation id="121"/>
+	<vocation id="122"/>
+	<vocation id="123"/>
+	<vocation id="124"/>
+	<vocation id="130"/>
+	<vocation id="131"/>
+	<vocation id="132"/>
+	<vocation id="133"/>
+	<vocation id="134"/>
+	<vocation id="135"/>
+	<vocation id="136"/>
+
+	<!-- Cooler -->
+	<vocation id="140"/>
+	<vocation id="141"/>
+	<vocation id="142"/>
+	<vocation id="143"/>
+	<vocation id="144"/>
+	<vocation id="150"/>
+	<vocation id="151"/>
+	<vocation id="152"/>
+	<vocation id="153"/>
+	<vocation id="154"/>
+	<vocation id="155"/>
+	<vocation id="156"/>
+
+	<!-- Tsuful -->
+	<vocation id="300"/>
+	<vocation id="301"/>
+	<vocation id="302"/>
+	<vocation id="303"/>
+	<vocation id="304"/>
+	<vocation id="310"/>
+	<vocation id="311"/>
+	<vocation id="312"/>
+	<vocation id="313"/>
+	<vocation id="314"/>
+	<vocation id="315"/>
+	<vocation id="316"/>
+	</instant>
+	<instant name="Evil Kienzan" words="Evil Kienzan" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/freeza/evil kienzan.lua">
+	<vocation id="120"/>
+	<vocation id="121"/>
+	<vocation id="122"/>
+	<vocation id="123"/>
+	<vocation id="124"/>
+	<vocation id="130"/>
+	<vocation id="131"/>
+	<vocation id="132"/>
+	<vocation id="133"/>
+	<vocation id="134"/>
+	<vocation id="135"/>
+	<vocation id="136"/>
+	</instant>
+	<!-- area usa o Demon Furie -->
+	<instant name="Death Cannon" words="Death Cannon" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/freeza/death cannon.lua">
+	<!-- Freeza -->
+	<vocation id="120"/>
+	<vocation id="121"/>
+	<vocation id="122"/>
+	<vocation id="123"/>
+	<vocation id="124"/>
+	<vocation id="130"/>
+	<vocation id="131"/>
+	<vocation id="132"/>
+	<vocation id="133"/>
+	<vocation id="134"/>
+	<vocation id="135"/>
+	<vocation id="136"/>
+
+	<!-- Cooler -->
+	<vocation id="140"/>
+	<vocation id="141"/>
+	<vocation id="142"/>
+	<vocation id="143"/>
+	<vocation id="144"/>
+	<vocation id="150"/>
+	<vocation id="151"/>
+	<vocation id="152"/>
+	<vocation id="153"/>
+	<vocation id="154"/>
+	<vocation id="155"/>
+	<vocation id="156"/>
+	</instant>
+	<instant name="Divine Missile" words="Divine Missile" level="350" needtarget="1" mana="5250" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/freeza/divine missile.lua">
+	<!-- Freeza -->
+	<vocation id="120"/>
+	<vocation id="121"/>
+	<vocation id="122"/>
+	<vocation id="123"/>
+	<vocation id="124"/>
+	<vocation id="130"/>
+	<vocation id="131"/>
+	<vocation id="132"/>
+	<vocation id="133"/>
+	<vocation id="134"/>
+	<vocation id="135"/>
+	<vocation id="136"/>
+
+	<!-- Cooler -->
+	<vocation id="140"/>
+	<vocation id="141"/>
+	<vocation id="142"/>
+	<vocation id="143"/>
+	<vocation id="144"/>
+	<vocation id="150"/>
+	<vocation id="151"/>
+	<vocation id="152"/>
+	<vocation id="153"/>
+	<vocation id="154"/>
+	<vocation id="155"/>
+	<vocation id="156"/>
+	</instant>
+
+
+	<!-- Cooler -->
+	<!-- Bomb usa o Death Ball-->
+	<instant name="Nova Blast" words="Nova Blast" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/cooler/nova blast.lua">
+	<vocation id="140"/>
+	<vocation id="141"/>
+	<vocation id="142"/>
+	<vocation id="143"/>
+	<vocation id="144"/>
+	<vocation id="150"/>
+	<vocation id="151"/>
+	<vocation id="152"/>
+	<vocation id="153"/>
+	<vocation id="154"/>
+	<vocation id="155"/>
+	<vocation id="156"/>
+	</instant>
+	<!-- area usa o Demon Furie -->
+	<!-- Canudo Cooler Death Cannon-->
+	<!-- Especial Coller Divine Missile -->
+	
+	
+	<!-- Cell -->
+	<instant name="Kyushu" words="Kyushu" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/cell/kyushu.lua">
+	<vocation id="160"/>
+	<vocation id="161"/>
+	<vocation id="162"/>
+	<vocation id="163"/>
+	<vocation id="164"/>
+	<vocation id="170"/>
+	<vocation id="171"/>
+	<vocation id="172"/>
+	<vocation id="173"/>
+	<vocation id="174"/>
+	<vocation id="175"/>
+	<vocation id="176"/>
+	</instant>
+	<instant name="Hell Granade" words="Hell Granade" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/cell/hell granade.lua">
+	<vocation id="160"/>
+	<vocation id="161"/>
+	<vocation id="162"/>
+	<vocation id="163"/>
+	<vocation id="164"/>
+	<vocation id="170"/>
+	<vocation id="171"/>
+	<vocation id="172"/>
+	<vocation id="173"/>
+	<vocation id="174"/>
+	<vocation id="175"/>
+	<vocation id="176"/>
+	</instant>
+	<instant name="Shishin No Ken" words="Shishin No Ken" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/cell/shishin no ken.lua">
+	<vocation id="160"/>
+	<vocation id="161"/>
+	<vocation id="162"/>
+	<vocation id="163"/>
+	<vocation id="164"/>
+	<vocation id="170"/>
+	<vocation id="171"/>
+	<vocation id="172"/>
+	<vocation id="173"/>
+	<vocation id="174"/>
+	<vocation id="175"/>
+	<vocation id="176"/>
+	</instant>
+	<instant name="Super Kamehameha" words="Super Kamehameha" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/cell/super kamehameha.lua">
+	<vocation id="160"/>
+	<vocation id="161"/>
+	<vocation id="162"/>
+	<vocation id="163"/>
+	<vocation id="164"/>
+	<vocation id="170"/>
+	<vocation id="171"/>
+	<vocation id="172"/>
+	<vocation id="173"/>
+	<vocation id="174"/>
+	<vocation id="175"/>
+	<vocation id="176"/>
+	</instant>
+	<instant name="Absorb Life" words="Absorb Life" level="350" needtarget="1" mana="5250" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/cell/absorb life.lua">
+	<vocation id="160"/>
+	<vocation id="161"/>
+	<vocation id="162"/>
+	<vocation id="163"/>
+	<vocation id="164"/>
+	<vocation id="170"/>
+	<vocation id="171"/>
+	<vocation id="172"/>
+	<vocation id="173"/>
+	<vocation id="174"/>
+	<vocation id="175"/>
+	<vocation id="176"/>
+	</instant>
+
+
+	<!-- Gohan -->
+	<instant name="Mystic Shoot" words="Mystic Shoot" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/gohan/mystic shoot.lua">
+	<vocation id="180"/>
+	<vocation id="181"/>
+	<vocation id="182"/>
+	<vocation id="183"/>
+	<vocation id="184"/>
+	<vocation id="190"/>
+	<vocation id="191"/>
+	<vocation id="192"/>
+	<vocation id="193"/>
+	<vocation id="194"/>
+	<vocation id="195"/>
+	<vocation id="196"/>
+	</instant>
+	<instant name="Super Saiyaman Blast" words="Super saiyaman Blast" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/gohan/super saiyaman blast.lua">
+	<vocation id="180"/>
+	<vocation id="181"/>
+	<vocation id="182"/>
+	<vocation id="183"/>
+	<vocation id="184"/>
+	<vocation id="190"/>
+	<vocation id="191"/>
+	<vocation id="192"/>
+	<vocation id="193"/>
+	<vocation id="194"/>
+	<vocation id="195"/>
+	<vocation id="196"/>
+	</instant>
+	<instant name="Super saiyaman Furie" words="Super saiyaman Furie" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/gohan/super saiyaman furie.lua">
+	<vocation id="180"/>
+	<vocation id="181"/>
+	<vocation id="182"/>
+	<vocation id="183"/>
+	<vocation id="184"/>
+	<vocation id="190"/>
+	<vocation id="191"/>
+	<vocation id="192"/>
+	<vocation id="193"/>
+	<vocation id="194"/>
+	<vocation id="195"/>
+	<vocation id="196"/>
+	</instant>
+	<instant name="Masenko" words="Masenko" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/gohan/masenko.lua">
+	<vocation id="180"/>
+	<vocation id="181"/>
+	<vocation id="182"/>
+	<vocation id="183"/>
+	<vocation id="184"/>
+	<vocation id="190"/>
+	<vocation id="191"/>
+	<vocation id="192"/>
+	<vocation id="193"/>
+	<vocation id="194"/>
+	<vocation id="195"/>
+	<vocation id="196"/>
+
+	<!-- Trunks -->
+	<vocation id="200"/>
+	<vocation id="201"/>
+	<vocation id="202"/>
+	<vocation id="203"/>
+	<vocation id="204"/>
+	<vocation id="210"/>
+	<vocation id="211"/>
+	<vocation id="212"/>
+	<vocation id="213"/>
+	<vocation id="214"/>
+	<vocation id="215"/>
+	<vocation id="216"/>
+	</instant>
+	<instant name="Release Potential" words="Release Potential" level="350" needtarget="0" mana="5250" premium="0" cooldown="0" needlearn="0" script="vocation/gohan/release potential.lua">
+	<vocation id="180"/>
+	<vocation id="181"/>
+	<vocation id="182"/>
+	<vocation id="183"/>
+	<vocation id="184"/>
+	<vocation id="190"/>
+	<vocation id="191"/>
+	<vocation id="192"/>
+	<vocation id="193"/>
+	<vocation id="194"/>
+	<vocation id="195"/>
+	<vocation id="196"/>
+	</instant>
+
+	<!-- Trunks -->
+	<instant name="Finish Buster" words="Finish Buster" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/trunks/finish buster.lua">
+	<vocation id="200"/>
+	<vocation id="201"/>
+	<vocation id="202"/>
+	<vocation id="203"/>
+	<vocation id="204"/>
+	<vocation id="210"/>
+	<vocation id="211"/>
+	<vocation id="212"/>
+	<vocation id="213"/>
+	<vocation id="214"/>
+	<vocation id="215"/>
+	<vocation id="216"/>
+	</instant>
+	<instant name="Burning Attack" words="Burning Attack" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/trunks/burning attack.lua">
+	<vocation id="200"/>
+	<vocation id="201"/>
+	<vocation id="202"/>
+	<vocation id="203"/>
+	<vocation id="204"/>
+	<vocation id="210"/>
+	<vocation id="211"/>
+	<vocation id="212"/>
+	<vocation id="213"/>
+	<vocation id="214"/>
+	<vocation id="215"/>
+	<vocation id="216"/>
+	</instant>
+	<instant name="Sword Furie" words="Sword Furie" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/trunks/sword furie.lua">
+	<vocation id="200"/>
+	<vocation id="201"/>
+	<vocation id="202"/>
+	<vocation id="203"/>
+	<vocation id="204"/>
+	<vocation id="210"/>
+	<vocation id="211"/>
+	<vocation id="212"/>
+	<vocation id="213"/>
+	<vocation id="214"/>
+	<vocation id="215"/>
+	<vocation id="216"/>
+	</instant>
+	<!-- usa o canudo masenko -->
+	<instant name="Movement Sword" words="Movement Sword" level="350" needtarget="1" mana="5250" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/trunks/movement sword.lua">
+	<vocation id="160"/>
+	<vocation id="161"/>
+	<vocation id="162"/>
+	<vocation id="163"/>
+	<vocation id="164"/>
+	<vocation id="170"/>
+	<vocation id="171"/>
+	<vocation id="172"/>
+	<vocation id="173"/>
+	<vocation id="174"/>
+	<vocation id="175"/>
+	<vocation id="176"/>
+	</instant>
+
+	<!-- Boo -->
+	<instant name="Vanishing Ball" words="Vanishing Ball" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/boo/vanishing ball.lua">
+	<vocation id="220"/>
+	<vocation id="221"/>
+	<vocation id="222"/>
+	<vocation id="223"/>
+	<vocation id="224"/>
+	<vocation id="230"/>
+	<vocation id="231"/>
+	<vocation id="232"/>
+	<vocation id="233"/>
+	<vocation id="234"/>
+	<vocation id="235"/>
+	<vocation id="236"/>
+	</instant>
+	<instant name="Boo Pink Ball" words="Boo Pink Ball" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/boo/boo pink ball.lua">
+	<vocation id="220"/>
+	<vocation id="221"/>
+	<vocation id="222"/>
+	<vocation id="223"/>
+	<vocation id="224"/>
+	<vocation id="230"/>
+	<vocation id="231"/>
+	<vocation id="232"/>
+	<vocation id="233"/>
+	<vocation id="234"/>
+	<vocation id="235"/>
+	<vocation id="236"/>
+	</instant>
+	<instant name="Pink Wave" words="Pink Wave" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/boo/pink wave.lua">
+	<vocation id="220"/>
+	<vocation id="221"/>
+	<vocation id="222"/>
+	<vocation id="223"/>
+	<vocation id="224"/>
+	<vocation id="230"/>
+	<vocation id="231"/>
+	<vocation id="232"/>
+	<vocation id="233"/>
+	<vocation id="234"/>
+	<vocation id="235"/>
+	<vocation id="236"/>
+
+	<!-- Uub -->
+	<vocation id="280"/>
+	<vocation id="281"/>
+	<vocation id="282"/>
+	<vocation id="283"/>
+	<vocation id="284"/>
+	<vocation id="290"/>
+	<vocation id="291"/>
+	<vocation id="292"/>
+	<vocation id="293"/>
+	<vocation id="294"/>
+	<vocation id="295"/>
+	<vocation id="296"/>
+	</instant>
+	<instant name="Boo Kamehameha" words="Boo Kamehameha" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/boo/boo kamehameha.lua">
+	<vocation id="220"/>
+	<vocation id="221"/>
+	<vocation id="222"/>
+	<vocation id="223"/>
+	<vocation id="224"/>
+	<vocation id="230"/>
+	<vocation id="231"/>
+	<vocation id="232"/>
+	<vocation id="233"/>
+	<vocation id="234"/>
+	<vocation id="235"/>
+	<vocation id="236"/>
+	</instant>
+	<instant name="Transmuter Ray" words="Transmuter Ray" level="350" needtarget="1" mana="5250" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/boo/transmuter ray.lua">
+	<vocation id="220"/>
+	<vocation id="221"/>
+	<vocation id="222"/>
+	<vocation id="223"/>
+	<vocation id="224"/>
+	<vocation id="230"/>
+	<vocation id="231"/>
+	<vocation id="232"/>
+	<vocation id="233"/>
+	<vocation id="234"/>
+	<vocation id="235"/>
+	<vocation id="236"/>
+	</instant>
+
+
+	<!-- Dende -->
+	<instant name="Absolut Attack" words="Absolut Attack" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/dende/absolut attack.lua">
+	<vocation id="240"/>
+	<vocation id="241"/>
+	<vocation id="242"/>
+	<vocation id="243"/>
+	<vocation id="244"/>
+	<vocation id="250"/>
+	<vocation id="251"/>
+	<vocation id="252"/>
+	<vocation id="253"/>
+	<vocation id="254"/>
+	<vocation id="255"/>
+	<vocation id="256"/>
+	</instant>
+	<!-- fast do dende é o hellzone granade -->
+	<instant name="Heal Friend" words="Heal Friend" level="250" needtarget="0" mana="3750" premium="0" needlearn="0" playernameparam="1" params="1" cooldown="1000" script="vocation/dende/heal friend.lua">
+	<vocation id="240"/>
+	<vocation id="241"/>
+	<vocation id="242"/>
+	<vocation id="243"/>
+	<vocation id="244"/>
+	<vocation id="250"/>
+	<vocation id="251"/>
+	<vocation id="252"/>
+	<vocation id="253"/>
+	<vocation id="254"/>
+	<vocation id="255"/>
+	<vocation id="256"/>
+	</instant>
+	<instant name="Create Senzu Red" words="Create Senzu Red" level="350" needtarget="0" mana="150000" soul="100" premium="1" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/dende/create senzu red.lua">
+	<vocation id="250"/>
+	<vocation id="251"/>
+	<vocation id="252"/>
+	<vocation id="253"/>
+	<vocation id="254"/>
+	<vocation id="255"/>
+	<vocation id="256"/>
+	</instant>
+
+
+	<!-- Broly -->
+	<instant name="Barakuitsu Rio" words="Barakuitsu Rio" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/broly/barakuitsu rio.lua">
+	<vocation id="260"/>
+	<vocation id="261"/>
+	<vocation id="262"/>
+	<vocation id="263"/>
+	<vocation id="264"/>
+	<vocation id="270"/>
+	<vocation id="271"/>
+	<vocation id="272"/>
+	<vocation id="273"/>
+	<vocation id="274"/>
+	<vocation id="275"/>
+	<vocation id="276"/>
+	</instant>
+	<instant name="Saiyanjin Blast" words="Saiyanjin Blast" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/broly/saiyanjin blast.lua">
+	<vocation id="260"/>
+	<vocation id="261"/>
+	<vocation id="262"/>
+	<vocation id="263"/>
+	<vocation id="264"/>
+	<vocation id="270"/>
+	<vocation id="271"/>
+	<vocation id="272"/>
+	<vocation id="273"/>
+	<vocation id="274"/>
+	<vocation id="275"/>
+	<vocation id="276"/>
+	</instant>
+	<instant name="Burasutameteo" words="Burasutameteo" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/broly/burasutameteo.lua">
+	<vocation id="220"/>
+	<vocation id="221"/>
+	<vocation id="222"/>
+	<vocation id="223"/>
+	<vocation id="224"/>
+	<vocation id="230"/>
+	<vocation id="231"/>
+	<vocation id="232"/>
+	<vocation id="233"/>
+	<vocation id="234"/>
+	<vocation id="235"/>
+	<vocation id="236"/>
+	</instant>
+	<instant name="Barakuitsu Cannon" words="Barakuitsu Cannon" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/broly/barakuitsu cannon.lua">
+	<vocation id="260"/>
+	<vocation id="261"/>
+	<vocation id="262"/>
+	<vocation id="263"/>
+	<vocation id="264"/>
+	<vocation id="270"/>
+	<vocation id="271"/>
+	<vocation id="272"/>
+	<vocation id="273"/>
+	<vocation id="274"/>
+	<vocation id="275"/>
+	<vocation id="276"/>
+	</instant>
+	<instant name="Imune Attack" words="Imune Attack" level="350" needtarget="0" mana="5250" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/broly/imune attack.lua">
+	<vocation id="260"/>
+	<vocation id="261"/>
+	<vocation id="262"/>
+	<vocation id="263"/>
+	<vocation id="264"/>
+	<vocation id="270"/>
+	<vocation id="271"/>
+	<vocation id="272"/>
+	<vocation id="273"/>
+	<vocation id="274"/>
+	<vocation id="275"/>
+	<vocation id="276"/>
+	</instant>
+
+
+	<!-- Uub -->
+	<instant name="Lightning Impact" words="Lightning Impact" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/uub/lightning impact.lua">
+	<vocation id="280"/>
+	<vocation id="281"/>
+	<vocation id="282"/>
+	<vocation id="283"/>
+	<vocation id="284"/>
+	<vocation id="290"/>
+	<vocation id="291"/>
+	<vocation id="292"/>
+	<vocation id="293"/>
+	<vocation id="294"/>
+	<vocation id="295"/>
+	<vocation id="296"/>
+	</instant>
+	<instant name="Pink Ball" words="Pink Ball" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/uub/pink ball.lua">
+	<vocation id="280"/>
+	<vocation id="281"/>
+	<vocation id="282"/>
+	<vocation id="283"/>
+	<vocation id="284"/>
+	<vocation id="290"/>
+	<vocation id="291"/>
+	<vocation id="292"/>
+	<vocation id="293"/>
+	<vocation id="294"/>
+	<vocation id="295"/>
+	<vocation id="296"/>
+	</instant>
+	<instant name="Soft Attack" words="Soft Attack" level="350" needtarget="1" mana="5250" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/uub/soft attack.lua">
+	<vocation id="280"/>
+	<vocation id="281"/>
+	<vocation id="282"/>
+	<vocation id="283"/>
+	<vocation id="284"/>
+	<vocation id="290"/>
+	<vocation id="291"/>
+	<vocation id="292"/>
+	<vocation id="293"/>
+	<vocation id="294"/>
+	<vocation id="295"/>
+	<vocation id="296"/>
+	</instant>
+
+
+	<!-- Tsuful -->
+	<!-- 1ball do tsuful é o death ball -->
+	<instant name="Ultimate Shine" words="Ultimate Shine" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/tsuful/ultimate shine.lua">
+	<vocation id="300"/>
+	<vocation id="301"/>
+	<vocation id="302"/>
+	<vocation id="303"/>
+	<vocation id="304"/>
+	<vocation id="310"/>
+	<vocation id="311"/>
+	<vocation id="312"/>
+	<vocation id="313"/>
+	<vocation id="314"/>
+	<vocation id="315"/>
+	<vocation id="316"/>
+	</instant>
+	<instant name="Ultra Final Flash" words="Ultra Final Flash" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/tsuful/ultra final flash.lua">
+	<vocation id="300"/>
+	<vocation id="301"/>
+	<vocation id="302"/>
+	<vocation id="303"/>
+	<vocation id="304"/>
+	<vocation id="310"/>
+	<vocation id="311"/>
+	<vocation id="312"/>
+	<vocation id="313"/>
+	<vocation id="314"/>
+	<vocation id="315"/>
+	<vocation id="316"/>
+	</instant>
+	<instant name="Transformation Status" words="Transformation Status" level="350" needtarget="1" mana="5250" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/tsuful/transformation status.lua">
+	<vocation id="300"/>
+	<vocation id="301"/>
+	<vocation id="302"/>
+	<vocation id="303"/>
+	<vocation id="304"/>
+	<vocation id="310"/>
+	<vocation id="311"/>
+	<vocation id="312"/>
+	<vocation id="313"/>
+	<vocation id="314"/>
+	<vocation id="315"/>
+	<vocation id="316"/>
+	</instant>
+
+	<!-- Bardock -->
+	<instant name="Energy Shyotu" words="Energy Shyotu" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/bardock/energy shyotu.lua">
+	<vocation id="320"/>
+	<vocation id="321"/>
+	<vocation id="322"/>
+	<vocation id="323"/>
+	<vocation id="324"/>
+	<vocation id="330"/>
+	<vocation id="331"/>
+	<vocation id="332"/>
+	<vocation id="333"/>
+	<vocation id="334"/>
+	<vocation id="335"/>
+	<vocation id="336"/>
+	</instant>
+	<instant name="Soudou Yari" words="Soudou Yari" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/bardock/soudou yari.lua">
+	<vocation id="320"/>
+	<vocation id="321"/>
+	<vocation id="322"/>
+	<vocation id="323"/>
+	<vocation id="324"/>
+	<vocation id="330"/>
+	<vocation id="331"/>
+	<vocation id="332"/>
+	<vocation id="333"/>
+	<vocation id="334"/>
+	<vocation id="335"/>
+	<vocation id="336"/>
+	</instant>
+	<instant name="Spirit Cannon" words="Spirit Cannon" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/bardock/spirit cannon.lua">
+	<vocation id="320"/>
+	<vocation id="321"/>
+	<vocation id="322"/>
+	<vocation id="323"/>
+	<vocation id="324"/>
+	<vocation id="330"/>
+	<vocation id="331"/>
+	<vocation id="332"/>
+	<vocation id="333"/>
+	<vocation id="334"/>
+	<vocation id="335"/>
+	<vocation id="336"/>
+	</instant>
+	<instant name="Transform Bardock Oozaru" words="Transform Bardock Oozaru" level="350" needtarget="0" mana="5250" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/bardock/transform bardock oozaru.lua">
+	<vocation id="300"/>
+	<vocation id="301"/>
+	<vocation id="302"/>
+	<vocation id="303"/>
+	<vocation id="304"/>
+	<vocation id="310"/>
+	<vocation id="311"/>
+	<vocation id="312"/>
+	<vocation id="313"/>
+	<vocation id="314"/>
+	<vocation id="315"/>
+	<vocation id="316"/>
+	</instant>
+
+
+	<!-- Kuririn -->
+	<instant name="Kienzan" words="Kienzan" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/kuririn/kienzan.lua">
+	<vocation id="340"/>
+	<vocation id="341"/>
+	<vocation id="342"/>
+	<vocation id="343"/>
+	<vocation id="344"/>
+	<vocation id="350"/>
+	<vocation id="351"/>
+	<vocation id="352"/>
+	<vocation id="353"/>
+	<vocation id="354"/>
+	<vocation id="355"/>
+	<vocation id="356"/>
+	</instant>
+	<instant name="Blast Kienzan" words="Blast Kienzan" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/kuririn/blast kienzan.lua">
+	<vocation id="340"/>
+	<vocation id="341"/>
+	<vocation id="342"/>
+	<vocation id="343"/>
+	<vocation id="344"/>
+	<vocation id="350"/>
+	<vocation id="351"/>
+	<vocation id="352"/>
+	<vocation id="353"/>
+	<vocation id="354"/>
+	<vocation id="355"/>
+	<vocation id="356"/>
+	</instant>
+	<instant name="Energy Wave" words="Energy Wave" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/kuririn/energy wave.lua">
+	<vocation id="220"/>
+	<vocation id="221"/>
+	<vocation id="222"/>
+	<vocation id="223"/>
+	<vocation id="224"/>
+	<vocation id="230"/>
+	<vocation id="231"/>
+	<vocation id="232"/>
+	<vocation id="233"/>
+	<vocation id="234"/>
+	<vocation id="235"/>
+	<vocation id="236"/>
+	</instant>
+	<!-- canudo do kuririn usa kamehameha -->
+	<instant name="Mirage Attack" words="Mirage Attack" level="350" needtarget="0" mana="5250" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/kuririn/mirage attack.lua">
+	<vocation id="340"/>
+	<vocation id="341"/>
+	<vocation id="342"/>
+	<vocation id="343"/>
+	<vocation id="344"/>
+	<vocation id="350"/>
+	<vocation id="351"/>
+	<vocation id="352"/>
+	<vocation id="353"/>
+	<vocation id="354"/>
+	<vocation id="355"/>
+	<vocation id="356"/>
+	</instant>
+
+
+	<!-- Pan -->
+	<instant name="Blue Ball" words="Blue Ball" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/pan/blue ball.lua">
+	<vocation id="360"/>
+	<vocation id="361"/>
+	<vocation id="362"/>
+	<vocation id="363"/>
+	<vocation id="364"/>
+	<vocation id="370"/>
+	<vocation id="371"/>
+	<vocation id="372"/>
+	<vocation id="373"/>
+	<vocation id="374"/>
+	<vocation id="375"/>
+	<vocation id="376"/>
+	</instant>
+	<instant name="Small Explosion Ball" words="Small Explosion Ball" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/pan/small explosion ball.lua">
+	<vocation id="360"/>
+	<vocation id="361"/>
+	<vocation id="362"/>
+	<vocation id="363"/>
+	<vocation id="364"/>
+	<vocation id="370"/>
+	<vocation id="371"/>
+	<vocation id="372"/>
+	<vocation id="373"/>
+	<vocation id="374"/>
+	<vocation id="375"/>
+	<vocation id="376"/>
+	</instant>
+	<!-- area da pan é o area do goku -->
+	<!-- canudo da pan é o kamehameha -->
+	<instant name="Giru Summon" words="Giru Summon" level="350" needtarget="0" mana="5250" premium="0" cooldown="0" needlearn="0" script="vocation/pan/giru summon.lua">
+	<vocation id="360"/>
+	<vocation id="361"/>
+	<vocation id="362"/>
+	<vocation id="363"/>
+	<vocation id="364"/>
+	<vocation id="370"/>
+	<vocation id="371"/>
+	<vocation id="372"/>
+	<vocation id="373"/>
+	<vocation id="374"/>
+	<vocation id="375"/>
+	<vocation id="376"/>
+	</instant>
+
+
+	<!-- Shenron -->
+	<instant name="Omega Cannon" words="Omega Cannon" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/shenron/omega cannon.lua">
+	<vocation id="380"/>
+	<vocation id="381"/>
+	<vocation id="382"/>
+	<vocation id="383"/>
+	<vocation id="384"/>
+	<vocation id="390"/>
+	<vocation id="391"/>
+	<vocation id="392"/>
+	<vocation id="393"/>
+	<vocation id="394"/>
+	<vocation id="395"/>
+	<vocation id="396"/>
+	</instant>
+	<instant name="Negative Karma Ball" words="Negative Karma Ball" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/shenron/negative karma ball.lua">
+	<vocation id="380"/>
+	<vocation id="381"/>
+	<vocation id="382"/>
+	<vocation id="383"/>
+	<vocation id="384"/>
+	<vocation id="390"/>
+	<vocation id="391"/>
+	<vocation id="392"/>
+	<vocation id="393"/>
+	<vocation id="394"/>
+	<vocation id="395"/>
+	<vocation id="396"/>
+	</instant>
+	<instant name="Super Hell Granade" words="Super Hell Granade" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/shenron/super hell granade.lua">
+	<vocation id="380"/>
+	<vocation id="381"/>
+	<vocation id="382"/>
+	<vocation id="383"/>
+	<vocation id="384"/>
+	<vocation id="390"/>
+	<vocation id="391"/>
+	<vocation id="392"/>
+	<vocation id="393"/>
+	<vocation id="394"/>
+	<vocation id="395"/>
+	<vocation id="396"/>
+	</instant>
+	<instant name="Fire Storm" words="Fire Storm" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/shenron/fire storm.lua">
+	<vocation id="380"/>
+	<vocation id="381"/>
+	<vocation id="382"/>
+	<vocation id="383"/>
+	<vocation id="384"/>
+	<vocation id="390"/>
+	<vocation id="391"/>
+	<vocation id="392"/>
+	<vocation id="393"/>
+	<vocation id="394"/>
+	<vocation id="395"/>
+	<vocation id="396"/>
+	</instant>
+	<instant name="Final Hell Cannon" words="Final Hell Cannon" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/shenron/final hell cannon.lua">
+	<vocation id="380"/>
+	<vocation id="381"/>
+	<vocation id="382"/>
+	<vocation id="383"/>
+	<vocation id="384"/>
+	<vocation id="390"/>
+	<vocation id="391"/>
+	<vocation id="392"/>
+	<vocation id="393"/>
+	<vocation id="394"/>
+	<vocation id="395"/>
+	<vocation id="396"/>
+	</instant>
+	<instant name="Omega Extra Life" words="Omega Extra Life" level="350" needtarget="0" mana="5250" premium="0" cooldown="0" needlearn="0" script="vocation/shenron/omega extra life.lua">
+	<vocation id="380"/>
+	<vocation id="381"/>
+	<vocation id="382"/>
+	<vocation id="383"/>
+	<vocation id="384"/>
+	<vocation id="390"/>
+	<vocation id="391"/>
+	<vocation id="392"/>
+	<vocation id="393"/>
+	<vocation id="394"/>
+	<vocation id="395"/>
+	<vocation id="396"/>
+	</instant>
+
+
+	<!-- Kame -->
+	<instant name="Turtle Devastation" words="Turtle Devastation" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/kame/turtle devastation.lua">
+	<vocation id="400"/>
+	<vocation id="401"/>
+	<vocation id="402"/>
+	<vocation id="403"/>
+	<vocation id="404"/>
+	<vocation id="410"/>
+	<vocation id="411"/>
+	<vocation id="412"/>
+	<vocation id="413"/>
+	<vocation id="414"/>
+	<vocation id="415"/>
+	<vocation id="416"/>
+	</instant>
+	<instant name="Roshi Attack" words="Roshi Attack" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/kame/roshi attack.lua">
+	<vocation id="400"/>
+	<vocation id="401"/>
+	<vocation id="402"/>
+	<vocation id="403"/>
+	<vocation id="404"/>
+	<vocation id="410"/>
+	<vocation id="411"/>
+	<vocation id="412"/>
+	<vocation id="413"/>
+	<vocation id="414"/>
+	<vocation id="415"/>
+	<vocation id="416"/>
+	</instant>
+	<instant name="Full Spirit" words="Full Spirit" level="200" needtarget="0" mana="2600" premium="0" cooldown="1500" blockwalls="1" needlearn="0" script="vocation/kame/full spirit.lua">
+	<vocation id="400"/>
+	<vocation id="401"/>
+	<vocation id="402"/>
+	<vocation id="403"/>
+	<vocation id="404"/>
+	<vocation id="410"/>
+	<vocation id="411"/>
+	<vocation id="412"/>
+	<vocation id="413"/>
+	<vocation id="414"/>
+	<vocation id="415"/>
+	<vocation id="416"/>
+	</instant>
+	<instant name="Chou Kamehameha" words="Chou Kamehameha" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/kame/chou kamehameha.lua">
+	<vocation id="400"/>
+	<vocation id="401"/>
+	<vocation id="402"/>
+	<vocation id="403"/>
+	<vocation id="404"/>
+	<vocation id="410"/>
+	<vocation id="411"/>
+	<vocation id="412"/>
+	<vocation id="413"/>
+	<vocation id="414"/>
+	<vocation id="415"/>
+	<vocation id="416"/>
+
+	<!-- kame -->
+	<vocation id="420"/>
+	<vocation id="421"/>
+	<vocation id="422"/>
+	<vocation id="423"/>
+	<vocation id="424"/>
+	<vocation id="430"/>
+	<vocation id="431"/>
+	<vocation id="432"/>
+	<vocation id="433"/>
+	<vocation id="434"/>
+	<vocation id="435"/>
+	<vocation id="436"/>
+	</instant>
+	<instant name="Mafuba" words="Mafuba" level="350" aggressive="1" needtarget="1" mana="5250" premium="0" icon="126" cooldown="0" needlearn="0" script="vocation/kame/mafuba.lua">
+	<vocation id="400"/>
+	<vocation id="401"/>
+	<vocation id="402"/>
+	<vocation id="403"/>
+	<vocation id="404"/>
+	<vocation id="410"/>
+	<vocation id="411"/>
+	<vocation id="412"/>
+	<vocation id="413"/>
+	<vocation id="414"/>
+	<vocation id="415"/>
+	<vocation id="416"/>
+	</instant>
+
+	<!-- Vegetto -->
+	<instant name="Final Ryuken Rage" words="Final Ryuken Rage" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/vegetto/final ryuken rage.lua">
+	<vocation id="420"/>
+	<vocation id="421"/>
+	<vocation id="422"/>
+	<vocation id="423"/>
+	<vocation id="424"/>
+	<vocation id="430"/>
+	<vocation id="431"/>
+	<vocation id="432"/>
+	<vocation id="433"/>
+	<vocation id="434"/>
+	<vocation id="435"/>
+	<vocation id="436"/>
+	</instant>
+	<instant name="Renzoku Kikouha" words="Renzoku Kikouha" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/vegetto/renzoku kikouha.lua">
+	<vocation id="420"/>
+	<vocation id="421"/>
+	<vocation id="422"/>
+	<vocation id="423"/>
+	<vocation id="424"/>
+	<vocation id="430"/>
+	<vocation id="431"/>
+	<vocation id="432"/>
+	<vocation id="433"/>
+	<vocation id="434"/>
+	<vocation id="435"/>
+	<vocation id="436"/>
+	</instant>
+	<!-- o canudo usa o cho kamehameha -->
+	<instant name="Instant Kamehameha" words="Instant Kamehameha" level="350" aggressive="1" needtarget="1" mana="5250" premium="0" icon="126" cooldown="0" needlearn="0" script="vocation/vegetto/instant kamehameha.lua">
+	<vocation id="420"/>
+	<vocation id="421"/>
+	<vocation id="422"/>
+	<vocation id="423"/>
+	<vocation id="424"/>
+	<vocation id="430"/>
+	<vocation id="431"/>
+	<vocation id="432"/>
+	<vocation id="433"/>
+	<vocation id="434"/>
+	<vocation id="435"/>
+	<vocation id="436"/>
+	</instant>
+
+
+	<!-- Zaiko -->
+	<instant name="Saikosai Jakai" words="Saikosai Jakai" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/zaiko/saikosai jakai.lua">
+	<vocation id="440"/>
+	<vocation id="441"/>
+	<vocation id="442"/>
+	<vocation id="443"/>
+	<vocation id="444"/>
+	<vocation id="450"/>
+	<vocation id="451"/>
+	<vocation id="452"/>
+	<vocation id="453"/>
+	<vocation id="454"/>
+	<vocation id="455"/>
+	<vocation id="456"/>
+	</instant>
+	<instant name="Saikosai Boru" words="Saikosai Boru" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/zaiko/saikosai boru.lua">
+	<vocation id="440"/>
+	<vocation id="441"/>
+	<vocation id="442"/>
+	<vocation id="443"/>
+	<vocation id="444"/>
+	<vocation id="450"/>
+	<vocation id="451"/>
+	<vocation id="452"/>
+	<vocation id="453"/>
+	<vocation id="454"/>
+	<vocation id="455"/>
+	<vocation id="456"/>
+	</instant>
+	<instant name="Saiko Chou" words="Saiko Chou" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/zaiko/saiko chou.lua">
+	<vocation id="440"/>
+	<vocation id="441"/>
+	<vocation id="442"/>
+	<vocation id="443"/>
+	<vocation id="444"/>
+	<vocation id="450"/>
+	<vocation id="451"/>
+	<vocation id="452"/>
+	<vocation id="453"/>
+	<vocation id="454"/>
+	<vocation id="455"/>
+	<vocation id="456"/>
+	</instant>
+	<instant name="Enraged Defense" words="Enraged Defense" level="350" aggressive="0" needtarget="0" mana="5250" premium="0" icon="126" cooldown="0" needlearn="0" script="vocation/zaiko/enraged defense.lua">
+	<vocation id="440"/>
+	<vocation id="441"/>
+	<vocation id="442"/>
+	<vocation id="443"/>
+	<vocation id="444"/>
+	<vocation id="450"/>
+	<vocation id="451"/>
+	<vocation id="452"/>
+	<vocation id="453"/>
+	<vocation id="454"/>
+	<vocation id="455"/>
+	<vocation id="456"/>
+	</instant>
+
+
+	<!-- King -->
+	<instant name="Infernal Punch" words="Infernal Punch" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/king/infernal punch.lua">
+	<vocation id="460"/>
+	<vocation id="461"/>
+	<vocation id="462"/>
+	<vocation id="463"/>
+	<vocation id="464"/>
+	<vocation id="470"/>
+	<vocation id="471"/>
+	<vocation id="472"/>
+	<vocation id="473"/>
+	<vocation id="474"/>
+	<vocation id="475"/>
+	<vocation id="476"/>
+	</instant>
+	<instant name="Infernal Rage" words="Infernal Rage" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/king/infernal rage.lua">
+	<vocation id="460"/>
+	<vocation id="461"/>
+	<vocation id="462"/>
+	<vocation id="463"/>
+	<vocation id="464"/>
+	<vocation id="470"/>
+	<vocation id="471"/>
+	<vocation id="472"/>
+	<vocation id="473"/>
+	<vocation id="474"/>
+	<vocation id="475"/>
+	<vocation id="476"/>
+	</instant>
+	<instant name="Evil Cannon" words="Evil Cannon" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/king/evil cannon.lua">
+	<vocation id="460"/>
+	<vocation id="461"/>
+	<vocation id="462"/>
+	<vocation id="463"/>
+	<vocation id="464"/>
+	<vocation id="470"/>
+	<vocation id="471"/>
+	<vocation id="472"/>
+	<vocation id="473"/>
+	<vocation id="474"/>
+	<vocation id="475"/>
+	<vocation id="476"/>
+	</instant>
+	<instant name="Transform King Oozaru" words="Transform King Oozaru" level="350" needtarget="0" mana="5250" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/king/transform king oozaru.lua">
+	<vocation id="460"/>
+	<vocation id="461"/>
+	<vocation id="462"/>
+	<vocation id="463"/>
+	<vocation id="464"/>
+	<vocation id="470"/>
+	<vocation id="471"/>
+	<vocation id="472"/>
+	<vocation id="473"/>
+	<vocation id="474"/>
+	<vocation id="475"/>
+	<vocation id="476"/>
+	</instant>
+
+	<!-- C8 -->
+	<instant name="Concentrate Power" words="Concentrate Power" level="100" needtarget="1" mana="1500" premium="0" range="7" cooldown="0" blockwalls="1" needlearn="0" script="vocation/c8/concentrate power.lua">
+	<vocation id="480"/>
+	<vocation id="481"/>
+	<vocation id="482"/>
+	<vocation id="483"/>
+	<vocation id="484"/>
+	<vocation id="490"/>
+	<vocation id="491"/>
+	<vocation id="492"/>
+	<vocation id="493"/>
+	<vocation id="494"/>
+	<vocation id="495"/>
+	<vocation id="496"/>
+	</instant>
+	<instant name="Multiple Concentrate Power" words="Multiple Concentrate Power" level="170" needtarget="1" mana="2250" premium="0" range="7" cooldown="300" blockwalls="1" needlearn="0" script="vocation/c8/multiple concentrate power.lua">
+	<vocation id="480"/>
+	<vocation id="481"/>
+	<vocation id="482"/>
+	<vocation id="483"/>
+	<vocation id="484"/>
+	<vocation id="490"/>
+	<vocation id="491"/>
+	<vocation id="492"/>
+	<vocation id="493"/>
+	<vocation id="494"/>
+	<vocation id="495"/>
+	<vocation id="496"/>
+	</instant>
+	<instant name="Deadly Flash" words="Deadly Flash" level="250" needtarget="0" mana="3750" premium="0" cooldown="0" blockwalls="1" needlearn="0" script="vocation/c8/deadly flash.lua">
+	<vocation id="480"/>
+	<vocation id="481"/>
+	<vocation id="482"/>
+	<vocation id="483"/>
+	<vocation id="484"/>
+	<vocation id="490"/>
+	<vocation id="491"/>
+	<vocation id="492"/>
+	<vocation id="493"/>
+	<vocation id="494"/>
+	<vocation id="495"/>
+	<vocation id="496"/>
+	</instant>
+	<instant name="Mana Recoverer" words="Mana Recoverer" level="350" aggressive="0" needtarget="0" mana="5250" premium="0" icon="126" cooldown="0" needlearn="0" script="vocation/c8/mana recoverer.lua">
+	<vocation id="480"/>
+	<vocation id="481"/>
+	<vocation id="482"/>
+	<vocation id="483"/>
+	<vocation id="484"/>
+	<vocation id="490"/>
+	<vocation id="491"/>
+	<vocation id="492"/>
+	<vocation id="493"/>
+	<vocation id="494"/>
+	<vocation id="495"/>
+	<vocation id="496"/>
+	</instant>
+</spells>

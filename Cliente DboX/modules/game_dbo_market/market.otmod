@@ -1,0 +1,9 @@
+Module
+  name: game_dbo_market
+  description: DBO internal player market
+  author: GitHub Copilot
+  sandboxed: true
+  scripts: [ market ]
+  dependencies: [ client_topmenu ]
+  @onLoad: init()
+  @onUnload: terminate()

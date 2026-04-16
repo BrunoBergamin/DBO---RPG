@@ -1,0 +1,11 @@
+Module
+  name: game_hud
+  description: DBO control HUD
+  author: GitHub Copilot
+  sandboxed: true
+  autoload: true
+  scripts: [ hud ]
+  otuis: [ hud ]
+  dependencies: [ game_interface, game_topbar, game_aura, game_transform, game_combat, game_pet ]
+  @onLoad: init()
+  @onUnload: terminate()

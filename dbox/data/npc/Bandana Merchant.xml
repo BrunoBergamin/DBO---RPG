@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Bandana Merchant" script="redbandana.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="54" head="78" body="115" legs="85" feet="114" addons="2" />
+	<parameters>
+		<parameter key="message_greet" value="I give a red bandana for 5 black paper and 2 golds. Do you want to exchange?" />
+	</parameters>
+</npc>

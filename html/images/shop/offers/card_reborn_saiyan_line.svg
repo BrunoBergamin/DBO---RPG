@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="84" y1="44" x2="934" y2="724" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21110a"/>
+      <stop offset="1" stop-color="#345f8d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="768" rx="28" fill="url(#bg)"/>
+  <circle cx="822" cy="134" r="148" fill="#ffd05c" fill-opacity="0.22"/>
+  <path d="M372 184L430 92L486 188L536 124L592 214L544 296H404L356 228L372 184Z" fill="#0e1720" stroke="#ffd56d" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M372 314C408 286 462 270 514 270C598 270 684 314 716 382L756 472H268L310 386C324 358 344 332 372 314Z" fill="#15263a" stroke="#59d8ff" stroke-width="10"/>
+  <text x="106" y="586" fill="#fff0c8" font-family="Verdana, sans-serif" font-size="58" font-weight="700">Reborn Saiyan Line</text>
+  <text x="106" y="648" fill="#ffd892" font-family="Verdana, sans-serif" font-size="26">Goku, Gohan, Trunks, Broly, Bardock and Zaiko.</text>
+</svg>

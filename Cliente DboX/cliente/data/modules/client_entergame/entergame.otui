@@ -1,0 +1,191 @@
+StaticMainWindow
+  id: enterGame
+  @onEnter: EnterGame.doLogin()
+  size: 472 770
+  image-source: images/window
+  image-border: 25
+
+  Panel
+    id: nuvem
+    size: 741 382
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.horizontalCenter: parent.horizontalCenter
+
+  MenuLabel
+    !text: tr('Login:')
+    anchors.horizontalCenter: nuvem.horizontalCenter
+    anchors.top: nuvem.top
+    text-auto-resize: true
+    margin-top: 130
+    font: sono_bold_border_14
+
+  TextEdit
+    id: accountNameTextEdit
+    size: 313 72
+    image-source: images/input
+    color: white
+    anchors.horizontalCenter: nuvem.horizontalCenter
+    anchors.top: prev.bottom
+    margin-top: 2
+    font: sono_bold_border_14
+    padding: 25 35 0 30
+
+  MenuLabel
+    id: labelPassword
+    !text: tr('Senha:')
+    anchors.horizontalCenter: accountNameTextEdit.horizontalCenter
+    anchors.top: prev.bottom
+    margin-top: 10
+    text-auto-resize: true
+    font: sono_bold_border_14
+
+  PasswordTextEdit
+    id: accountPasswordTextEdit
+    size: 313 72
+    image-source: images/input
+    color: white
+    anchors.horizontalCenter: labelPassword.horizontalCenter
+    anchors.top: prev.bottom
+    margin-top: 2
+    font: sono_bold_border_14
+    padding: 25 35 0 30
+    
+
+  Panel
+    id: serverSelectorPanel
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    height: 52
+    on: false
+    visible: false
+    focusable: false
+    
+    $on:
+      visible: true
+      margin-top: 0
+    
+    $!on:
+      visible: false
+      margin-top: -52
+      
+    HorizontalSeparator
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: parent.top
+      margin-top: 10
+
+    MenuLabel
+      id: serverLabel
+      !text: tr('Server')
+      anchors.left: parent.left
+      anchors.top: prev.bottom
+      text-auto-resize: true    
+      margin-top: 5
+
+    ComboBox
+      id: serverSelector
+      anchors.left: prev.left
+      anchors.right: parent.right
+      anchors.top: serverLabel.bottom
+      margin-top: 2
+      margin-right: 3
+      menu-scroll: true
+      menu-height: 125
+      menu-scroll-step: 25
+      text-offset: 5 2
+      @onOptionChange: EnterGame.onServerChange()
+    
+  Panel
+    id: customServerSelectorPanel
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    height: 52
+    on: true
+    focusable: true
+    
+    $on:
+      visible: true
+      margin-top: 0
+    
+    $!on:
+      visible: false
+      margin-top: -52
+    
+    HorizontalSeparator
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: parent.top
+      margin-top: 8
+
+    MenuLabel
+      id: serverLabel
+      !text: tr('IP:PORT or URL')
+      anchors.left: prev.left
+      anchors.top: prev.bottom
+      margin-top: 8
+      text-auto-resize: true
+
+    TextEdit
+      id: serverHostTextEdit
+      !tooltip: tr('Make sure that your client uses\nthe correct game client version')
+      anchors.left: parent.left
+      anchors.top: serverLabel.bottom
+      margin-top: 2
+      width: 150
+
+    MenuLabel
+      id: clientLabel
+      !text: tr('Version')
+      anchors.left: serverHostTextEdit.right
+      anchors.top: serverLabel.top
+      text-auto-resize: true
+      margin-left: 10
+
+    ComboBox
+      id: clientVersionSelector
+      anchors.top: serverHostTextEdit.top
+      anchors.bottom: serverHostTextEdit.bottom
+      anchors.left: prev.left
+      anchors.right: parent.right
+      menu-scroll: true
+      menu-height: 125
+      menu-scroll-step: 25
+      margin-right: 3
+      
+  CheckBox
+    id: rememberPasswordBox
+    !text: tr('Relembrar sua senha')
+    !tooltip: tr('Esta opção faz lembra seu login e senha')
+    anchors.left: accountPasswordTextEdit.left
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-top: 20
+    margin-left: 55
+    font: sono_bold_border_14
+
+  UIButton
+    size: 160 80
+    tooltip: Clique aqui para se conectar.
+    anchors.bottom: parent.bottom
+    anchors.horizontalCenter: nuvem.horizontalCenter
+    opacity: 1
+    change-cursor-image: true
+    cursor: pointer
+    image-source: images/Enter_press1
+    margin-bottom: 30
+    margin-left: -4
+    @onClick: EnterGame.doLogin()
+
+    $hover:
+      opacity: 1
+
+  Label
+    id: serverInfoLabel
+    font: verdana-11px-rounded
+    anchors.top: prev.top
+    anchors.left: parent.left
+    margin-top: 5
+    color: green
+    text-auto-resize: true

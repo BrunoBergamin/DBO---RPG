@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Patrol Frost" nameDescription="a patrol frost" race="blood" experience="15000" speed="370" manacost="200">
+  <health now="340000" max="340000" />
+  <look type="202" head="114" body="94" legs="86" feet="76" corpse="12948" />
+  <targetchange interval="2000" chance="0" />
+  <strategy attack="100" defense="0" />
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag staticattack="85" />
+    <flag targetdistance="1" />
+    <flag ignorespawnblock="1" />
+    <flag runonhealth="0" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="700" min="-3200" max="-4000" />
+    <attack name="Area Attack" interval="5000" chance="30" range="7" min="-4500" max="-5800" />
+  </attacks>
+  <defenses armor="0" defense="0" />
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Your spheres belong to my patrol now." />
+    <voice sentence="Kneel before Freeza's empire!" />
+  </voices>
+  <loot>
+    <item id="12974" chance="35000" />
+    <item id="2148" countmax="50" chance="35000" />
+  </loot>
+</monster>

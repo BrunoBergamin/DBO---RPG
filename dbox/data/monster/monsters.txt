@@ -1,0 +1,152 @@
+xp leveis e multiple:
+Vida: lvl 1 a 50 = level * 99 - Dano: level * 5
+Vida: lvl 100 a 250 = level * 1500 - Dano: level * 18
+Vida: lvl 251 a 449 = level * 2000 - Dano: level * 25
+Vida: lvl 450 a 600 = level * 2800 - Dano: level * 33
+
+Quest: 
+1 a 150:  EX: lvl * 2 * 1500 -- se for plus + 20% de dano
+151 a 299:  EX: lvl * 4 * 3000 -- se for plus + 30% de dano
+300 a 400: EX: lvl * 8 * 6000 -- se for plus + 40% de dano
+401 a 500: EX: lvl * 10 * 8000 -- se for plus + 50% de dano
+
+Boss:
+1 a 99:  EX: lvl * 2500 
+100 a 150:  EX: lvl * 5 * 5000 + 10% - se for plus + 20%
+151 a 299:  EX: lvl * 10 * 7000 + 15% - se for plus + 40%
+300 a 400: EX: lvl * 15 * 14000 + 20% - se for plus + 60%
+500 a 600: EX: lvl * 18 * 16000 + 25% - se for plus + 60%
+
+
+Monsters Status + drops:
+BOOS:
+Boss level 50 - 125000 hp, 60-120 damage, 0 exp:
+Boss Janemba - 22 cents
+
+Boss level 200 - 5750000 hp,  3000-3600 damage, 0 exp:
+Boss Vegetto
+
+Boss level 200 PLUS - 6900000 hp, 3000-3600 damage, 0 exp:
+Boss Vegetto Furious
+
+Boss level 300 - 75600000 hp, 6400-7500 damage, 0 exp:
+BOSS Skeleton Janemba
+
+Boss level 400 - 100800000 hp, 6400-7500 damage, 0 exp:
+BOSS Goku Jr
+
+Boss level 500 - 100800000 hp, 6400-7500 damage, 0 exp:
+BOSS Goku Jr
+Boss Super Kuririn
+Boss Liquir
+
+Monster Level 1 - 50 hp, 0-5 damage, 50 exp:
+Snake
+
+Monster Level 3 - 150 hp, 0-15 damage, 150 exp:
+Wolf
+
+Monster Level 5 - 250 hp, 12-25 damage, 250 exp:
+Wolf Beast
+
+Monster Level 10 - 500 hp, 25-50 damage, 500 exp:
+Bandit Human -
+
+Monster Level 15 - 750 hp, 37-75 damage, 750 exp:
+Bandit Tiger -
+
+Monster Level 20 - 1000 hp, 50-100 damage, 1000 exp:
+Bandit Sword -
+
+Monster Level 25 - 1250 hp, 62-125 damage, 1250 exp:
+Dino - 
+
+Monster Level 40 - 2000 hp, 100-200 damage, 2000 exp:
+Triceratops - 
+Namekuseijin - 
+
+Monster Level 50 - 2500 hp, 125-250 damage, 2500 exp:
+Dinosaur - 
+Namekuseijin Warrior - 
+
+Monster Level 55 - 2750 hp, 137-275 damage, 2750 exp:
+Android - 
+Android Warrior - 
+
+Monster Level 60 - 3000 hp, 150-300 damage, 3000 exp:
+Terminator - 
+
+Monster Level 65 - 3250 hp, 162-325 damage, 3250 exp:
+Robotron - 
+
+Monster Level 70 - 3500 hp, 175-350 damage, 3500 exp:
+Tank - 
+
+Monster Level 100 - 150000 hp, 1300-1800 damage, 5000 exp:
+Poison Fly - 
+Yamu - 
+Scorpion - 
+Android 4 - 
+Ice Elemental - 
+
+Monster Level 150 - 225000 hp, 2000-2700 damage, 7500 exp:
+Dondoria - 
+Ancient Dinosaur - 
+Acqua - 
+Dragon - 
+Saibamen - 
+Janemba - 
+QUEST Big Namekuseijin - 
+QUEST Fire Elemental - 
+
+Monster Level 200 - 300000 hp, 3000-3600 damage, 10000 exp:
+Namekuseijin Furious - 
+Goku kaioken - 
+Nappa - 
+Vegeta - 
+White Saibaman - 
+gohan - 
+Frost - 
+Goku Ssj1 - 
+Big Janemba - 
+QUEST Vegetto - 
+
+Monster Level 250 - 375000 hp, 3600-4500 damage, 25000 exp:
+Spopovich - 
+Ryan Shenron - 
+Paikuhan - 
+Furious Janemba - 
+
+Monster Level 300 - 390000 hp, 6400-7500 damage, 30000 exp:
+Black Dragon - 
+Cell - 
+Hell Fight - 
+Big Broly - 
+Quest Dark Janemba - 
+Quest Strong Janemba - 
+
+Monster Level 350 - 700000 hp, 7400-8750 damage, 35000 exp:
+San Shenron - 
+Sun Shenron - 
+Quest Hell Janemba - 
+Quest Vegeta Ssj5 - 
+Quest Gohan Ssj5 - 
+
+Monster Level 400 - 800000 hp, 8000-10000 damage, 40000 exp:
+Gohan Ssj4 - 
+Goku Ssj4 - 
+Trunks Ssj4 - 
+Quest Rage Cooler - 
+Quest Gogeta - 
+Quest Saiyan - -- PLUS
+
+Monster Level 450 - 1260000 hp, 12200-14250 damage, 90000 exp:
+Uu Shenlong - 
+Shu Shenlong - 
+Dabura - 
+
+Monster Level 500 - 1400000 hp, 23000-26400 damage, 100000 exp:
+Li Shenron
+Red Max Shenron
+Quest Demonic
+Quest Super Broly -- PLUS

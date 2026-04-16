@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Pet Ancient Drake" nameDescription="an ancient drake" race="blood" experience="0" speed="390" manacost="0">
+  <health now="156000" max="156000" />
+  <look type="44" head="20" body="30" legs="40" feet="50" corpse="12948" />
+  <targetchange interval="2000" chance="0" />
+  <strategy attack="100" defense="0" />
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag staticattack="50" />
+    <flag targetdistance="1" />
+    <flag runonhealth="0" />
+    <flag ignorespawnblock="1" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="720" min="-2380" max="-3180" />
+    <attack name="Dragon Attack" interval="3800" chance="24" range="5" min="-1850" max="-2450" />
+  </attacks>
+  <defenses armor="20" defense="24" />
+  <immunities>
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Aaarh!" />
+    <voice sentence="Meu mestre comanda." />
+  </voices>
+</monster>

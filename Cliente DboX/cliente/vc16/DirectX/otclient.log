@@ -1,0 +1,143 @@
+﻿  animatedtext.cpp
+  animator.cpp
+  client.cpp
+  container.cpp
+  creature.cpp
+  creatures.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/animatedtext.cpp')
+  
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/container.cpp')
+  
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/client.cpp')
+  
+  discord.cpp
+P:\Cliente DboX\cliente\src\client\discord.h(1,10): error C1083: Não é possível abrir arquivo incluir: 'discord_register.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/discord.cpp')
+  
+  effect.cpp
+  game.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/creature.cpp')
+  
+  healthbars.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/creatures.cpp')
+  
+  houses.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/effect.cpp')
+  
+  item.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/game.cpp')
+  
+  itemtype.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/healthbars.cpp')
+  
+  lightview.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/houses.cpp')
+  
+  localplayer.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/item.cpp')
+  
+  luafunctions_client.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/itemtype.cpp')
+  
+  luavaluecasts_client.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/lightview.cpp')
+  
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/localplayer.cpp')
+  
+  map.cpp
+  mapio.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/luafunctions_client.cpp')
+  
+  minimap.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/luavaluecasts_client.cpp')
+  
+  missile.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/map.cpp')
+  
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/mapio.cpp')
+  
+  outfit.cpp
+  player.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/minimap.cpp')
+  
+  protocolcodes.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/missile.cpp')
+  
+  protocolgame.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/player.cpp')
+  
+  protocolgameparse.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/outfit.cpp')
+  
+  protocolgamesend.cpp
+  spritemanager.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/protocolgame.cpp')
+  
+  statictext.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/protocolgameparse.cpp')
+  
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/protocolgamesend.cpp')
+  
+  thing.cpp
+  thingtype.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/spritemanager.cpp')
+  
+  thingtypemanager.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/statictext.cpp')
+  
+  tile.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/thing.cpp')
+  
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/thingtype.cpp')
+  
+  towns.cpp
+  uicreature.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/thingtypemanager.cpp')
+  
+  uigraph.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/tile.cpp')
+  
+  uiitem.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/uicreature.cpp')
+  
+  uimap.cpp
+  uimapanchorlayout.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/uigraph.cpp')
+  
+  uiminimap.cpp
+P:\Cliente DboX\cliente\src\framework\graphics\glutil.h(44,10): error C1083: Não é possível abrir arquivo incluir: 'EGL/eglext_angle.h': No such file or directory
+  (compilando o arquivo fonte '../src/client/uiitem.cpp')
+  
+  uiprogressrect.cpp

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<stages>
+	<config enabled="0" />
+	<stage minlevel="1" maxlevel="8" multiplier="300" />
+	<stage minlevel="9" maxlevel="50" multiplier="150" />
+	<stage minlevel="51" maxlevel="120" multiplier="100" />
+	<stage minlevel="121" maxlevel="250" multiplier="50" />
+	<stage minlevel="251" maxlevel="350" multiplier="25" />
+	<stage minlevel="351" maxlevel="400" multiplier="15" />
+	<stage minlevel="401" maxlevel="450" multiplier="10" />
+	<stage minlevel="451" maxlevel="520" multiplier="5" />
+	<stage minlevel="521" maxlevel="580" multiplier="3" />
+	<stage minlevel="581" maxlevel="625" multiplier="1" />
+	<stage minlevel="626" maxlevel="720" multiplier="0.5" />
+	<stage minlevel="721" multiplier="0" />
+</stages>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Deruno" script="default.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="64" head="20" body="39" legs="45" feet="7" addons="0" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+		backpack,1988,300;
+		rope,2120,200;
+		rope,7439,120000;
+		shovel,2554,250"
+		 />
+
+
+		 <parameter key="shop_sellable" value="
+		Talon,2151,25;
+		Tusk,3956,25;
+		dino jaw,2319,25;
+		Green Powder,6549,25;
+		Metal Spike,11215,50;
+		Soul Orb,5944,50;
+		water drop,2346,100;
+		badger fur drop,11216,100;
+		Clear Skin,12973,100;
+		Brown Fur,12978,100;
+		Dark Skin,12974,100;
+		Black Paper,12983,100;
+		Coral Comb,5945,125;
+		Big Tooth,12981,125;
+		dragon leather,5948,125;
+		Monster Tail,12972,125;
+		Bone Necklace,12977,125;
+		Black Cape,12980,125;
+		Paw,12975,250;
+		Crab Paw,12976,250;
+		Small Metal,12979,250
+		"
+		 />
+	</parameters>
+</npc>

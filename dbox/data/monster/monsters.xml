@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monsters>
+	<monster name="Punching Bag" file="monsters/punching bag.xml" />
+	
+	<!-- Boss -->
+	<monster name="BOSS Janemba" file="monsters/boss janemba.xml" />
+	<monster name="BOSS Vegetto" file="monsters/boss vegetto.xml" />
+	<monster name="BOSS Vegetto Furious" file="monsters/boss vegetto furious.xml" />
+	<monster name="BOSS Skeleton Janemba" file="monsters/boss skeleton janemba.xml" />
+	<monster name="BOSS Goku Jr" file="monsters/boss goku jr.xml" />
+	<monster name="Royal Vegeta Elite" file="monsters/royal vegeta elite.xml" />
+	<monster name="Royal Vegeta Avatar" file="monsters/royal vegeta avatar.xml" />
+	<monster name="Namek Disciple" file="monsters/namek disciple.xml" />
+	<monster name="Namek Fusion Guard" file="monsters/namek fusion guard.xml" />
+	<monster name="Namek Elder" file="monsters/namek elder.xml" />
+	<monster name="Ancient Piccolo" file="monsters/ancient piccolo.xml" />
+	<monster name="Android Scout" file="monsters/android scout.xml" />
+	<monster name="Android Punisher" file="monsters/android punisher.xml" />
+	<monster name="Android Reactor" file="monsters/android reactor.xml" />
+	<monster name="Android Apex" file="monsters/android apex.xml" />
+	<monster name="BOSS Super Kuririn" file="monsters/boss super kuririn.xml" />
+	<monster name="BOSS Liquir" file="monsters/boss liquir.xml" />
+	<monster name="BOSS Super Broly" file="monsters/boss super broly.xml" />
+	<monster name="BOSS Supreme Broly" file="monsters/boss supreme broly.xml" />
+
+	<!-- clones -->
+ 	<monster name="Janemba Summon" file="monsters/janemba summon.xml" />
+ 	<monster name="Clone Kuririn" file="monsters/clone kuririn.xml" />
+ 	<monster name="Giru" file="monsters/giru.xml" />
+	
+	<!-- Level 1 -->
+	<monster name="Snake" file="monsters/snake.xml" />
+
+	<!-- Level 3 -->
+	<monster name="Wolf" file="monsters/wolf.xml" />
+
+	<!-- Level 5 -->
+	<monster name="Wolf Beast" file="monsters/wolf beast.xml" />
+
+	<!-- Level 10 -->
+	<monster name="Bandit Human" file="monsters/bandit human.xml" />
+
+	<!-- Level 15 -->
+	<monster name="Bandit Tiger" file="monsters/bandit tiger.xml" />
+
+	<!-- Level 20 -->
+	<monster name="Bandit Sword" file="monsters/bandit sword.xml" />
+
+	<!-- Level 25 -->
+	<monster name="Dino" file="monsters/dino.xml" />
+
+	<!-- Level 40 -->
+	<monster name="Triceratops" file="monsters/triceratops.xml" />
+	<monster name="Namekuseijin" file="monsters/namekuseijin.xml" />
+
+	<!-- Level 50 -->
+	<monster name="Dinosaur" file="monsters/dinosaur.xml" />
+	<monster name="Namekuseijin Warrior" file="monsters/namekuseijin warrior.xml" />
+
+	<!-- Level 55 -->
+	<monster name="Android" file="monsters/android.xml" />
+	<monster name="Android Warrior" file="monsters/android warrior.xml" />
+
+	<!-- Level 60 -->
+	<monster name="Terminator" file="monsters/terminator.xml" />
+	
+	<!-- Level 65 -->
+	<monster name="Robotron" file="monsters/robotron.xml" />
+	
+	<!-- Level 70 -->
+	<monster name="Tank" file="monsters/tank.xml" />
+
+	<!-- Level 100 -->
+	<monster name="Yamu" file="monsters/yamu.xml" />
+	<monster name="Scorpion" file="monsters/scorpion.xml" />
+	<monster name="Poison Fly" file="monsters/poison fly.xml" />
+	<monster name="Android 4" file="monsters/android 4.xml" />
+	<monster name="Ice Elemental" file="monsters/ice elemental.xml" />
+
+	<!-- Level 150 -->
+	<monster name="Dodoria" file="monsters/dodoria.xml" />
+	<monster name="Acqua" file="monsters/acqua.xml" />
+	<monster name="Janemba" file="monsters/janemba.xml" />
+	<monster name="Saibaman" file="monsters/saibaman.xml" />
+	<monster name="Dragon" file="monsters/dragon.xml" />
+	<monster name="Ancient Dinosaur" file="monsters/ancient dinosaur.xml" />
+	<monster name="Quest Big Namekuseijin" file="monsters/quest big namekuseijin.xml" />
+	<monster name="Quest Fire Elemental" file="monsters/quest fire elemental.xml" />
+
+	<!-- Level 200 -->
+	<monster name="Namekuseijin Furious" file="monsters/namekuseijin furious.xml" />
+	<monster name="Quest Vegetto" file="monsters/quest vegetto.xml" />
+	<monster name="Goku kaioken" file="monsters/goku kaioken.xml" />
+	<monster name="Vegeta" file="monsters/vegeta.xml" />
+	<monster name="Gohan" file="monsters/gohan.xml" />
+	<monster name="Nappa" file="monsters/nappa.xml" />
+	<monster name="White Saibaman" file="monsters/white saibaman.xml" />
+	<monster name="Frost" file="monsters/frost.xml" />
+	<monster name="Big Janemba" file="monsters/big janemba.xml" />
+	<monster name="Goku Ssj1" file="monsters/goku ssj1.xml" />
+
+	<!-- Level 250 -->
+	<monster name="Spopovich" file="monsters/spopovich.xml" />
+	<monster name="Paikuhan" file="monsters/paikuhan.xml" />
+	<monster name="Ryan Shenron" file="monsters/ryan shenron.xml" />
+	<monster name="Furious Janemba" file="monsters/furious janemba.xml" />
+
+	<!-- Level 300 -->
+	<monster name="Black Dragon" file="monsters/black dragon.xml" />
+	<monster name="Pet Wild Cub" file="monsters/pet wild cub.xml" />
+	<monster name="Pet Alpha Raptor" file="monsters/pet alpha raptor.xml" />
+	<monster name="Pet Ancient Drake" file="monsters/pet ancient drake.xml" />
+	<monster name="Cell" file="monsters/cell.xml" />
+	<monster name="Hell Fight" file="monsters/hell fight.xml" />
+	<monster name="Big Broly" file="monsters/big broly.xml" />
+	<monster name="Quest Dark Janemba" file="monsters/quest dark janemba.xml" />
+	<monster name="Quest Strong Janemba" file="monsters/quest strong janemba.xml" />
+
+	<!-- Level 350 -->
+	<monster name="Red Ribbon Soldier" file="monsters/red ribbon soldier.xml" />
+	<monster name="Red Ribbon Elite" file="monsters/red ribbon elite.xml" />
+	<monster name="Ninja Murasaki" file="monsters/ninja murasaki.xml" />
+	<monster name="Buyon" file="monsters/buyon.xml" />
+	<monster name="Major Metallitron" file="monsters/major metallitron.xml" />
+	<monster name="Freeza Raider" file="monsters/freeza raider.xml" />
+	<monster name="Namek Guardian" file="monsters/namek guardian.xml" />
+	<monster name="Freeza Enforcer" file="monsters/freeza enforcer.xml" />
+	<monster name="Patrol Frost" file="monsters/patrol frost.xml" />
+	<monster name="Temporal Echo" file="monsters/temporal echo.xml" />
+	<monster name="Temporal Echo Agile" file="monsters/temporal echo agile.xml" />
+	<monster name="Mirror Adept" file="monsters/mirror adept.xml" />
+	<monster name="Mastery Sentinel" file="monsters/mastery sentinel.xml" />
+	<monster name="Chrono Avatar" file="monsters/chrono avatar.xml" />
+	<monster name="Cell Games Challenger" file="monsters/cell games challenger.xml" />
+	<monster name="Cell Junior" file="monsters/cell junior.xml" />
+	<monster name="Cell Junior Elite" file="monsters/cell junior elite.xml" />
+	<monster name="Perfect Cell" file="monsters/perfect cell.xml" />
+	<monster name="Broly Brute" file="monsters/broly brute.xml" />
+	<monster name="Broly Berserker" file="monsters/broly berserker.xml" />
+	<monster name="Broly Vanguard" file="monsters/broly vanguard.xml" />
+	<monster name="Legendary Broly" file="monsters/legendary broly.xml" />
+	<monster name="Supreme Broly" file="monsters/supreme broly.xml" />
+	<monster name="San Shenron" file="monsters/san shenron.xml" />
+	<monster name="Sun Shenron" file="monsters/sun shenron.xml" />
+	<monster name="Quest Hell Janemba" file="monsters/quest hell janemba.xml" />
+	<monster name="Quest Vegeta Ssj5" file="monsters/quest vegeta ssj5.xml" />
+	<monster name="Quest Gohan Ssj5" file="monsters/quest gohan ssj5.xml" />
+
+	<!-- Level 400 -->
+	<monster name="Gohan Ssj4" file="monsters/gohan ssj4.xml" />
+	<monster name="Goku Ssj4" file="monsters/goku ssj4.xml" />
+	<monster name="Trunks Ssj4" file="monsters/trunks ssj4.xml" />
+	<monster name="Quest Rage Cooler" file="monsters/quest rage cooler.xml" />
+	<monster name="Quest Gogeta" file="monsters/quest gogeta.xml" />
+	<monster name="Quest Saiyan" file="monsters/quest saiyan.xml" />
+
+	<!-- Level 450 -->
+	<monster name="Uu Shenlong" file="monsters/uu shenlong.xml" />
+	<monster name="Shu Shenlong" file="monsters/shu shenlong.xml" />
+	<monster name="Dabura" file="monsters/dabura.xml" />
+	<monster name="Super Ryan Shenlong" file="monsters/super ryan shenlong.xml" />
+
+	<!-- Level 500 -->
+	<monster name="Li Shenron" file="monsters/li shenron.xml" />
+	<monster name="Red Max Shenron" file="monsters/red max shenron.xml" />
+	<monster name="Quest Demonic" file="monsters/quest demonic.xml" />
+	<monster name="Quest Super Broly" file="monsters/quest super broly.xml" />
+</monsters>

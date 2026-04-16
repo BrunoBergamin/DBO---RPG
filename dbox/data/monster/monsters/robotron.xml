@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Robotron" nameDescription="a robotron" race="undead" experience="3250" speed="330" manacost="200">
+<health now="3250" max="3250" /> 
+  <look type="29" head="20" body="30" legs="40" feet="50" corpse="12948" /> 
+  <targetchange interval="2000" chance="0" /> 
+  <strategy attack="100" defense="0" /> 
+  <flags>
+  <flag summonable="0" />
+  <flag attackable="1" />
+  <flag hostile="1" />
+  <flag illusionable="0" />
+  <flag convinceable="0" />
+  <flag pushable="0" />
+  <flag canpushitems="1" />
+  <flag staticattack="50" />
+  <flag lightlevel="0" />
+  <flag lightcolor="0" />
+  <flag targetdistance="1" />
+  <flag ignorespawnblock="1" />
+  <flag runonhealth="0" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="700" min="-162" max="-325" /> 
+
+    <attack name="energy" interval="3000" chance="30" length="4" spread="0" min="-325" max="-650">
+      <attribute key="areaEffect" value="energy"/>
+    </attack>
+
+    <attack name="bomb" interval="5000" chance="30" range="7" min="-325" max="-650" />
+  </attacks>
+  <defenses armor="0" defense="0"/>
+  <immunities>
+  <immunity physical="0" /> 
+  <immunity energy="0" /> 
+  <immunity fire="0" /> 
+  <immunity poison="0" /> 
+  <immunity lifedrain="0" /> 
+  <immunity paralyze="0" /> 
+  <immunity outfit="0" /> 
+  <immunity drunk="0" /> 
+  <immunity invisible="1" /> 
+  </immunities>
+  <voices interval="5000" chance="10">
+		<voice sentence="You Ar e Dead!"/>
+		<voice sentence="Biii PPooo!!!!"/>
+		<voice sentence="grr."/>
+		<voice sentence="Biiiii."/>
+		<voice sentence="GRRRR!"/>
+	</voices>
+  <loot>
+    <item id="5944" chance="40000"/> <!-- soul orb -->
+    <item id="11215" chance="40000"/> <!-- metal spikes -->
+	<item id="2148" countmax="25" chance="35000"/> <!-- cents -->
+  </loot>
+</monster>

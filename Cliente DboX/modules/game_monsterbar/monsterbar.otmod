@@ -1,0 +1,11 @@
+Module
+  name: game_monsterbar
+  description: Tracked boss health overlay
+  author: GitHub Copilot
+  sandboxed: true
+  autoload: true
+  scripts: [ monsterbar ]
+  otuis: [ monsterbar ]
+  dependencies: [ game_interface, game_topbar ]
+  @onLoad: init()
+  @onUnload: terminate()

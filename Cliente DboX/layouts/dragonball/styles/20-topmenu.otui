@@ -1,0 +1,122 @@
+TopButton < UIButton
+  size: 30 30
+  image-source: /images/ui/button_top
+  image-clip: 0 0 30 30
+  image-border: 3
+  image-color: #12223b
+  icon-color: #f7fbff
+
+  $on:
+    image-source: /images/ui/button_top_blink
+    image-color: #ff9a45
+    icon-color: #fff7ec
+
+  $hover !disabled:
+    image-clip: 30 0 30 30
+    image-color: #224779
+
+  $pressed:
+    image-clip: 52 0 30 30
+    image-color: #ff9a45
+
+  $disabled:
+    image-color: #12223b66
+    icon-color: #f7fbff55
+
+TopToggleButton < UIButton
+  size: 30 30
+  image-source: /images/ui/button_top
+  image-clip: 0 0 30 30
+  image-color: #12223b
+  image-border: 3
+  icon-color: #f7fbff
+
+  $hover !disabled:
+    image-clip: 30 0 30 30
+    image-color: #224779
+
+  $pressed:
+    image-clip: 52 0 30 30
+    image-color: #ff9a45
+
+  $disabled:
+    image-color: #12223b66
+    icon-color: #f7fbff55
+
+TopMenuButtonsPanel < Panel
+  layout:
+    type: horizontalBox
+    spacing: 5
+    fit-children: true
+  padding: 5 6
+
+TopMenuPanel < Panel
+  height: 40
+  image-source: /images/ui/panel_top
+  image-repeated: true
+  image-color: #071120
+  focusable: false
+
+TopMenuFrameCounterLabel < Label
+  font: verdana-11px-rounded
+  color: #93c4ff
+  margin-top: 5
+  margin-left: 6
+
+TopMenuPingLabel < Label
+  font: verdana-11px-rounded
+  color: #ffbe6f
+
+TopMenu < TopMenuPanel
+  id: topMenu
+  anchors.top: parent.top
+  anchors.left: parent.left
+  anchors.right: parent.right
+
+  TopMenuButtonsPanel
+    id: leftButtonsPanel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+
+  TopMenuButtonsPanel
+    id: leftGameButtonsPanel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: prev.right
+    visible: false
+
+  TopMenuFrameCounterLabel
+    id: fpsLabel
+    text-auto-resize: true
+    anchors.top: parent.top
+    anchors.left: leftGameButtonsPanel.right
+
+  TopMenuPingLabel
+    id: pingLabel
+    text-auto-resize: true
+    anchors.top: fpsLabel.bottom
+    anchors.left: fpsLabel.left
+
+  Label
+    id: onlineLabel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    font: sans-bold-16px
+    color: #fff4e1
+    text-align: center
+    text-auto-resize: true
+
+  TopMenuButtonsPanel
+    id: rightButtonsPanel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.right: parent.right
+
+  TopMenuButtonsPanel
+    id: rightGameButtonsPanel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.right: prev.left
+    visible: false

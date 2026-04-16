@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="60" y1="40" x2="962" y2="734" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#170d1d"/>
+      <stop offset="1" stop-color="#66253b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="768" rx="28" fill="url(#bg)"/>
+  <circle cx="812" cy="160" r="160" fill="#ff739a" fill-opacity="0.16"/>
+  <path d="M436 124L384 224L436 202L488 270L538 202L592 226L540 124Z" fill="#f7d4d9"/>
+  <path d="M350 324C398 278 454 258 514 258C574 258 630 278 678 324L730 480H298L350 324Z" fill="#1f1525" stroke="#ff7aab" stroke-width="10"/>
+  <path d="M430 324H598V480H430V324Z" fill="#a93c7c"/>
+  <text x="106" y="586" fill="#ffe8ee" font-family="Verdana, sans-serif" font-size="58" font-weight="700">Reborn Demon Line</text>
+  <text x="106" y="648" fill="#ffc4d3" font-family="Verdana, sans-serif" font-size="26">Freeza, Cooler, Janemba and Majin Boo grouped for now.</text>
+</svg>

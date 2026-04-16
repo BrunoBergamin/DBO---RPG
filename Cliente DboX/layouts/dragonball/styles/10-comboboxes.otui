@@ -1,0 +1,111 @@
+ComboBoxPopupScrollMenuButton < UIButton
+  height: 23
+  font: verdana-11px-antialised
+  text-align: left
+  text-offset: 6 0
+  color: #edf4ff
+  background-color: alpha
+  margin: 1
+
+  $hover !disabled:
+    color: #ffffff
+    background-color: #24466f
+
+  $disabled:
+    color: #edf4ff88
+
+ComboBoxPopupScrollMenu < UIPopupScrollMenu
+  image-source: /images/ui/combobox_rounded
+  image-clip: 0 69 91 23
+  image-border: 3
+  image-color: #12213b
+
+ComboBoxPopupMenuButton < UIButton
+  height: 23
+  font: verdana-11px-antialised
+  text-align: left
+  text-offset: 6 0
+  color: #edf4ff
+  background-color: alpha
+  margin: 1
+
+  $hover !disabled:
+    color: #ffffff
+    background-color: #24466f
+
+  $disabled:
+    color: #edf4ff88
+
+ComboBoxPopupMenu < UIPopupMenu
+  image-source: /images/ui/combobox_rounded
+  image-clip: 0 69 91 23
+  image-border: 3
+  image-color: #12213b
+
+ComboBox < UIComboBox
+  font: verdana-11px-antialised
+  color: #edf4ff
+  size: 91 23
+  text-offset: 5 0
+  text-align: left
+  image-source: /images/ui/combobox_rounded
+  image-border: 3
+  image-border-right: 19
+  image-clip: 0 0 91 23
+  image-color: #12213b
+
+  $hover !disabled:
+    image-clip: 0 23 91 23
+    image-color: #1d3557
+
+  $on:
+    image-clip: 0 46 91 23
+    image-color: #24466f
+
+  $disabled:
+    color: #edf4ff88
+    opacity: 0.8
+
+ComboBoxRoundedPopupScrollMenuButton < UIButton
+  height: 23
+  font: verdana-11px-antialised
+  text-align: left
+  text-offset: 6 0
+  color: #edf4ff
+  background-color: alpha
+
+  $hover !disabled:
+    color: #ffffff
+    background-color: #24466f
+
+  $disabled:
+    color: #edf4ff88
+
+ComboBoxRoundedPopupScrollMenu < UIPopupScrollMenu
+  image-source: /images/ui/combobox_rounded
+  image-clip: 0 69 91 23
+  image-border: 3
+  image-color: #12213b
+
+ComboBoxRoundedPopupMenuButton < UIButton
+  height: 23
+  font: verdana-11px-antialised
+  text-align: left
+  text-offset: 6 0
+  color: #edf4ff
+  background-color: alpha
+
+  $hover !disabled:
+    color: #ffffff
+    background-color: #24466f
+
+  $disabled:
+    color: #edf4ff88
+
+ComboBoxRoundedPopupMenu < UIPopupMenu
+  image-source: /images/ui/combobox_rounded
+  image-clip: 0 69 91 23
+  image-border: 3
+  image-color: #12213b
+
+ComboBoxRounded < ComboBox

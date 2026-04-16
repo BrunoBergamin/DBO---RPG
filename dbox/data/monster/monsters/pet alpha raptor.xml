@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Pet Alpha Raptor" nameDescription="an alpha raptor" race="blood" experience="0" speed="360" manacost="0">
+  <health now="86000" max="86000" />
+  <look type="22" head="20" body="30" legs="40" feet="50" corpse="12948" />
+  <targetchange interval="2000" chance="0" />
+  <strategy attack="100" defense="0" />
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag staticattack="55" />
+    <flag targetdistance="1" />
+    <flag runonhealth="0" />
+    <flag ignorespawnblock="1" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="780" min="-1450" max="-1950" />
+    <attack name="Area Attack" interval="4500" chance="18" range="4" min="-900" max="-1350" />
+  </attacks>
+  <defenses armor="14" defense="18" />
+  <immunities>
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Krraaa!" />
+    <voice sentence="Grrrnn!" />
+  </voices>
+</monster>

@@ -1,0 +1,264 @@
+MainWindow
+  id: petWindow
+  !text: tr('Pet DBO')
+  size: 620 430
+  @onEscape: toggle()
+
+  Label
+    id: helperLabel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 34
+    text-wrap: true
+    color: #d7d7d7
+    !text: tr('Ative o pet de suporte para disparar magias automaticas, acompanhar evolucoes e conferir os salvamentos fatais.')
+
+  Label
+    id: statusLabel
+    anchors.top: helperLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 4
+    height: 18
+    color: #a9a9a9
+    !text: tr('Sincronizando pet...')
+
+  Panel
+    id: overviewPanel
+    anchors.top: statusLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: buttonPanel.top
+    margin-top: 10
+    margin-bottom: 10
+
+    Label
+      id: nameTitle
+      anchors.top: parent.top
+      anchors.left: parent.left
+      width: 120
+      color: #8fb9d8
+      !text: tr('Pet')
+
+    Label
+      id: nameValue
+      anchors.top: parent.top
+      anchors.left: nameTitle.right
+      anchors.right: parent.right
+      color: #f0d36f
+      !text: tr('Locked')
+
+    Label
+      id: stageTitle
+      anchors.top: nameTitle.bottom
+      anchors.left: parent.left
+      margin-top: 8
+      width: 120
+      color: #8fb9d8
+      !text: tr('Forma atual')
+
+    Label
+      id: stageValue
+      anchors.top: nameValue.bottom
+      anchors.left: stageTitle.right
+      anchors.right: parent.right
+      margin-top: 8
+      color: #f0f0f0
+      !text: tr('Locked')
+
+    Label
+      id: activeTitle
+      anchors.top: stageTitle.bottom
+      anchors.left: parent.left
+      margin-top: 8
+      width: 120
+      color: #8fb9d8
+      !text: tr('Suporte')
+
+    Label
+      id: activeValue
+      anchors.top: stageValue.bottom
+      anchors.left: activeTitle.right
+      anchors.right: parent.right
+      margin-top: 8
+      color: #f0f0f0
+      !text: tr('Inativo')
+
+    Label
+      id: levelTitle
+      anchors.top: activeTitle.bottom
+      anchors.left: parent.left
+      margin-top: 8
+      width: 120
+      color: #8fb9d8
+      !text: tr('Level')
+
+    Label
+      id: levelValue
+      anchors.top: activeValue.bottom
+      anchors.left: levelTitle.right
+      anchors.right: parent.right
+      margin-top: 8
+      color: #f0f0f0
+      !text: '0'
+
+    Label
+      id: expTitle
+      anchors.top: levelTitle.bottom
+      anchors.left: parent.left
+      margin-top: 12
+      color: #8fb9d8
+      !text: tr('Experiencia do pet')
+
+    ProgressBar
+      id: expBar
+      anchors.top: expTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 6
+      height: 18
+
+    Label
+      id: attackCountTitle
+      anchors.top: expBar.bottom
+      anchors.left: parent.left
+      margin-top: 14
+      width: 120
+      color: #8fb9d8
+      !text: tr('Auto magias')
+
+    Label
+      id: attackCountValue
+      anchors.top: expBar.bottom
+      anchors.left: attackCountTitle.right
+      anchors.right: parent.right
+      margin-top: 14
+      color: #f0f0f0
+      !text: '0'
+
+    Label
+      id: attacksTitle
+      anchors.top: attackCountTitle.bottom
+      anchors.left: parent.left
+      margin-top: 8
+      color: #8fb9d8
+      !text: tr('Resumo das magias')
+
+    Label
+      id: attacksValue
+      anchors.top: attacksTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+      height: 40
+      text-wrap: true
+      color: #d7d7d7
+      !text: tr('Nenhuma magia automatica desbloqueada.')
+
+    Label
+      id: immunityTitle
+      anchors.top: attacksValue.bottom
+      anchors.left: parent.left
+      margin-top: 10
+      width: 120
+      color: #8fb9d8
+      !text: tr('Imunidade')
+
+    Label
+      id: immunityValue
+      anchors.top: attacksValue.bottom
+      anchors.left: immunityTitle.right
+      anchors.right: parent.right
+      margin-top: 10
+      color: #f0f0f0
+      !text: tr('Bloqueada')
+
+    Label
+      id: regenTitle
+      anchors.top: immunityTitle.bottom
+      anchors.left: parent.left
+      margin-top: 8
+      width: 120
+      color: #8fb9d8
+      !text: tr('Regen total')
+
+    Label
+      id: regenValue
+      anchors.top: immunityValue.bottom
+      anchors.left: regenTitle.right
+      anchors.right: parent.right
+      margin-top: 8
+      color: #f0f0f0
+      !text: tr('Bloqueada')
+
+    Label
+      id: emergencyTitle
+      anchors.top: regenTitle.bottom
+      anchors.left: parent.left
+      margin-top: 10
+      color: #8fb9d8
+      !text: tr('Emergencias fatais')
+
+    Label
+      id: emergencyValue
+      anchors.top: emergencyTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+      height: 34
+      text-wrap: true
+      color: #d7d7d7
+      !text: tr('Nenhuma emergencia desbloqueada.')
+
+    Label
+      id: evolutionTitle
+      anchors.top: emergencyValue.bottom
+      anchors.left: parent.left
+      margin-top: 10
+      color: #8fb9d8
+      !text: tr('Proxima evolucao')
+
+    Label
+      id: evolutionValue
+      anchors.top: evolutionTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+      height: 42
+      text-wrap: true
+      color: #d7d7d7
+      !text: tr('Forma final desbloqueada.')
+
+  Panel
+    id: buttonPanel
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    height: 34
+
+    Button
+      id: activateButton
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      width: 150
+      height: 24
+      !text: tr('Ativar suporte')
+
+    Button
+      id: dismissButton
+      anchors.left: activateButton.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 8
+      width: 140
+      height: 24
+      !text: tr('Desativar')
+
+    Button
+      id: evolveButton
+      anchors.left: dismissButton.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 8
+      width: 140
+      height: 24
+      !text: tr('Evoluir')

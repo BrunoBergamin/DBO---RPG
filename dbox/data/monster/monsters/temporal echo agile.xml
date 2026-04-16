@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Temporal Echo Agile" nameDescription="a temporal echo agile" race="blood" experience="7800" speed="370" manacost="200">
+  <health now="11200" max="11200" />
+  <look type="55" head="94" body="76" legs="114" feet="94" corpse="12948" />
+  <targetchange interval="2000" chance="0" />
+  <strategy attack="100" defense="0" />
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag staticattack="80" />
+    <flag targetdistance="1" />
+    <flag ignorespawnblock="1" />
+    <flag runonhealth="0" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="700" min="-520" max="-920" />
+    <attack name="bomb" interval="3500" chance="25" range="6" min="-600" max="-980" />
+  </attacks>
+  <defenses armor="0" defense="0" />
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Keep up or break here." />
+    <voice sentence="The chamber punishes hesitation." />
+  </voices>
+  <loot>
+    <item id="2148" countmax="35" chance="35000" />
+  </loot>
+</monster>

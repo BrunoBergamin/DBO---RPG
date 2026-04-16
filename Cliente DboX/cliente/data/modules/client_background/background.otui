@@ -1,0 +1,102 @@
+UIWidget
+  id: background
+  anchors.fill: parent
+  focusable: false
+  image-source: /images/background
+  image-smooth: true
+  image-fixed-ratio: true
+  margin-top: 1
+
+  UIWidget
+    id: configManager
+    size: 42 42
+    tooltip: Clique aqui para configurar seu cliente.
+    anchors.top: parent.top
+    anchors.left: parent.left
+    image-source: images/config
+    change-cursor-image: true
+    cursor: pointer
+    margin-top: 10
+    margin-left: 10
+    @onClick: modules.client_options.toggle()
+
+  UIWidget
+    id: Facebook
+    !tooltip: tr('Facebook')
+    image-source: images/social/facebook
+    size: 62 68
+    opacity: 0.8
+    change-cursor-image: true
+    cursor: pointer
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 400
+    margin-left: -275
+    @onClick: os.execute("start https://www.facebook.com/gaming/adventurezofc")
+
+    $hover:
+      opacity: 1
+
+  UIWidget
+    id: Youtube
+    !tooltip: tr('Youtube')
+    image-source: images/social/youtube
+    size: 62 68
+    opacity: 0.8
+    anchors.bottom: Facebook.bottom
+    anchors.left: Facebook.left
+    margin-bottom: -88
+    change-cursor-image: true
+    cursor: pointer
+    @onClick: os.execute("start https://www.youtube.com/channel/UC1gwNqwam6cnDtBRdxlLMlA")
+
+    $hover:
+      opacity: 1
+
+  UIWidget
+    id: Instagram
+    !tooltip: tr('Instagram (Indisponivel no momento)')
+    image-source: images/social/instagram
+    size: 62 68
+    opacity: 0.8
+    anchors.bottom: Youtube.bottom
+    anchors.left: Youtube.left
+    margin-bottom: -88
+    change-cursor-image: true
+    cursor: pointer
+    $hover:
+      opacity: 1
+
+  UIWidget
+    id: Discord
+    !tooltip: tr('Discord')
+    image-source: images/social/discord
+    size: 62 68
+    opacity: 0.8
+    anchors.bottom: Instagram.bottom
+    anchors.left: Instagram.left
+    margin-bottom: -88
+    change-cursor-image: true
+    cursor: pointer
+    @onClick: os.execute("start https://discord.gg/T342hbfgu2")
+
+    $hover:
+      opacity: 1
+
+  UIWidget
+    id: CriarConta
+    !tooltip: tr('Crie sua Conta')
+    image-source: images/social/conta
+    size: 62 68
+    opacity: 0.8
+    change-cursor-image: true
+    cursor: pointer
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 400
+    margin-left: 275
+    @onClick: os.execute("start http://localhost/register.php")
+
+    $hover:
+      opacity: 1
+

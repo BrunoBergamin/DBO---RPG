@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Reborn Travel" script="rbtravel.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="212" head="78" body="115" legs="85" feet="114" addons="2" />
+	<parameters>
+		<parameter key="message_greet" value="Do you want to go to RB?" />
+	</parameters>
+</npc>

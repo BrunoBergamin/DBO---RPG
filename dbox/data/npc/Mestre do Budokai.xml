@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Mestre do Budokai" script="budokai_master.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="134" head="114" body="95" legs="86" feet="78" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Budokai diario pronto. Diga status, entrar, sair, bracket, campeao ou arena." />
+	</parameters>
+</npc>

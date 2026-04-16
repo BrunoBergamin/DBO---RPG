@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Namek Disciple" nameDescription="a namek disciple" race="blood" experience="0" speed="385" manacost="200">
+  <health now="620000" max="620000" />
+  <look type="40" head="76" body="69" legs="45" feet="95" corpse="12948" />
+  <targetchange interval="2000" chance="0" />
+  <strategy attack="100" defense="0" />
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag staticattack="50" />
+    <flag lightlevel="0" />
+    <flag lightcolor="0" />
+    <flag targetdistance="1" />
+    <flag runonhealth="0" />
+    <flag ignorespawnblock="1" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="700" min="-6600" max="-8200" />
+    <attack name="bomb" interval="4800" chance="28" min="-7800" max="-9800" range="6" />
+  </attacks>
+  <defenses armor="0" defense="0" />
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="O templo observa seu ki." />
+    <voice sentence="A memoria de Namek nao cai facil." />
+    <voice sentence="Disciplina acima de furia." />
+  </voices>
+  <loot />
+</monster>

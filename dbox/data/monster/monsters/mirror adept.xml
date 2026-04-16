@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Mirror Adept" nameDescription="a mirror adept" race="blood" experience="9200" speed="365" manacost="200">
+  <health now="14800" max="14800" />
+  <look type="56" head="76" body="94" legs="114" feet="76" corpse="12948" />
+  <targetchange interval="2000" chance="0" />
+  <strategy attack="100" defense="0" />
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag staticattack="80" />
+    <flag targetdistance="1" />
+    <flag ignorespawnblock="1" />
+    <flag runonhealth="0" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="700" min="-640" max="-1100" />
+    <attack name="energy" interval="3500" chance="30" range="6" min="-700" max="-1260">
+      <attribute key="areaEffect" value="energy" />
+    </attack>
+  </attacks>
+  <defenses armor="0" defense="0" />
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Face your reflection." />
+    <voice sentence="Mastery starts where excuses end." />
+  </voices>
+  <loot>
+    <item id="2148" countmax="40" chance="35000" />
+  </loot>
+</monster>

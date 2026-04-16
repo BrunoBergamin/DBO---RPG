@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111226"/>
+      <stop offset="1" stop-color="#3f2a59"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="768" rx="28" fill="url(#bg)"/>
+  <circle cx="842" cy="164" r="148" fill="#53d7ff" fill-opacity="0.16"/>
+  <circle cx="220" cy="620" r="178" fill="#ff6cb8" fill-opacity="0.16"/>
+  <path d="M306 158C226 236 226 372 306 450C386 528 638 528 718 450C798 372 798 236 718 158C638 80 386 80 306 158Z" fill="#182438" stroke="#68ddff" stroke-width="10"/>
+  <path d="M370 304C420 232 496 204 566 218C628 230 676 280 698 334" stroke="#ffd06a" stroke-width="16" stroke-linecap="round"/>
+  <path d="M654 354L696 330L730 376" stroke="#ffd06a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M654 266C604 338 528 366 458 352C396 340 348 290 326 236" stroke="#ff7ac4" stroke-width="16" stroke-linecap="round"/>
+  <path d="M370 216L328 240L294 194" stroke="#ff7ac4" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="112" y="560" fill="#ffe9ff" font-family="Verdana, sans-serif" font-size="58" font-weight="700">Bio Rewrite Token</text>
+  <text x="112" y="624" fill="#9cdfff" font-family="Verdana, sans-serif" font-size="26">Gender rewrite service for character identity changes.</text>
+</svg>

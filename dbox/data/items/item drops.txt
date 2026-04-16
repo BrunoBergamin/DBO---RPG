@@ -1,0 +1,33 @@
+﻿level 1 a 50, chance 50%:
+cents: 5
+Tusk - 25 cents
+Dino Jaw - 25 cents
+Green Powder - 25 cents
+
+Level 51 a 99, chance 40%:
+cents: 25
+metal spikes - 50 cents
+Soul Orb - 50 cents
+
+100 a 200, chance 35%:
+cents: 50
+water drop - 1 dollar
+badger fur - 1 dollar
+Brown Fur - 1 dollar
+Dark Skin - 1 dollar
+Clear Skin - 1 dollar
+Black Paper - 1 dollar
+
+201 a 400, chance 30%:
+cents: 100
+Coral Comb - 1 dollar and 25 cents
+Dragon Leather - 1 dollar and 25 cents
+Big Tooth - 1 dollar and 25 cents
+Monster Tail - 1 dollar and 25 cents
+Bone Necklace - 1 dollar and 25 cents
+
+401 a 500, chance 25%:
+cents: 200
+Paw - 2 dollar and 50 cents
+Crab Paw - 2 dollar and 50 cents
+Small Metal - 2 dollar and 50 cents

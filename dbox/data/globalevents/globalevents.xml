@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<globalevents>
+	<globalevent type="startup" name="ServerStartup" script="startup.lua" />
+	<globalevent type="startup" name="KaiohAnnexStartup" script="kaioh_annex.lua" />
+	<globalevent type="startup" name="SnakeWayTrialStartup" script="snake_way_trial.lua" />
+	<globalevent type="startup" name="KaiohTrainingStartup" script="kaioh_training.lua" />
+	<globalevent type="startup" name="YamaTrialStartup" script="yama_trial.lua" />
+	<globalevent type="startup" name="HeavenTrialStartup" script="heaven_trial.lua" />
+	<globalevent type="startup" name="CellArenaStartup" script="cell_arena.lua" />
+	<globalevent type="startup" name="MonsterIslandStartup" script="monster_island.lua" />
+	<globalevent type="startup" name="MuscleTowerStartup" script="muscle_tower.lua" />
+	<globalevent type="startup" name="NamekWarStartup" script="namek_war.lua" />
+	<globalevent type="startup" name="TimeChamberStartup" script="time_chamber.lua" />
+	<globalevent type="startup" name="CellGamesStartup" script="cell_games.lua" />
+	<globalevent type="startup" name="BrolyTowerStartup" script="broly_tower.lua" />
+	<globalevent type="startup" name="LegacyTrialStartup" script="legacy_trial.lua" />
+	<globalevent type="startup" name="BudokaiArenaStartup" script="budokai_arena.lua" />
+	<globalevent type="record" name="PlayerRecord" script="record.lua" />
+	<globalevent name="Server Save" time="05:00:04" script="serversave.lua" />
+	<!--
+	<globalevent name="timer_example" time="12:00:00" script="my_script.lua" />
+	-->
+</globalevents>

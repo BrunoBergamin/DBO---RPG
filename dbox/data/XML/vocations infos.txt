@@ -1,0 +1,27 @@
+Max Skill: 125
+Max Magic Level: No Limit
+
+Goku - Glove e Club  280/220 -- Especial: Ataca seu inimigo com um dragao e deixa seu inimigo com lentidao. Cooldown: 30s
+Vegeta - Glove e Club 280/220 -- Especial: Fica com furia e ataca seu inimigo 3x muito rapido. Cooldown: 30s
+Piccolo - Distance 270/230 -- Especial: Tem um Regeneration melhor. Cooldown: 2s
+C17 - Glove e Club  250/250 -- Especial: Deixa com o inimigo com 3 turno de fire Damage. Cooldown: 30s
+C18 - Glove e Club  250/250 -- Especial: Deixa com o inimigo com 3 turno de poison Damage. Cooldown: 30s
+Janemba - Sword  260/240 -- Especial: Cria 2 clone de si para lhe ajudar na batalhas. Cooldown: 30s
+Freeza - Glove e Club  280/220 -- Especial: Deixa o inimigo lento (Paralyze). Cooldown: 30s
+Cooler - Distance  220/280 -- Especial: Deixa o inimigo lento (Paralyze). Cooldown: 30s
+Cell - Distance  290/210 -- Especial: Ataca o inimigo e se cura 20% de sua vida maxima. Cooldown: 30s
+Gohan - Glove e Club  280/220 -- Especial: A 40% de vida, pode ativar uma magia para ganhar 4 nivel de ML e curar 2000 de vida e mana por 30s. Cooldown: 80s
+Trunks - Sword  270/230 -- Especial: Vai até o inimigo da um grande corte e deixa sem se mover por 1s. Cooldown: 30s
+Majin Boo - Glove/Club  295/205 -- Especial: transforma o inimigo em chocolate e deixa sem se mover por 2s. Cooldown: 30s
+Dende - Distance  220/280 -- Especial: Criar 2 senzu red. Cooldown: 30s
+Broly - Glove/Club  295/205 -- Especial: fica IMORTAL por 2s. Cooldown: 45s
+Uub - Glove/Club  280/220 -- Especial: Canaliza um poder e apos 4 segundos canalizando ele solta no inimigo. Cooldown: 120s
+Tsuful - Glove/Club  260/240 -- Especial: Transforma em seu inimigo e ganha 20+ de glove e club e 5 de magic level. Cooldown: 60s
+Bardock - Glove/Club  280/220 -- Especial: transforma em Oozaru por 30segundos e ganha 20 de Glove Skill. Cooldown: 120s
+Kuririn - Glove/Club  280/220 -- Especial: Cria uma mirage de 4 clones e atacam com kienzan no inimigo por 5 segundos. Cooldown: 30s
+Pan - Glove/Club  260/240 -- Especial: Chama o GIRU para ajuda na suas batalhas. Cooldown: 30s
+Shenron VIP - Glove/Club  310/240 -- Especial: Apos ativar sua magia dentro dos 5 segundos se ele morrer ele volta com vida cheia. Cooldown: 120s
+Kame VIP - Glove/Club  310/240 -- Especial: alem de dar dano no inimigo ainda transfoma seu inimigo em um vaso "MAFUBA", E deixa ele sem se mover por 3.5s. Cooldown: 60s
+Vegetto VIP - Glove/Club  310/240 -- Especial: teleporta ate o inimigo e acerta um Kamehameha, com 100% de acerto causando muito dano. Cooldown: 60s
+Zaiko VIP - Glove/Club  310/240 -- Especial: Ganha uma grande defesa contra seus inimigo por 10s. Cooldown: 60s
+King Vegeta VIP - Glove/Club  310/240 -- Especial: transforma em Oozaru por 30segundos e ganha 50 de Glove Skill. Cooldown: 120s

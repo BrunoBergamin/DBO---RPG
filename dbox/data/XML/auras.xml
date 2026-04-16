@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<auras>
+	<aura id="1" clientid="213" name="Widow Queen" speed="10" />
+	<aura id="2" clientid="214" name="Racing Bird" speed="10" />
+</auras>

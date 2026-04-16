@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="52" y1="34" x2="978" y2="744" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#15131a"/>
+      <stop offset="1" stop-color="#623423"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="768" rx="28" fill="url(#bg)"/>
+  <circle cx="822" cy="146" r="146" fill="#ffcb70" fill-opacity="0.16"/>
+  <path d="M250 468C250 360 334 286 442 286H566C678 286 760 364 760 468V524H250V468Z" fill="#2c211f" stroke="#ffcf7a" stroke-width="12"/>
+  <path d="M470 286L544 186L640 214L690 286" fill="#4f2f21" stroke="#ffcf7a" stroke-width="12" stroke-linejoin="round"/>
+  <circle cx="372" cy="548" r="46" fill="#120f10" stroke="#ffcf7a" stroke-width="10"/>
+  <circle cx="646" cy="548" r="46" fill="#120f10" stroke="#ffcf7a" stroke-width="10"/>
+  <text x="112" y="624" fill="#fff0cf" font-family="Verdana, sans-serif" font-size="58" font-weight="700">War Horse Mount</text>
+  <text x="112" y="688" fill="#ffd79c" font-family="Verdana, sans-serif" font-size="26">Second bridge mount card until the DBO mount line lands.</text>
+</svg>

@@ -1,0 +1,156 @@
+CharacterWidget < UIWidget
+  height: 14
+  background-color: alpha
+  &updateOnStates: |
+    function(self)
+      local children = self:getChildren()
+      for i=1,#children do
+        children[i]:setOn(self:isFocused())
+      end
+    end
+  @onFocusChange: self:updateOnStates()
+  @onSetup: self:updateOnStates()
+
+  $focus:
+    background-color: #ffffff22
+
+  Label
+    id: name
+    color: #f5faf6
+    margin-right: 0
+    anchors.centerIn: parent
+    font: verdana-11px-monochrome
+    text-auto-resize: true
+    background-color: alpha
+
+    $on:
+      color: #ffffff
+
+StaticMainWindow
+  id: charactersWindow
+  image-source: images/windowlist
+  image-border-left: 50
+  image-border-right: 30
+  image-border-top: 30
+  image-border-bottom: 18
+  visible: false
+  size: 472 770
+  $mobile:
+    size: 253 486
+  @onEnter: CharacterList.doLogin()
+  @onEscape: CharacterList.hide(true)
+  @onSetup: |
+    g_keyboard.bindKeyPress('Up', function() self:getChildById('characters'):focusPreviousChild(KeyboardFocusReason) end, self)
+    g_keyboard.bindKeyPress('Down', function() self:getChildById('characters'):focusNextChild(KeyboardFocusReason) end, self)  
+
+  ScrollableFlatPanel
+    id: characters
+    size: 230 400
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.bottom: accountStatusCaption.top
+    margin-top: 270
+    margin-bottom: 50
+    margin-left: 0
+    image-source:
+    auto-focus: first
+    focusable: true
+    vertical-scrollbar: characterListScrollBar
+    layout:
+      type: grid
+      cell-size: 230 20
+      cell-spacing: 2
+      flow: true
+
+  VerticalScrollBar
+    id: characterListScrollBar
+    anchors.top: parent.top
+    anchors.bottom: accountStatusCaption.top
+    anchors.right: parent.right
+    margin-bottom: 50
+    margin-top: 250
+    step: 78
+    pixels-scroll: true
+
+  Label
+    id: accountStatusCaption
+    !text: tr('Account Status') .. ':'
+    anchors.left: parent.left
+    anchors.bottom: separator.top
+    margin-bottom: 5
+
+  Label
+    id: accountStatusLabel
+    !text: tr('Free Account')
+    anchors.right: parent.right
+    anchors.bottom: separator.top
+    margin-bottom: 5
+    text-auto-resize: true
+
+    $on:
+      color: #FF0000
+
+  HorizontalSeparator
+    id: separator
+    image-source: images/separator
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: next.top
+    margin-bottom: 10
+
+  UIButton
+    id: autoReconnect
+    size: 90 27
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+    margin-left: 0
+    margin-bottom: 30
+    opacity: 1
+    change-cursor-image: true
+    cursor: pointer
+    @onClick: CharacterList.doLogin()
+    $!on:
+      size: 95 27
+      opacity: 0.9
+      image-source: images/reconnect_off
+
+    $on:
+      size: 95 27
+      opacity: 0.9
+      image-source: images/reconnect
+
+  UIButton
+    id: buttonOk
+    image-source: images/selecionar
+    size: 73 24
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-bottom: 25
+    opacity: 1
+    change-cursor-image: true
+    cursor: pointer
+    @onClick: CharacterList.doLogin()
+    $hover:
+      size: 77 26
+      opacity: 1
+    $pressed:
+      size: 77 26
+      opacity: 0.9
+
+  UIButton
+    id: buttonCancel
+    image-source: images/voltar
+    size: 73 24
+    anchors.right: buttonOk.right
+    anchors.bottom: parent.bottom
+    margin-bottom: 0
+    @onClick: CharacterList.hide(true)
+    opacity: 1
+    change-cursor-image: true
+    cursor: pointer
+    $hover:
+      size: 77 26
+      opacity: 1
+    $pressed:
+      size: 77 26
+      opacity: 0.9

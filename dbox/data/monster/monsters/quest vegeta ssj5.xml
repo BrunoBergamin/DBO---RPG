@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Quest Vegeta Ssj5" nameDescription="a quest vegeta ssj5" race="blood" experience="0" speed="360" manacost="200">
+<health now="16800000" max="16800000" /> 
+  <look type="95" head="20" body="30" legs="40" feet="50" corpse="12948" /> 
+  <targetchange interval="2000" chance="0" /> 
+  <strategy attack="100" defense="0" /> 
+  <flags>
+  <flag summonable="0" />
+  <flag attackable="1" />
+  <flag hostile="1" />
+  <flag illusionable="0" />
+  <flag convinceable="0" />
+  <flag pushable="0" />
+  <flag canpushitems="1" />
+  <flag staticattack="50" />
+  <flag lightlevel="0" />
+  <flag lightcolor="0" />
+  <flag targetdistance="1" />
+  <flag runonhealth="0" />
+  <flag ignorespawnblock="1" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="700" min="-7400" max="-8750" />
+
+    <attack name="Saiyajin Attack" interval="1500" chance="60" range="7" min="-10000" max="-13125" />
+  </attacks>
+  <defenses armor="0" defense="0"/>
+  <immunities>
+  <immunity physical="0" /> 
+  <immunity energy="0" /> 
+  <immunity fire="0" /> 
+  <immunity poison="0" /> 
+  <immunity lifedrain="0" /> 
+  <immunity paralyze="0" /> 
+  <immunity outfit="0" /> 
+  <immunity drunk="0" /> 
+  <immunity invisible="1" /> 
+  </immunities>
+  <voices interval="5000" chance="10">
+		<voice sentence="You won't run away from me.!"/>
+		<voice sentence="you will die!!!!"/>
+		<voice sentence="grr."/>
+		<voice sentence="I am not afraid of you."/>
+		<voice sentence="GRRRR!"/>
+	</voices>
+  <loot>
+    <item id="12980" chance="30000"/> <!-- black cape -->
+	<item id="2148" countmax="100" chance="35000"/> <!-- cents -->
+  </loot>
+</monster>

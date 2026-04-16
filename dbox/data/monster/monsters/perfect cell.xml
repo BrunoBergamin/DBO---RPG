@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Perfect Cell" nameDescription="a perfect cell" race="venom" experience="26000" speed="395" manacost="200">
+  <health now="520000" max="520000" />
+  <look type="63" head="20" body="30" legs="40" feet="50" corpse="12948" />
+  <targetchange interval="2000" chance="0" />
+  <strategy attack="100" defense="0" />
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag staticattack="85" />
+    <flag targetdistance="1" />
+    <flag ignorespawnblock="1" />
+    <flag runonhealth="0" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="700" min="-4500" max="-5800" />
+    <attack name="energy" interval="2800" chance="32" range="7" min="-5400" max="-7200">
+      <attribute key="areaEffect" value="energy" />
+    </attack>
+  </attacks>
+  <defenses armor="0" defense="0" />
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Welcome to the Cell Games." />
+    <voice sentence="Show me the full extent of your power." />
+  </voices>
+  <loot>
+    <item id="12972" chance="30000" />
+    <item id="2148" countmax="70" chance="35000" />
+  </loot>
+</monster>

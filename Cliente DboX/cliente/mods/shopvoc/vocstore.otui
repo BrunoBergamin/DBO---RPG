@@ -1,0 +1,341 @@
+MainWindow
+  id: foodeaterMain
+  !text: tr('Loja de Vocação')
+  size: 700 500
+  @onEscape: modules.food_eater.closing()
+
+  TabBar
+    id: allTabs
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+
+  Panel
+    id: optionsTabContent
+    anchors.top: allTabs.top
+    anchors.left: allTabs.left
+    anchors.right: allTabs.right
+    anchors.bottom: allTabs.bottom
+    margin-top: 20
+    margin-bottom: 20
+
+  Button
+    id: showListButton1
+    !text: tr('')
+    !icon: 'images/tiers/tierc.png'
+    width: 250
+    height: 75
+    anchors.left: parent.left
+    anchors.top: parent.top
+    margin-top: 30
+    margin-left: 10
+    borderWidth: 3
+    @onClick: modules.food_eater.showListButton1Clicked(1)
+
+  UIScrollArea
+    id: listFrame1
+    anchors.left: showListButton1.right
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    background-color: #414141
+    margin-top: 10
+    margin-left: 40
+    margin-right: 10
+    margin-bottom: 30
+    vertical-scrollbar: ScrollBar1
+    visible: false
+    padding-top: 6
+    padding-bottom: 6
+    border-width: 2
+    border-color: #ffffff
+    layout:
+    type: grid
+    cell-size: 99 116
+    cell-spacing: 100
+
+    Button
+      id: kuririn
+      !text: tr('')
+      !icon: 'images/kuririn.png'
+      width: 250
+      height: 75
+      anchors.left: parent.left
+      anchors.top: parent.top
+      margin-top: 10
+      margin-left: 57
+      margin-right: 30
+      @onClick: modules.food_eater.kuririn(1, 1)
+
+    Button
+      id: yamcha
+      !text: tr('')
+      !icon: 'images/yamcha.png'
+      width: 250
+      height: 75
+      anchors.left: parent.left
+      anchors.top: kuririn.bottom
+      margin-top: 10
+      margin-left: 57
+      margin-right: 30
+      @onClick: modules.food_eater.yamcha(1, 2)
+
+    Button
+      id: drgero
+      !text: tr('')
+      !icon: 'images/drgero.png'
+      width: 250
+      height: 75
+      anchors.left: parent.left
+      anchors.top: yamcha.bottom
+      margin-top: 10
+      margin-left: 57
+      margin-right: 30
+      @onClick: modules.food_eater.drgero(1, 3)
+
+  VerticalScrollBar
+    id: ScrollBar1
+    anchors.top: listFrame1.top
+    anchors.bottom: listFrame1.bottom
+    anchors.left: listFrame1.right
+    margin-left: 2
+    step: 14
+    visible: false
+    pixels-scroll: true
+
+  Button
+    id: showListButton2
+    !text: tr('')
+    !icon: 'images/tiers/tierb.png'
+    width: 250
+    height: 75
+    anchors.left: parent.left
+    anchors.top: showListButton1.bottom
+    margin-top: 30
+    margin-left: 10
+    borderWidth: 3
+    @onClick: modules.food_eater.showListButton2Clicked(2)
+
+  UIScrollArea
+    id: listFrame2
+    anchors.left: showListButton1.right
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    background-color: #414141
+    margin-top: 10
+    margin-left: 40
+    margin-right: 10
+    margin-bottom: 30
+    vertical-scrollbar: ScrollBar2
+    visible: false
+    padding-top: 6
+    padding-bottom: 6
+    border-width: 2
+    border-color: #ffffff
+    layout:
+    type: grid
+    cell-size: 99 116
+    cell-spacing: 100
+
+    Button
+      id: tenshinhan
+      !text: tr('')
+      !icon: 'images/tenshinhan.png'
+      width: 250
+      height: 75
+      anchors.left: parent.left
+      anchors.top: parent.top
+      margin-top: 10
+      margin-left: 57
+      margin-right: 30
+      @onClick: modules.food_eater.tenshinhan(2, 1)
+
+    Button
+      id: gotenks
+      !text: tr('')
+      !icon: 'images/gotenks.png'
+      width: 250
+      height: 75
+      anchors.left: parent.left
+      anchors.top: tenshinhan.bottom
+      margin-top: 10
+      margin-left: 57
+      margin-right: 30
+      @onClick: modules.food_eater.gotenks(2, 2)
+
+  VerticalScrollBar
+    id: ScrollBar2
+    anchors.top: listFrame1.top
+    anchors.bottom: listFrame1.bottom
+    anchors.left: listFrame1.right
+    margin-left: 2
+    step: 14
+    visible: false
+    pixels-scroll: true
+
+  Button
+    id: showListButton3
+    !text: tr('')
+    !icon: 'images/tiers/tiera.png'
+    width: 250
+    height: 75
+    anchors.left: parent.left
+    anchors.top: showListButton2.bottom
+    margin-top: 30
+    margin-left: 10
+    borderWidth: 3
+    @onClick: modules.food_eater.showListButton3Clicked(3)
+
+  UIScrollArea
+    id: listFrame3
+    anchors.left: showListButton1.right
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    background-color: #414141
+    margin-top: 10
+    margin-left: 40
+    margin-right: 10
+    margin-bottom: 30
+    vertical-scrollbar: ScrollBar3
+    visible: false
+    padding-top: 6
+    padding-bottom: 6
+    border-width: 2
+    border-color: #ffffff
+    layout:
+    type: grid
+    cell-size: 99 116
+    cell-spacing: 100
+
+    Button
+      id: boo
+      !text: tr('')
+      !icon: 'images/boo.png'
+      width: 250
+      height: 75
+      anchors.left: parent.left
+      anchors.top: parent.top
+      margin-top: 10
+      margin-left: 57
+      margin-right: 30
+      @onClick: modules.food_eater.boo(3, 1)
+
+    Button
+      id: c18
+      !text: tr('')
+      !icon: 'images/c18.png'
+      width: 250
+      height: 75
+      anchors.left: parent.left
+      anchors.top: boo.bottom
+      margin-top: 10
+      margin-left: 57
+      margin-right: 30
+      @onClick: modules.food_eater.c18(3, 2)
+
+    Button
+      id: cell
+      !text: tr('')
+      !icon: 'images/cell.png'
+      width: 250
+      height: 75
+      anchors.left: parent.left
+      anchors.top: c18.bottom
+      margin-top: 10
+      margin-left: 57
+      margin-right: 30
+      @onClick: modules.food_eater.cell(3, 3)
+
+  VerticalScrollBar
+    id: ScrollBar3
+    anchors.top: listFrame1.top
+    anchors.bottom: listFrame1.bottom
+    anchors.left: listFrame1.right
+    margin-left: 2
+    step: 14
+    visible: false
+    pixels-scroll: true
+
+  Button
+    id: showListButton4
+    !text: tr('')
+    !icon: 'images/tiers/tiers.png'
+    width: 250
+    height: 75
+    anchors.left: parent.left
+    anchors.top: showListButton3.bottom
+    margin-top: 30
+    margin-left: 10
+    borderWidth: 3
+    @onClick: modules.food_eater.showListButton4Clicked(4)
+
+  UIScrollArea
+    id: listFrame4
+    anchors.left: showListButton1.right
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    background-color: #414141
+    margin-top: 10
+    margin-left: 40
+    margin-right: 10
+    margin-bottom: 30
+    vertical-scrollbar: ScrollBar4
+    visible: false
+    padding-top: 6
+    padding-bottom: 6
+    border-width: 2
+    border-color: #ffffff
+    layout:
+    type: grid
+    cell-size: 99 116
+    cell-spacing: 100
+
+    Button
+      id: gohan
+      !text: tr('')
+      !icon: 'images/gohan.png'
+      width: 250
+      height: 75
+      anchors.left: parent.left
+      anchors.top: parent.top
+      margin-top: 10
+      margin-left: 57
+      margin-right: 30
+      @onClick: modules.food_eater.gohan(4, 1)
+
+    Button
+      id: c17
+      !text: tr('')
+      !icon: 'images/c17.png'
+      width: 250
+      height: 75
+      anchors.left: parent.left
+      anchors.top: gohan.bottom
+      margin-top: 10
+      margin-left: 57
+      margin-right: 30
+      @onClick: modules.food_eater.c17(4, 2)
+
+  VerticalScrollBar
+    id: ScrollBar4
+    anchors.top: listFrame1.top
+    anchors.bottom: listFrame1.bottom
+    anchors.left: listFrame1.right
+    margin-left: 2
+    step: 14
+    visible: false
+    pixels-scroll: true
+
+  Button
+    id: closeButton
+    !text: tr('Close')
+    width: 45
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-right: 0
+    margin-bottom: 0
+    @onClick: modules.food_eater.closing()

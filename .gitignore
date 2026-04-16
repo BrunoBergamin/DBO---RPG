@@ -1,0 +1,20 @@
+DBO/
+dbox/build/
+**/.vs/
+**/ipch/
+**/*.obj
+**/*.iobj
+**/*.pdb
+**/*.gch
+**/*.tlog
+**/Browse.VC.db
+Cliente DboX/DboX.log
+Cliente DboX/cliente/outros arquivos/tests.7z
+Cliente DboX/cliente/outros arquivos/android_libs.7z
+Cliente DboX/data/things/860/antigo v2/
+Cliente DboX/data/things/860/dbo old/
+Cliente DboX/data/things/860/hell squad/
+Cliente DboX/data/things/860/new age/
+Cliente DboX/data/things/860/sirius/
+Cliente DboX/data/things/860/spriteshiperv2/
+openart-image_*_raw.jpg

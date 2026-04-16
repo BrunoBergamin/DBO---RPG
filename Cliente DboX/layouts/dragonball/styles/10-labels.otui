@@ -1,0 +1,26 @@
+Label < UILabel
+  font: verdana-11px-antialised
+  color: #edf4ff
+
+  $disabled:
+    color: #edf4ff88
+
+FlatLabel < UILabel
+  font: verdana-11px-antialised
+  color: #edf4ff
+  size: 86 20
+  text-offset: 4 3
+  image-source: /images/ui/panel_lightflat
+  image-border: 1
+  image-color: #162742
+
+  $disabled:
+    color: #edf4ff88
+
+MenuLabel < Label
+  color: #97c7ff
+  font: verdana-11px-rounded
+
+GameLabel < UILabel
+  font: verdana-11px-antialised
+  color: #f7fbff

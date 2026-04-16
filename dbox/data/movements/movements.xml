@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<movements>
+	<!-- Roleta -->
+	<movevent event="StepIn" uniqueid="20004" script="roleta.lua" />
+
+	<!-- Add Soul -->
+	<movevent event="StepIn" itemid="12666" script="soul.lua" />
+
+	<!-- Decaying tiles -->
+	<movevent event="StepIn" itemid="293" script="decay.lua" />
+	<movevent event="StepIn" itemid="461" script="decay.lua" />
+
+	<!-- (Depot & Level) tiles -->
+	<movevent event="StepIn" itemid="416" script="tiles.lua" />
+	<movevent event="StepOut" itemid="417" script="tiles.lua" />
+	<movevent event="StepIn" itemid="426" script="tiles.lua" />
+	<movevent event="StepOut" itemid="425" script="tiles.lua" />
+	<movevent event="StepIn" itemid="446" script="tiles.lua" />
+	<movevent event="StepOut" itemid="447" script="tiles.lua" />
+	<movevent event="StepIn" itemid="3216" script="tiles.lua" />
+	<movevent event="StepOut" itemid="3217" script="tiles.lua" />
+	<movevent event="StepIn" itemid="11062" script="tiles.lua" />
+	<movevent event="StepOut" itemid="11063" script="tiles.lua" />
+
+	<!-- Traps -->
+	<movevent event="StepIn" itemid="1510" script="trap.lua" />
+	<movevent event="StepOut" itemid="1511" script="trap.lua" />
+	<movevent event="StepIn" itemid="1513" script="trap.lua" />
+	<movevent event="StepIn" itemid="2579" script="trap.lua" />
+	<movevent event="RemoveItem" itemid="2579" script="trap.lua" />
+	<movevent event="StepIn" itemid="4208" script="trap.lua" />
+
+	<!-- Citizen teleport -->
+	<movevent event="StepIn" itemid="1387" script="citizen.lua" />
+
+	<!-- Walkback when walking on quest chest -->
+	<movevent event="StepIn" itemid="1738" script="walkback.lua" />
+	<movevent event="StepIn" itemid="1740" script="walkback.lua" />
+	<movevent event="StepIn" fromid="1746" toid="1749" script="walkback.lua" />
+
+	<!-- (Level & quest) doors -->
+	<movevent event="StepOut" itemid="1224" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1224" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="1226" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1226" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="1228" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1228" script="level_door.lua" />
+	<movevent event="StepOut" itemid="1230" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1230" script="level_door.lua" />
+	<movevent event="StepOut" itemid="1242" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1242" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="1244" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1244" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="1246" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1246" script="level_door.lua" />
+	<movevent event="StepOut" itemid="1248" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1248" script="level_door.lua" />
+	<movevent event="StepOut" itemid="1256" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1256" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="1258" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1258" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="1260" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1260" script="level_door.lua" />
+	<movevent event="StepOut" itemid="1262" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="1262" script="level_door.lua" />
+	<movevent event="StepOut" itemid="3541" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="3541" script="level_door.lua" />
+	<movevent event="StepOut" itemid="3543" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="3543" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="3550" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="3550" script="level_door.lua" />
+	<movevent event="StepOut" itemid="3552" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="3552" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="5104" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5104" script="level_door.lua" />
+	<movevent event="StepOut" itemid="5106" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5106" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="5113" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5113" script="level_door.lua" />
+	<movevent event="StepOut" itemid="5115" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5115" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="5122" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5122" script="level_door.lua" />
+	<movevent event="StepOut" itemid="5124" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5124" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="5131" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5131" script="level_door.lua" />
+	<movevent event="StepOut" itemid="5133" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5133" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="5289" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5289" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="5291" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5291" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="5293" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5293" script="level_door.lua" />
+	<movevent event="StepOut" itemid="5295" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5295" script="level_door.lua" />
+	<movevent event="StepOut" itemid="5746" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5746" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="5749" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="5749" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="6203" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6203" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="6205" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6205" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="6207" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6207" script="level_door.lua" />
+	<movevent event="StepOut" itemid="6209" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6209" script="level_door.lua" />
+	<movevent event="StepOut" itemid="6260" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6260" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="6262" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6262" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="6264" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6264" script="level_door.lua" />
+	<movevent event="StepOut" itemid="6266" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6266" script="level_door.lua" />
+	<movevent event="StepOut" itemid="6897" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6897" script="level_door.lua" />
+	<movevent event="StepOut" itemid="6899" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6899" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="6906" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6906" script="level_door.lua" />
+	<movevent event="StepOut" itemid="6908" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="6908" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="7039" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="7039" script="level_door.lua" />
+	<movevent event="StepOut" itemid="7041" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="7041" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="7048" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="7048" script="level_door.lua" />
+	<movevent event="StepOut" itemid="7050" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="7050" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="8552" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="8552" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="8554" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="8554" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="8556" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="8556" script="level_door.lua" />
+	<movevent event="StepOut" itemid="8558" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="8558" script="level_door.lua" />
+	<movevent event="StepOut" itemid="9176" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="9176" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="9178" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="9178" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="9180" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="9180" script="level_door.lua" />
+	<movevent event="StepOut" itemid="9182" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="9182" script="level_door.lua" />
+	<movevent event="StepOut" itemid="9278" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="9278" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="9280" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="9280" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="9282" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="9282" script="level_door.lua" />
+	<movevent event="StepOut" itemid="9284" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="9284" script="level_door.lua" />
+	<movevent event="StepOut" itemid="10279" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10279" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="10281" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10281" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="10283" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10283" script="level_door.lua" />
+	<movevent event="StepOut" itemid="10285" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10285" script="level_door.lua" />
+	<movevent event="StepOut" itemid="10474" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10474" script="level_door.lua" />
+	<movevent event="StepOut" itemid="10476" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10476" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="10483" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10483" script="level_door.lua" />
+	<movevent event="StepOut" itemid="10485" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10485" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="10781" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10781" script="level_door.lua" />
+	<movevent event="StepOut" itemid="10783" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10783" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="10790" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10790" script="level_door.lua" />
+	<movevent event="StepOut" itemid="10792" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="10792" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="12096" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="12096" script="level_door.lua" />
+	<movevent event="StepOut" itemid="12098" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="12098" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="12103" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="12103" script="level_door.lua" />
+	<movevent event="StepOut" itemid="12105" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="12105" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="12194" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="12194" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="12196" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="12196" script="level_door.lua" />
+	<movevent event="StepOut" itemid="12203" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="12203" script="quest_door.lua" />
+	<movevent event="StepOut" itemid="12205" script="closingdoor.lua" />
+	<movevent event="StepIn" itemid="12205" script="level_door.lua" />
+
+	<!-- Snow footprint tiles -->
+	<movevent event="StepOut" itemid="670" script="snow.lua" />
+	<movevent event="StepOut" fromid="6580" toid="6593" script="snow.lua" />
+
+	<!-- Create bread movements -->
+	<movevent event="AddItem" tileitem="1" itemid="1786" script="dough.lua" />
+	<movevent event="AddItem" tileitem="1" itemid="1788" script="dough.lua" />
+	<movevent event="AddItem" tileitem="1" itemid="1790" script="dough.lua" />
+	<movevent event="AddItem" tileitem="1" itemid="1792" script="dough.lua" />
+
+	<!-- Campfires -->
+	<movevent event="StepIn" itemid="1423" function="onStepInField" />
+	<movevent event="AddItem" itemid="1423" function="onAddField" />
+	<movevent event="StepIn" itemid="1424" function="onStepInField" />
+	<movevent event="AddItem" itemid="1424" function="onAddField" />
+	<movevent event="StepIn" itemid="1425" function="onStepInField" />
+	<movevent event="AddItem" itemid="1425" function="onAddField" />
+	<!-- bol -->
+	<movevent event="Equip" itemid="13006" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13006" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="13005" slot="ring" function="onEquipItem" />
+
+	<!-- Fields -->
+	<movevent event="StepIn" itemid="1487" function="onStepInField" />
+	<movevent event="AddItem" itemid="1487" function="onAddField" />
+	<movevent event="StepIn" itemid="1488" function="onStepInField" />
+	<movevent event="AddItem" itemid="1488" function="onAddField" />
+	<movevent event="StepIn" itemid="1489" function="onStepInField" />
+	<movevent event="AddItem" itemid="1489" function="onAddField" />
+	<movevent event="StepIn" itemid="1490" function="onStepInField" />
+	<movevent event="AddItem" itemid="1490" function="onAddField" />
+	<movevent event="StepIn" itemid="1491" function="onStepInField" />
+	<movevent event="AddItem" itemid="1491" function="onAddField" />
+	<movevent event="StepIn" itemid="1492" function="onStepInField" />
+	<movevent event="AddItem" itemid="1492" function="onAddField" />
+	<movevent event="StepIn" itemid="1493" function="onStepInField" />
+	<movevent event="AddItem" itemid="1493" function="onAddField" />
+	<movevent event="StepIn" itemid="1494" function="onStepInField" />
+	<movevent event="AddItem" itemid="1494" function="onAddField" />
+	<movevent event="StepIn" itemid="1495" function="onStepInField" />
+	<movevent event="AddItem" itemid="1495" function="onAddField" />
+	<movevent event="StepIn" itemid="1496" function="onStepInField" />
+	<movevent event="AddItem" itemid="1496" function="onAddField" />
+	<movevent event="StepIn" itemid="1497" function="onStepInField" />
+	<movevent event="AddItem" itemid="1497" function="onAddField" />
+	<movevent event="StepIn" itemid="1498" function="onStepInField" />
+	<movevent event="AddItem" itemid="1498" function="onAddField" />
+	<movevent event="StepIn" itemid="1499" function="onStepInField" />
+	<movevent event="AddItem" itemid="1499" function="onAddField" />
+	<movevent event="StepIn" itemid="1500" function="onStepInField" />
+	<movevent event="AddItem" itemid="1500" function="onAddField" />
+	<movevent event="StepIn" itemid="1501" function="onStepInField" />
+	<movevent event="AddItem" itemid="1501" function="onAddField" />
+	<movevent event="StepIn" itemid="1502" function="onStepInField" />
+	<movevent event="AddItem" itemid="1502" function="onAddField" />
+	<movevent event="StepIn" itemid="1503" function="onStepInField" />
+	<movevent event="AddItem" itemid="1503" function="onAddField" />
+	<movevent event="StepIn" itemid="1504" function="onStepInField" />
+	<movevent event="AddItem" itemid="1504" function="onAddField" />
+	<movevent event="StepIn" itemid="1505" function="onStepInField" />
+	<movevent event="AddItem" itemid="1505" function="onAddField" />
+	<movevent event="StepIn" itemid="1506" function="onStepInField" />
+	<movevent event="AddItem" itemid="1506" function="onAddField" />
+	<movevent event="StepIn" itemid="1507" function="onStepInField" />
+	<movevent event="AddItem" itemid="1507" function="onAddField" />
+	<movevent event="StepIn" itemid="7359" function="onStepInField" />
+	<movevent event="AddItem" itemid="7360" function="onAddField" />
+
+	<!-- Swimming -->
+	<movevent event="StepIn" fromid="4620" toid="4625" script="swimming.lua" />
+	<movevent event="StepOut" fromid="4620" toid="4625" script="swimming.lua" />
+	<movevent event="StepIn" fromid="4820" toid="4825" script="swimming.lua" />
+	<movevent event="StepOut" fromid="4820" toid="4825" script="swimming.lua" />
+	<movevent event="StepIn" itemid="5405" script="drowning.lua" />
+	<movevent event="StepOut" itemid="5405" script="drowning.lua" />
+
+	<!-- Amulets -->
+	<movevent event="Equip" itemid="2161" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2161" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2170" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2170" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2172" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2172" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2173" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2173" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2197" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2197" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2198" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2198" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2199" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2199" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2200" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2200" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2201" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2201" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="7887" slot="necklace" level="60" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="7887" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="7888" slot="necklace" level="60" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="7888" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="7889" slot="necklace" level="60" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="7889" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="7890" slot="necklace" level="60" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="7890" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8266" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="8266" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="10218" slot="necklace" level="80" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="10218" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="10219" slot="necklace" level="80" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="10219" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="10220" slot="necklace" level="80" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="10220" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="10221" slot="necklace" level="80" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="10221" slot="necklace" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="11374" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="11374" slot="necklace" function="onDeEquipItem" />
+
+	<!-- Rings -->
+	<movevent event="Equip" itemid="2164" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2164" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2165" slot="ring" function="onEquipItem" />
+	<movevent event="Equip" itemid="2166" slot="ring" function="onEquipItem" />
+	<movevent event="Equip" itemid="2167" slot="ring" function="onEquipItem" />
+	<movevent event="Equip" itemid="2168" slot="ring" function="onEquipItem" />
+	<movevent event="Equip" itemid="2169" slot="ring" function="onEquipItem" />
+	<movevent event="Equip" itemid="2202" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2202" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2203" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2203" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2204" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2204" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2205" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2205" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2206" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2206" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2207" slot="ring" function="onEquipItem" />
+	<movevent event="Equip" itemid="2208" slot="ring" function="onEquipItem" />
+	<movevent event="Equip" itemid="2209" slot="ring" function="onEquipItem" />
+	<movevent event="Equip" itemid="2210" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2210" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2211" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2211" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2212" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2212" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2213" slot="ring" function="onEquipItem" />
+	<movevent event="Equip" itemid="2214" slot="ring" function="onEquipItem" />
+	<movevent event="Equip" itemid="2215" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2215" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2216" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2216" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="6300" slot="ring" function="onEquipItem" />
+	<movevent event="Equip" itemid="6301" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="6301" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="10309" slot="ring" level="100" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="10309" slot="ring" function="onDeEquipItem" />
+	<movevent event="DeEquip" itemid="10310" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="10311" slot="ring" level="100" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="10311" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="10312" slot="ring" level="100" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="10312" slot="ring" function="onDeEquipItem" />
+
+	<!-- Weapons -->
+	<movevent event="Equip" itemid="13122" slot="hand" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13122" slot="hand" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="13123" slot="hand" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13123" slot="hand" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="13124" slot="hand" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13124" slot="hand" function="onDeEquipItem" />
+
+	<!-- Helmets -->
+	<!-- Start set -->
+	<movevent event="Equip" itemid="2662" slot="head" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2662" slot="head" function="onDeEquipItem" />
+	<!-- Classic Set -->
+	<movevent event="Equip" itemid="12954" slot="head" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="12954" slot="head" function="onDeEquipItem" />
+	<!-- Jr Set -->
+	<movevent event="Equip" itemid="12961" slot="head" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="12961" slot="head" function="onDeEquipItem" />
+	<!-- Piccolo Set -->
+	<movevent event="Equip" itemid="12968" slot="head" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="12968" slot="head" function="onDeEquipItem" />
+	<!-- Red Bandana -->
+	<movevent event="Equip" itemid="12990" slot="head" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="12990" slot="head" function="onDeEquipItem" />
+	<!-- Janemba Set -->
+	<movevent event="Equip" itemid="13010" slot="head" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13010" slot="head" function="onDeEquipItem" />
+	<!-- Honor Set -->
+	<movevent event="Equip" itemid="13050" slot="head" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13050" slot="head" function="onDeEquipItem" />
+	<!-- Legendary Set -->
+	<movevent event="Equip" itemid="13057" slot="head" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13057" slot="head" function="onDeEquipItem" />
+	<!-- Golden Set -->
+	<movevent event="Equip" itemid="13070" slot="head" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13070" slot="head" function="onDeEquipItem" />
+
+	<!-- Armors -->
+	<!-- Start set -->
+	<movevent event="Equip" itemid="2650" slot="armor" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2650" slot="armor" function="onDeEquipItem" />
+	<!-- Classic Set -->
+	<movevent event="Equip" itemid="12955" slot="armor" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="12955" slot="armor" function="onDeEquipItem" />
+	<!-- Jr Set -->
+	<movevent event="Equip" itemid="12962" slot="armor" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="12962" slot="armor" function="onDeEquipItem" />
+	<!-- Goku Set -->
+	<movevent event="Equip" itemid="12965" slot="armor" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="12965" slot="armor" function="onDeEquipItem" />
+	<!-- Piccolo Set -->
+	<movevent event="Equip" itemid="12969" slot="armor" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="12969" slot="armor" function="onDeEquipItem" />
+	<!-- Fusion Set -->
+	<movevent event="Equip" itemid="12984" slot="armor" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="12984" slot="armor" function="onDeEquipItem" />
+	<!-- Janemba Set -->
+	<movevent event="Equip" itemid="13011" slot="armor" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="13011" slot="armor" function="onDeEquipItem" />
+	<!-- Honor Set -->
+	<movevent event="Equip" itemid="13051" slot="armor" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="13051" slot="armor" function="onDeEquipItem" />
+	<!-- Legendary Set -->
+	<movevent event="Equip" itemid="13058" slot="armor" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="13058" slot="armor" function="onDeEquipItem" />
+	<!-- Golden Set -->
+	<movevent event="Equip" itemid="13071" slot="armor" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="13071" slot="armor" function="onDeEquipItem" />
+
+	<!-- Legs -->
+	<!-- Start set -->
+	<movevent event="Equip" itemid="3983" slot="legs" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="3983" slot="legs" function="onDeEquipItem" />
+	<!-- Classic Set -->
+	<movevent event="Equip" itemid="12956" slot="legs" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="12956" slot="legs" function="onDeEquipItem" />
+	<!-- Jr Set -->
+	<movevent event="Equip" itemid="12963" slot="legs" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="12963" slot="legs" function="onDeEquipItem" />
+	<!-- Goku Set -->
+	<movevent event="Equip" itemid="12966" slot="legs" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="12966" slot="legs" function="onDeEquipItem" />
+	<!-- Piccolo Set -->
+	<movevent event="Equip" itemid="12970" slot="legs" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="12970" slot="legs" function="onDeEquipItem" />
+	<!-- Fusion Set -->
+	<movevent event="Equip" itemid="12985" slot="legs" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="12985" slot="legs" function="onDeEquipItem" />
+	<!-- Janemba Set -->
+	<movevent event="Equip" itemid="13012" slot="legs" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="13012" slot="legs" function="onDeEquipItem" />
+	<!-- Honor Set -->
+	<movevent event="Equip" itemid="13052" slot="legs" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="13052" slot="legs" function="onDeEquipItem" />
+	<!-- Legendary Set -->
+	<movevent event="Equip" itemid="13059" slot="legs" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="13059" slot="legs" function="onDeEquipItem" />
+	<!-- Golden Set -->
+	<movevent event="Equip" itemid="13072" slot="legs" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="13072" slot="legs" function="onDeEquipItem" />
+
+	<!-- Boots -->
+	<!-- Start set -->
+	<movevent event="Equip" itemid="2641" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2641" slot="feet" function="onDeEquipItem" />
+	<!-- Classic Set -->
+	<movevent event="Equip" itemid="12957" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="12957" slot="feet" function="onDeEquipItem" />
+	<!-- Jr Set -->
+	<movevent event="Equip" itemid="12964" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="12964" slot="feet" function="onDeEquipItem" />
+	<!-- Goku Set -->
+	<movevent event="Equip" itemid="12967" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="12967" slot="feet" function="onDeEquipItem" />
+	<!-- Piccolo Set -->
+	<movevent event="Equip" itemid="12971" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="12971" slot="feet" function="onDeEquipItem" />
+	<!-- Fusion Set -->
+	<movevent event="Equip" itemid="12986" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="12986" slot="feet" function="onDeEquipItem" />
+	<!-- Janemba Set -->
+	<movevent event="Equip" itemid="13013" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13013" slot="feet" function="onDeEquipItem" />
+	<!-- Honor Set -->
+	<movevent event="Equip" itemid="13053" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13053" slot="feet" function="onDeEquipItem" />
+	<!-- Legendary Set -->
+	<movevent event="Equip" itemid="13060" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13060" slot="feet" function="onDeEquipItem" />
+	<!-- Golden Set -->
+	<movevent event="Equip" itemid="13073" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="13073" slot="feet" function="onDeEquipItem" />
+</movements>

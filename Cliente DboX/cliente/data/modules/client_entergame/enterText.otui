@@ -1,0 +1,17 @@
+Panel
+  id: panelInfo
+  size: 320 45
+  anchors.bottom: parent.bottom
+  anchors.left: parent.left
+  background-color: #00000099
+  margin-bottom: 16
+  margin-left: 40
+
+  UIWidget
+    id: AccountText
+    color: white
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.left: iconServer.left
+    margin-left: 85
+    text-auto-resize: true
+    font: sono_bold_border_14
