@@ -1,0 +1,8 @@
+Module
+  name: game_combat
+  description: DBO combat controls
+  author: GitHub Copilot
+  sandboxed: true
+  autoload: true
+  scripts: [ combat ]
+  dependencies: [ game_aura ]

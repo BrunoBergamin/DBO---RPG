@@ -1,0 +1,108 @@
+-- MAP
+20000 = Quest do Jr Set - Pilar quebrado
+20001 = Quest da Fusion Armor - Alavanca
+20002 = Quest da Set Janemba - Alavanca
+20003 = Quest do Honor Set - pilar
+20004 = Piso Roleta
+
+-- Npcs
+80000 = Bulma
+80050 = Rb Travel
+
+-- Stars
+65100 = 1 star
+65101 = 2 star
+65102 = 3 star
+65103 = 4 star
+65104 = 5 star
+65105 = 6 star
+65106 = 7 star
+
+-- Itens
+32432 = Radar
+75000 = Senzus
+75001 = Bol
+75002 = Bless
+75003 = Potion XP double 2HR
+
+-- Reborn
+30022 = playerId do reborn
+30023 = reborn
+30024 = level que deu reborn
+
+-- SPELLS
+40000 = speedup
+40001 = regeneration
+40002 = ataque level 100 COMBO
+40003 = ataque level 170 COMBO
+40004 = canudo level 250 COMBO
+40005 = ataque level 400 COMBO
+40006 = especiais level 500
+40007 = mystic defense e kai
+40008 = especial shenron
+40009 = especial broly
+40010 = teleport
+
+-- Quests
+60000 = Set Classic
+60001 = Jin Sword
+60002 = White Glove
+60003 = Green Gun
+60004 = Jr Set
+60005 = Goku Set
+60006 = Piccolo Set
+60007 = Fusion Set Part1
+60008 = Fusion Set Part2
+9000 = Red Bandana
+60009 = Strong Guns
+60010 = Strong Guns
+60011 = Strong Guns
+60012 = Strong Guns
+60013 = Janemba Set
+60014 = Super Weapons
+60015 = Super Weapons
+60016 = Super Weapons
+60017 = Super Weapons
+60018 = Set Honor
+60040 = Snake Way prova inicial
+60031 = Kaioh Annex base
+60032 = portao 1 do Kaioh Annex
+60033 = portao 2 do Kaioh Annex
+60034 = portao 3 do Kaioh Annex
+60035 = bau do Kaioh Annex
+60036 = alavanca do Big Janemba no Kaioh Annex
+60041 = portao 1 do Snake Way
+60042 = portao 2 do Snake Way
+60043 = portao do Palacio da Princess Snake
+60044 = alavanca do guardiao do Snake Way
+60045 = bau do Snake Way
+60046 = portao final do Snake Way
+60047 = selo 1 do Snake Way
+60048 = selo 2 do Snake Way
+60049 = selo 3 do Snake Way
+60050 = treino do planeta do Sr. Kaioh concluido
+60051 = portao orbital do planeta do Sr. Kaioh
+60052 = portao do nucleo do planeta do Sr. Kaioh
+60053 = portao final do planeta do Sr. Kaioh
+60054 = alavanca do Furious Janemba
+60055 = bau do planeta do Sr. Kaioh
+
+910130 = estado da quest Kaioh Annex
+910131 = snakes derrotadas no Kaioh Annex
+910132 = janembas derrotados no Kaioh Annex
+910133 = boss do Kaioh Annex derrotado
+910140 = estado da quest Snake Way
+910141 = snakes derrotadas no Snake Way
+910142 = hell fights derrotados no Snake Way
+910143 = boss do Snake Way derrotado
+910144 = selos ativados no Snake Way
+910145 = elite corrompida derrotada no Snake Way
+910146 = selo 1 ativado no Snake Way
+910147 = selo 2 ativado no Snake Way
+910148 = selo 3 ativado no Snake Way
+910150 = estado do treino do planeta do Sr. Kaioh
+910151 = janembas orbitais derrotados no planeta do Sr. Kaioh
+910152 = invocacoes derrotadas no setor 10x do planeta do Sr. Kaioh
+910153 = elites corrompidas derrotadas no planeta do Sr. Kaioh
+910154 = Furious Janemba derrotado
+910158 = buff 1.5x de treino de skill do Sr. Kaioh
